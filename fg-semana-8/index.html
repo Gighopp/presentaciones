@@ -176,6 +176,16 @@ video,.vp{-webkit-touch-callout:none;user-select:none}
   .track img{flex-basis:84%;max-width:84%}
 }
 </style>
+<style>
+/* Hero crema con ondas (mismo estilo de la versión B de la semana 7) */
+.hero{background:rgb(250,229,177) url(b/ondas.jpg?v=3) right center/cover no-repeat}
+@media (max-width:720px){.hero{background-position:72% 0;background-size:auto 900px}}
+.hero::before{display:none}
+.hero h1 .sub{display:table;color:var(--ink);background:var(--orange);padding:.12em .3em .06em;margin-top:.16em;
+  clip-path:polygon(0 8%,4% 0,30% 5%,55% 0,80% 6%,100% 2%,99% 50%,100% 94%,74% 100%,46% 95%,20% 100%,0 96%,1% 50%)}
+.hero .tape{background:var(--ink);color:var(--cream);display:table}
+.film img{border-color:var(--ink)}
+</style>
 </head>
 <body>
 
