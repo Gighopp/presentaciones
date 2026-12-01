@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Windows Pros · Material Texas</title>
+<meta name="description" content="Material que Gighopp va a publicar para Windows Pros en Texas: dos noticieros especiales y seis videos nuevos, semana del 30 de noviembre al 6 de diciembre de 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto:wght@400;500;700&display=swap">
+<style>
+/* Gighopp brand system 2027: Pantone 1365 C orange, 7401 C cream, black.
+   Display = Impact (Anton as the web fallback), body = Roboto. */
+:root{
+  --orange:#FDB549;
+  --orange-2:#F3A42C;
+  --cream:#F6DFA9;
+  --cream-2:#FBF1D6;
+  --paper:#FCFAF4;
+  --ink:#0B0B0B;
+  --ink-2:#3A352C;
+  --muted:#5E564A;
+  --rule:#E6D9B8;
+  --f-display:Impact,"Anton","Haettenschweiler","Arial Narrow Bold",sans-serif;
+  --f-body:"Roboto",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.55 var(--f-body);-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);font-weight:400;text-transform:uppercase;margin:0;text-wrap:balance}
+.track-label{font:500 11px/1.2 var(--f-body);letter-spacing:.34em;text-transform:uppercase}
+
+/* Brand marks, drawn as masks so they can take any brand color */
+.logo{display:inline-block;background:currentColor;-webkit-mask:url(b/logo.png) center/contain no-repeat;mask:url(b/logo.png) center/contain no-repeat;aspect-ratio:778/179}
+.gmark{display:inline-block;background:currentColor;-webkit-mask:url(b/g.png) center/contain no-repeat;mask:url(b/g.png) center/contain no-repeat;aspect-ratio:314/272}
+
+/* Torn cream tape, as in the brand's quote labels */
+.tape{display:inline-block;background:var(--cream);color:var(--ink);font-family:var(--f-display);text-transform:uppercase;line-height:1;padding:.42em .7em .36em;
+  clip-path:polygon(0 6%,3% 0,22% 4%,40% 0,63% 5%,84% 0,100% 4%,99% 52%,100% 96%,78% 100%,55% 95%,33% 100%,12% 96%,0 100%,1% 48%);box-shadow:0 2px 0 rgba(0,0,0,.08)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;background:linear-gradient(rgba(253,181,73,.62),rgba(253,181,73,.62)),var(--orange) url(b/paper.jpg) center/cover;color:var(--ink);padding-top:26px}
+.hero::before{display:none;content:"";position:absolute;inset:-20% -30% -20% 20%;pointer-events:none;
+  background:repeating-radial-gradient(circle at 92% 50%,rgba(246,223,169,.0) 0 58px,rgba(246,223,169,.38) 58px 116px);opacity:.9}
+.hero .wrap{position:relative}
+.hero-bar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.hero-bar .logo{width:150px;color:var(--ink)}
+.hero h1{font-size:clamp(58px,12.5vw,176px);line-height:.9;letter-spacing:.005em;margin-top:64px}
+.hero h1 span{display:block}
+.hero h1 .big{font-size:clamp(50px,15vw,214px);line-height:.88;color:var(--ink);white-space:nowrap}
+.hero h1 .sub{font-size:clamp(28px,5.4vw,78px);line-height:.95;margin-top:.14em;color:#fff}
+.hero .tape{font-size:clamp(20px,3.2vw,38px);transform:rotate(-1.6deg);margin-top:22px}
+.hero-lede{max-width:56ch;font-size:18px;margin:30px 0 0;color:var(--ink-2)}
+.hero-lede strong{color:var(--ink);font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:40px}
+.stat{background:var(--ink);color:var(--cream);padding:18px 18px 16px;border-radius:4px}
+.stat b{display:block;font-family:var(--f-display);font-weight:400;font-size:52px;line-height:.95;color:var(--orange);font-variant-numeric:tabular-nums}
+.stat span{color:var(--cream)}
+.film{display:flex;gap:8px;margin-top:34px;transform:translateX(-3%);width:106%}
+.film img{flex:1 1 0;min-width:0;aspect-ratio:4/5;object-fit:cover;border-radius:6px 6px 0 0;border:3px solid var(--ink);border-bottom:0}
+
+/* ---------- Sections ---------- */
+section{padding-block:76px}
+.sec-head{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:20px 48px;align-items:end;border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:38px}
+.sec-head .track-label{color:var(--ink-2)}
+.sec-head h2{font-size:clamp(42px,6.4vw,84px);line-height:.92;margin-top:12px}
+.sec-head h2 em{font-style:normal;display:inline-block;background:var(--orange);padding:.06em .14em .02em;margin-top:.1em;line-height:.9}
+.sec-head p{margin:0;color:var(--muted);max-width:58ch}
+.sec-head p strong{color:var(--ink);font-weight:700}
+
+/* pieces */
+.pieces{background:var(--paper);overflow:hidden}
+.piece{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:44px;padding-block:48px;border-bottom:1px solid var(--rule);position:relative}
+.piece:last-of-type{border-bottom:0}
+.piece:nth-of-type(even) .piece-visual{order:2}
+.piece-visual{min-width:0;display:flex;flex-direction:column;justify-content:center;position:relative}
+.piece-visual::before{content:"";position:absolute;left:50%;top:50%;width:min(520px,110%);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;
+  background:repeating-radial-gradient(circle,var(--cream) 0 34px,var(--cream-2) 34px 68px);z-index:0}
+.piece-visual>*{position:relative;z-index:1}
+.piece-info{min-width:0}
+.piece-head{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.code{font-family:var(--f-display);font-size:30px;line-height:1;background:var(--orange);color:var(--ink);padding:.16em .34em .1em;border-radius:3px}
+.fmt{color:var(--muted)}
+.piece h3{font-size:clamp(32px,3.6vw,46px);line-height:.92;margin:20px 0 14px}
+.why{color:var(--ink-2);margin:0 0 16px;font-size:16px}
+.where{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chip{font:500 12px var(--f-body);letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:var(--cream);padding:6px 11px;border-radius:999px}
+.chip::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#25d366;margin-right:7px;vertical-align:0}
+.chip.plain::before{background:var(--orange)}
+.copy{border-left:4px solid var(--orange);padding-left:16px;margin-top:18px}
+.copy h4{margin:0 0 8px;color:var(--muted)}
+.copy p{margin:0 0 10px;font-size:15px;line-height:1.5}
+.phone{position:relative;width:min(300px,100%);margin:6px auto;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 0 0 7px var(--ink),14px 16px 0 7px var(--orange)}
+.phone video{width:100%;height:100%;object-fit:cover;display:block}
+.flat{display:block;width:100%;max-width:420px;margin:0 auto;border-radius:6px;box-shadow:0 0 0 6px var(--ink),14px 16px 0 6px var(--orange)}
+.track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 6px 14px;scrollbar-width:thin}
+.track img{flex:0 0 72%;max-width:72%;aspect-ratio:4/5;object-fit:cover;scroll-snap-align:start;border-radius:6px;border:4px solid var(--ink)}
+.track-hint{margin-top:6px;color:var(--muted);text-align:center}
+
+/* copy section */
+.textos{background:var(--cream);position:relative;overflow:hidden}
+.textos .ghost{position:absolute;left:-8vw;bottom:-60px;width:min(48vw,560px);color:var(--orange);opacity:.35;pointer-events:none}
+.textos .wrap{position:relative}
+.copyset{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.cp{background:var(--paper);border:3px solid var(--ink);border-radius:6px;padding:18px}
+.cp .track-label{color:var(--muted);letter-spacing:.24em}
+.cp h3{font-size:24px;line-height:.95;margin:10px 0 10px}
+.cp p{margin:0;color:var(--ink-2);font-size:14px}
+.lists{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:34px}
+.list{border-top:3px solid var(--ink);padding-top:14px}
+.list ol{margin:12px 0 0;padding-left:24px;font-size:16px}
+.list li{margin:6px 0}
+.list li::marker{font-family:var(--f-display);color:var(--ink)}
+
+/* setup */
+.montaje{background:var(--ink);color:var(--cream)}
+.montaje .sec-head{border-color:var(--orange)}
+.montaje .sec-head .track-label{color:var(--orange)}
+.montaje .sec-head h2 em{color:var(--ink)}
+.montaje .sec-head p{color:#CFC3A6}
+.montaje .sec-head p strong{color:var(--cream)}
+.map{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.camp{border:2px solid #3a362e;border-radius:6px;padding:24px;background:#141310}
+.camp h3{font-size:38px;line-height:.9;color:var(--orange)}
+.camp .set{color:#B9AE93;margin:10px 0 18px}
+.camp ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.camp li{display:grid;grid-template-columns:48px 1fr;gap:10px;align-items:baseline;border-top:1px solid #2f2b24;padding-top:9px}
+.camp li b{font-family:var(--f-display);font-weight:400;font-size:20px;color:var(--orange)}
+.zone{margin-top:22px;border-radius:6px;padding:24px;background:var(--orange) url(b/paper.jpg) center/cover;color:var(--ink)}
+.zone .track-label{color:var(--ink-2)}
+.zone p{margin:12px 0 0;font-family:var(--f-display);text-transform:uppercase;font-size:clamp(24px,3.4vw,40px);line-height:1}
+.zone small{display:block;margin-top:10px;font:400 15px var(--f-body);color:var(--ink-2)}
+.specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#2f2b24;border:1px solid #2f2b24;margin-top:22px}
+.spec{background:var(--ink);padding:22px 20px}
+.spec .track-label{color:var(--orange);letter-spacing:.24em}
+.spec p{margin:8px 0 0;font-size:15px;color:#E6DAC0}
+
+footer{background:var(--orange) url(b/paper.jpg) center/cover;color:var(--ink);padding-block:34px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+footer .logo{width:132px;display:block}
+footer .tagline{display:block;margin-top:10px;font-weight:700;letter-spacing:.28em;font-size:10.5px}
+
+/* video player without download */
+video,.vp{-webkit-touch-callout:none;user-select:none}
+.vp{position:relative;width:100%;height:100%}
+.vp video{pointer-events:none}
+.vp .vbtn{position:absolute;inset:0;border:0;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.vp .vbtn span{width:70px;height:70px;border-radius:50%;background:var(--orange);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 4px var(--ink)}
+.vp .vbtn span::before{content:"";margin-left:6px;border-left:22px solid var(--ink);border-top:14px solid transparent;border-bottom:14px solid transparent}
+.vp.playing .vbtn span{opacity:0}
+.vp .vbar{position:absolute;left:12px;right:56px;bottom:14px;height:5px;border-radius:3px;background:rgba(255,255,255,.35);cursor:pointer}
+.vp .vbar i{display:block;height:100%;width:0;border-radius:3px;background:var(--orange)}
+.vp .vmute{position:absolute;right:10px;bottom:4px;width:38px;height:26px;border:0;border-radius:13px;background:rgba(0,0,0,.6);color:#fff;font:600 11px system-ui;cursor:pointer}
+
+@media (max-width:980px){
+  .copyset{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .specs{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:720px){
+  .hero h1{margin-top:44px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat b{font-size:42px}
+  .film{transform:none;width:100%;gap:8px;margin:30px 0 0;padding-bottom:30px}
+  .film img{aspect-ratio:9/16;border-radius:8px;border-bottom:3px solid var(--ink)}
+  .film img:nth-child(n+4){display:none}
+  .sec-head{grid-template-columns:1fr}
+  .piece{grid-template-columns:1fr;gap:34px}
+  .piece:nth-of-type(even) .piece-visual{order:0}
+  .map,.specs,.lists,.copyset{grid-template-columns:1fr}
+  .track img{flex-basis:84%;max-width:84%}
+}
+
+/* Hero crema con ondas (mismo estilo de la versión B de la semana 7) */
+.hero{background:rgb(250,229,177) url(b/ondas.jpg?v=3) right center/cover no-repeat}
+@media (max-width:720px){.hero{background-position:72% 0;background-size:auto 900px}}
+.hero::before{display:none}
+.hero h1 .sub{display:table;color:var(--ink);background:var(--orange);padding:.12em .3em .06em;margin-top:.16em;
+  clip-path:polygon(0 8%,4% 0,30% 5%,55% 0,80% 6%,100% 2%,99% 50%,100% 94%,74% 100%,46% 95%,20% 100%,0 96%,1% 50%)}
+.hero .tape{background:var(--ink);color:var(--cream);display:table}
+.film img{border-color:var(--ink)}
+
+/* Especiales: noticiero en vivo (16:9) */
+.especiales{background:var(--ink);color:var(--cream);position:relative;overflow:hidden}
+.especiales .sec-head{border-color:var(--orange)}
+.especiales .sec-head .track-label{color:var(--orange)}
+.especiales .sec-head h2 em{color:var(--ink)}
+.especiales .sec-head p{color:#CFC3A6}
+.especiales .sec-head p strong{color:var(--cream)}
+.live{display:inline-flex;align-items:center;gap:8px;background:#E0261B;color:#fff;font:700 12px var(--f-body);letter-spacing:.18em;text-transform:uppercase;padding:6px 12px;border-radius:3px}
+.live::before{content:"";width:8px;height:8px;border-radius:50%;background:#fff;animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.live::before{animation:none}}
+.sp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px}
+.sp{margin:0}
+.tv{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000;box-shadow:0 0 0 6px var(--cream),12px 14px 0 6px var(--orange)}
+.tv video{width:100%;height:100%;object-fit:cover;display:block}
+.sp figcaption{margin-top:30px}
+.sp .piece-head .code{background:var(--orange)}
+.sp .fmt{color:#B9AE93}
+.sp h3{font-size:clamp(30px,3.2vw,42px);line-height:.92;margin:16px 0 10px;color:var(--cream)}
+.sp .why{color:#CFC3A6}
+.sp .chip{background:var(--cream);color:var(--ink)}
+.sp .copy{border-color:var(--orange)}
+.sp .copy h4{color:#B9AE93}
+.sp .copy p{color:#E6DAC0}
+.mini{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin-top:14px;font-size:14px}
+.mini dt{font:500 10.5px var(--f-body);letter-spacing:.28em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.mini dd{margin:0;font-weight:500}
+.sp .mini dt{color:#B9AE93}.sp .mini dd{color:var(--cream)}
+.chip.tx::before{background:var(--orange)}
+.badge{display:inline-block;margin-left:auto;font:700 11px var(--f-body);letter-spacing:.2em;text-transform:uppercase;border:2px solid var(--ink);padding:5px 10px;border-radius:999px}
+@media (max-width:720px){.sp-grid{grid-template-columns:1fr;gap:56px}.tv{box-shadow:0 0 0 5px var(--cream),7px 9px 0 5px var(--orange);margin-right:8px}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-bar"><span class="logo" role="img" aria-label="Gighopp"></span><span class="track-label">Presentación de material · 30 nov – 6 dic 2026</span></div>
+    <h1><span class="big">Windows Pros</span><span class="sub">Material para Texas</span></h1>
+    <span class="tape">Próximo a publicarse</span>
+    <p class="hero-lede">Esto es lo que vamos a publicar en Meta para <strong>Texas</strong>: <strong>dos noticieros especiales</strong> grabados en una tienda de ventanas y <strong>seis videos nuevos</strong> con distintos ángulos. Todos llevan al formulario para que el dueño de casa revise si califica para cambiar sus ventanas.</p>
+    <div class="stats">
+      <div class="stat"><b>8</b><span class="track-label">videos</span></div>
+      <div class="stat"><b>2</b><span class="track-label">especiales</span></div>
+      <div class="stat"><b>6</b><span class="track-label">ángulos nuevos</span></div>
+      <div class="stat"><b>TX</b><span class="track-label">Texas</span></div>
+    </div>
+    <div class="film" aria-hidden="true"><img src="t/p01.jpg" alt=""><img src="t/p04.jpg" alt=""><img src="t/p02.jpg" alt=""><img src="t/p06.jpg" alt=""><img src="t/p05.jpg" alt=""><img src="t/p03.jpg" alt=""></div>
+  </div>
+</header>
+
+<main>
+<section class="especiales" id="especiales">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="live">En vivo</span><h2 style="margin-top:18px">Especiales <em>noticiero Texas</em></h2></div>
+      <p>Las dos piezas fuertes de la semana: un reporte <strong>“en vivo” desde una tienda de ventanas</strong>, uno con reportera y otro con reportero. Formato horizontal de noticiero, pensado para frenar el scroll.</p>
+    </div>
+    <div class="sp-grid"><figure class="sp"><div class="tv"><video playsinline preload="none" poster="t/e1.jpg" data-blob="a/e1.mp4" aria-label="Reportera en vivo"></video></div><figcaption>
+  <div class="piece-head"><span class="code">E1</span><span class="fmt track-label">Reportera · 16:9 · 56 s</span></div>
+  <h3>Reportera en vivo</h3><p class="why">Una reportera transmite “en vivo” desde una tienda de ventanas en Texas, con el titular del programa de reemplazo de ventanas en mal estado, y cierra invitando a llenar el formulario.</p>
+  <div class="where"><span class="chip tx">Texas</span><span class="chip tx">Formulario</span></div>
+  <div class="copy"><h4 class="track-label">Texto principal</h4><p>Antes de pagar de tu bolsillo por ventanas nuevas, revisa si calificas.</p><p>Windows Pros tiene un programa de reemplazo de ventanas para dueños de casa en Texas: si calificas, cambias todas tus ventanas sin dar dinero de entrada.</p><p>👉 Haz clic aquí abajo y llena el formulario para más información.</p></div><dl class="mini"><dt>Título</dt><dd>Dueños de casa en Texas</dd><dt>Descripción</dt><dd>Si calificas, sin dar dinero de entrada.</dd></dl></figcaption></figure><figure class="sp"><div class="tv"><video playsinline preload="none" poster="t/e2.jpg" data-blob="a/e2.mp4" aria-label="Reportero en vivo"></video></div><figcaption>
+  <div class="piece-head"><span class="code">E2</span><span class="fmt track-label">Reportero · 16:9 · 59 s</span></div>
+  <h3>Reportero en vivo</h3><p class="why">Un reportero desde el mismo pasillo de ventanas, con su propio titular. Dos voces distintas para la misma idea, y Meta le muestra a cada persona la que mejor le funcione.</p>
+  <div class="where"><span class="chip tx">Texas</span><span class="chip tx">Formulario</span></div>
+  <div class="copy"><h4 class="track-label">Texto principal</h4><p>Antes de pagar de tu bolsillo por ventanas nuevas, revisa si calificas.</p><p>Windows Pros tiene un programa de reemplazo de ventanas para dueños de casa en Texas: si calificas, cambias todas tus ventanas sin dar dinero de entrada.</p><p>👉 Haz clic aquí abajo y llena el formulario para más información.</p></div><dl class="mini"><dt>Título</dt><dd>Dueños de casa en Texas</dd><dt>Descripción</dt><dd>Si calificas, sin dar dinero de entrada.</dd></dl></figcaption></figure></div>
+  </div>
+</section>
+
+<section class="pieces" id="material">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="track-label">Material de la semana</span><h2>Seis ángulos <em>para Texas</em></h2></div>
+      <p>Seis formas distintas de contar la misma oferta: <strong>cambiar las ventanas sin dar dinero de entrada, si calificas</strong>. Un asesor, dos testimonios de mamá, dos noticieros y un video de preguntas rápidas.</p>
+    </div>
+    <article class="piece" id="p01">
+      <div class="piece-visual"><div class="phone"><video playsinline preload="none" poster="t/p01.jpg" data-blob="a/p01.mp4" aria-label="Asesor a cámara"></video></div></div>
+      <div class="piece-info">
+        <div class="piece-head"><span class="code">P01</span><span class="fmt track-label">Video · 9:16 · 39 s</span></div>
+        <h3>Asesor a cámara</h3>
+        <p class="why">Un asesor, frente a una casa de ladrillo, habla directo a cámara: el frío que se mete aunque las ventanas estén cerradas, la calefacción que no alcanza y el programa para cambiarlas si la familia califica.</p>
+        <div class="where"><span class="chip tx">Texas</span><span class="chip plain">Facebook e Instagram</span></div>
+        <div class="copy"><h4 class="track-label">Texto principal</h4><p>Tu casa tiene más de 10 años y el frío se mete por las ventanas, aunque estén cerradas.</p><p>Subes la calefacción… y la casa sigue fría.</p><p>Cambiar todas las ventanas cuesta, y muchas familias terminan aguantando otro invierno.</p><p>Con el programa de reemplazo de ventanas de Windows Pros, si calificas, puedes cambiar tus ventanas sin dar dinero de entrada.</p><p>👉 Haz clic y llena el formulario para que revisemos tu caso.</p></div><dl class="mini"><dt>Título</dt><dd>¿Tu casa tiene más de 10 años?</dd><dt>Descripción</dt><dd>Para dueños de casas con más de 10 años.</dd></dl>
+      </div>
+    </article>
+    <article class="piece" id="p02">
+      <div class="piece-visual"><div class="phone"><video playsinline preload="none" poster="t/p02.jpg" data-blob="a/p02.mp4" aria-label="Mamá testimonial · exterior"></video></div></div>
+      <div class="piece-info">
+        <div class="piece-head"><span class="code">P02</span><span class="fmt track-label">Video selfie · 9:16 · 21 s</span></div>
+        <h3>Mamá testimonial · exterior</h3>
+        <p class="why">Una señora se graba con su celular frente a su casa y le cuenta a la gente, como lo haría con una vecina, que puede revisar si califica para cambiar sus ventanas viejas.</p>
+        <div class="where"><span class="chip tx">Texas</span><span class="chip plain">Facebook e Instagram</span></div>
+        <div class="copy"><h4 class="track-label">Texto principal</h4><p>Ventanas viejas = frío adentro y recibo más alto.</p><p>Si eres dueño de casa en Texas y no has cambiado tus ventanas por el costo, revisa si calificas para el programa de reemplazo de Windows Pros.</p><p>Si calificas, las cambias sin dar dinero de entrada.</p><p>👉 Haz clic y llena el formulario.</p></div><dl class="mini"><dt>Título</dt><dd>¿Ventanas viejas? Revisa si calificas</dd><dt>Descripción</dt><dd>Windows Pros · reemplazo de ventanas en Texas.</dd></dl>
+      </div>
+    </article>
+    <article class="piece" id="p03">
+      <div class="piece-visual"><div class="phone"><video playsinline preload="none" poster="t/p03.jpg" data-blob="a/p03.mp4" aria-label="Mamá testimonial · sala de su casa"></video></div></div>
+      <div class="piece-info">
+        <div class="piece-head"><span class="code">P03</span><span class="fmt track-label">Video selfie · 9:16 · 21 s</span></div>
+        <h3>Mamá testimonial · sala de su casa</h3>
+        <p class="why">El mismo mensaje, ahora grabado dentro de la sala de su casa. Dos escenarios para ver cuál conecta mejor con los dueños de casa de Texas.</p>
+        <div class="where"><span class="chip tx">Texas</span><span class="chip plain">Facebook e Instagram</span></div>
+        <div class="copy"><h4 class="track-label">Texto principal</h4><p>¿Se te mete el frío por las ventanas viejas y no las has cambiado por lo que cuesta?</p><p>No eres la única familia.</p><p>Con el programa de reemplazo de ventanas de Windows Pros, si calificas, puedes cambiar todas tus ventanas sin dar dinero de entrada.</p><p>👉 Haz clic aquí abajo y llena el formulario para revisar tu caso.</p></div><dl class="mini"><dt>Título</dt><dd>Que el frío se quede afuera</dd><dt>Descripción</dt><dd>Si calificas, sin dar dinero de entrada.</dd></dl>
+      </div>
+    </article>
+    <article class="piece" id="p04">
+      <div class="piece-visual"><div class="phone"><video playsinline preload="none" poster="t/p04.jpg" data-blob="a/p04.mp4" aria-label="Noticiero con presentadora"></video></div></div>
+      <div class="piece-info">
+        <div class="piece-head"><span class="code">P04</span><span class="fmt track-label">Video · 9:16 · 32 s</span></div>
+        <h3>Noticiero con presentadora</h3>
+        <p class="why">Una presentadora en un set de noticias abre con “¿Tú que eres dueño de casa?” y lleva la atención al cambio total de ventanas para los dueños de casa en Dallas.</p>
+        <div class="where"><span class="chip tx">Texas</span><span class="chip plain">Facebook e Instagram</span></div>
+        <div class="copy"><h4 class="track-label">Texto principal</h4><p>¿Eres dueño de casa en Texas? No cambies tus ventanas sin recibir antes esta información.</p><p>Con el programa de reemplazo de ventanas de Windows Pros, si calificas, puedes cambiar todas las ventanas de tu casa sin dar dinero de entrada.</p><p>👉 Llena el formulario y te contactamos para darte toda la información.</p></div><dl class="mini"><dt>Título</dt><dd>No cambies tus ventanas sin ver esto</dd><dt>Descripción</dt><dd>Para dueños de casa en Texas.</dd></dl>
+      </div>
+    </article>
+    <article class="piece" id="p05">
+      <div class="piece-visual"><div class="phone"><video playsinline preload="none" poster="t/p05.jpg" data-blob="a/p05.mp4" aria-label="Noticiero solo con imágenes"></video></div></div>
+      <div class="piece-info">
+        <div class="piece-head"><span class="code">P05</span><span class="fmt track-label">Video · 9:16 · 25 s</span></div>
+        <h3>Noticiero solo con imágenes</h3>
+        <p class="why">Formato de reporte local sin presentadora: una dueña de casa junto a su ventana, el recibo de luz, la instalación de ventanas nuevas y el llamado a llenar el formulario.</p>
+        <div class="where"><span class="chip tx">Texas</span><span class="chip plain">Facebook e Instagram</span></div>
+        <div class="copy"><h4 class="track-label">Texto principal</h4><p>Si tus ventanas dejan pasar frío o calor, lo pagas cada mes en tu recibo de luz.</p><p>Dueño de casa en Texas: revisa si calificas para el programa de reemplazo de ventanas de Windows Pros.</p><p>Si calificas, cambias todas tus ventanas sin dar dinero de entrada.</p><p>👉 Llena el formulario y te contactamos.</p></div><dl class="mini"><dt>Título</dt><dd>Tus ventanas suben tu recibo</dd><dt>Descripción</dt><dd>Para dueños de casa en Texas.</dd></dl>
+      </div>
+    </article>
+    <article class="piece" id="p06">
+      <div class="piece-visual"><div class="phone"><video playsinline preload="none" poster="t/p06.jpg" data-blob="a/p06.mp4" aria-label="“Responde 3 preguntas”"></video></div></div>
+      <div class="piece-info">
+        <div class="piece-head"><span class="code">P06</span><span class="fmt track-label">Video · 9:16 · 57 s</span></div>
+        <h3>“Responde 3 preguntas”</h3>
+        <p class="why">Un señor frente a su casa plantea tres preguntas rápidas: si la casa tiene más de 10 años, si las ventanas dejan entrar el frío y si no las ha cambiado por el costo. Si todas son sí, lo invita a revisar si califica.</p>
+        <div class="where"><span class="chip tx">Texas</span><span class="chip plain">Facebook e Instagram</span></div>
+        <div class="copy"><h4 class="track-label">Texto principal</h4><p>¿Podrías cambiar todas tus ventanas sin dar dinero de entrada?</p><p>Responde estas 3 preguntas:<br>1. ¿Eres dueño de una casa en Texas con más de 10 años?<br>2. ¿Tus ventanas están deterioradas y dejan entrar el frío aunque estén cerradas?<br>3. ¿No las has cambiado por el costo?</p><p>Si respondiste que sí, revisa si calificas para el programa de reemplazo de ventanas de Windows Pros.</p><p>👉 Haz clic y llena el formulario para que revisemos tu caso.</p></div><dl class="mini"><dt>Título</dt><dd>Responde estas 3 preguntas</dd><dt>Descripción</dt><dd>Para casas con más de 10 años en Texas.</dd></dl>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="montaje" id="montaje">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="track-label">Dónde va a correr</span><h2>Montaje <em>en Meta</em></h2></div>
+      <p>Las ocho piezas se suben a las campañas de <strong>Texas</strong>, con formulario instantáneo. Cada contacto entra directo al CRM.</p>
+    </div>
+    <div class="map">
+      <div class="camp"><h3>Texas</h3><p class="set track-label">Campaña de formulario</p><ul><li><b>E1</b>Reportera en vivo</li><li><b>E2</b>Reportero en vivo</li><li><b>P01</b>Asesor a cámara</li><li><b>P02</b>Mamá testimonial · exterior</li><li><b>P03</b>Mamá testimonial · sala de su casa</li><li><b>P04</b>Noticiero con presentadora</li><li><b>P05</b>Noticiero solo con imágenes</li><li><b>P06</b>“Responde 3 preguntas”</li></ul></div>
+      <div class="camp"><h3>Cómo funciona</h3><p class="set track-label">Del anuncio a la cita</p><ul>
+        <li><b>1</b>La persona ve el video en Facebook o Instagram.</li>
+        <li><b>2</b>Toca el botón y llena el formulario sin salir de la app.</li>
+        <li><b>3</b>El contacto entra al CRM al instante.</li>
+        <li><b>4</b>El equipo la llama, revisa su caso y agenda la inspección.</li></ul></div>
+    </div>
+    <div class="zone"><span class="track-label">Zona y público</span>
+      <p>Texas · Dallas-Ft. Worth</p>
+      <small>Solo personas que viven en la zona. Ya no se muestra a quienes solo están de paso, para que no lleguen contactos de fuera del área.</small></div>
+    <div class="specs">
+      <div class="spec"><span class="track-label">Destino</span><p>Formulario instantáneo. El botón nunca lleva al teléfono.</p></div>
+      <div class="spec"><span class="track-label">Textos</span><p>Texto, título y descripción que explican la oferta, ajustados a Texas y al invierno.</p></div>
+      <div class="spec"><span class="track-label">Medición</span><p>Las citas del CRM vuelven a Meta, para que aprenda qué contactos sí avanzan.</p></div>
+      <div class="spec"><span class="track-label">Formato</span><p>Videos en su formato original, sin recortes automáticos.</p></div>
+      <div class="spec"><span class="track-label">Ubicaciones</span><p>Facebook e Instagram.</p></div>
+      <div class="spec"><span class="track-label">Ubicación</span><p>Sin expansión fuera del área.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><div class="sign"><span class="logo" role="img" aria-label="Gighopp"></span><span class="track-label tagline">Agencia de marketing · Creatividad e ingeniería</span></div><span class="track-label">Para Windows Pros · 30 nov – 6 dic 2026</span></div></footer>
+
+<script>
+(function(){
+  /* Load each video as a blob from the page's own files, so phones don't depend on range requests. */
+  const vids=[...document.querySelectorAll('video[data-blob]')];
+  const load=v=>{
+    if(v.dataset.state)return; v.dataset.state='loading';
+    fetch(v.dataset.blob).then(r=>{if(!r.ok)throw new Error(r.status);return r.blob()})
+      .then(b=>{v.src=URL.createObjectURL(b.type?b:new Blob([b],{type:'video/mp4'}));v.dataset.state='ready';v.load()})
+      .catch(()=>{v.src=v.dataset.blob;v.dataset.state='direct'});
+  };
+  if('IntersectionObserver' in window){
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){load(e.target);io.unobserve(e.target)}}),{rootMargin:'800px 0px'});
+    vids.forEach(v=>io.observe(v));
+  } else vids.forEach(load);
+  vids.forEach(v=>v.addEventListener('play',()=>vids.forEach(o=>{if(o!==v)o.pause()})));
+
+  /* Custom controls: play, progress, mute. No download option. */
+  vids.forEach(v=>{
+    v.removeAttribute('controls');v.setAttribute('disablepictureinpicture','');v.setAttribute('controlslist','nodownload noremoteplayback noplaybackrate');
+    const w=document.createElement('div');w.className='vp';v.parentNode.insertBefore(w,v);w.appendChild(v);
+    const b=document.createElement('button');b.className='vbtn';b.setAttribute('aria-label','Reproducir o pausar');b.innerHTML='<span></span>';
+    const bar=document.createElement('div');bar.className='vbar';bar.innerHTML='<i></i>';
+    const m=document.createElement('button');m.className='vmute';m.textContent='🔊';m.setAttribute('aria-label','Silenciar');
+    w.append(b,bar,m);
+    b.onclick=()=>{load(v);v.paused?v.play():v.pause()};
+    v.addEventListener('play',()=>w.classList.add('playing'));v.addEventListener('pause',()=>w.classList.remove('playing'));v.addEventListener('ended',()=>w.classList.remove('playing'));
+    v.addEventListener('timeupdate',()=>{if(v.duration)bar.firstChild.style.width=(v.currentTime/v.duration*100)+'%'});
+    bar.onclick=e=>{const r=bar.getBoundingClientRect();if(v.duration)v.currentTime=(e.clientX-r.left)/r.width*v.duration};
+    m.onclick=()=>{v.muted=!v.muted;m.textContent=v.muted?'🔇':'🔊'};
+  });
+  document.addEventListener('contextmenu',e=>{if(e.target.closest('.vp,video'))e.preventDefault()});
+})();
+</script>
+</body>
+</html>
