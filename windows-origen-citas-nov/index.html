@@ -1,0 +1,128 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Origen de las citas</title><meta name="description" content="Cruce de las citas de Dallas y Chicago (15–30 de noviembre de 2026) con el CRM para ver qué anuncio trajo cada una.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto:wght@400;500;700&display=swap">
+<style>
+/* Gighopp brand system 2027: Pantone 1365 C orange, 7401 C cream, black.
+   Display = Impact (Anton as the web fallback), body = Roboto. */
+:root{
+  --orange:#FDB549;
+  --orange-2:#F3A42C;
+  --cream:#F6DFA9;
+  --cream-2:#FBF1D6;
+  --paper:#FCFAF4;
+  --ink:#0B0B0B;
+  --ink-2:#3A352C;
+  --muted:#5E564A;
+  --rule:#E6D9B8;
+  --f-display:Impact,"Anton","Haettenschweiler","Arial Narrow Bold",sans-serif;
+  --f-body:"Roboto",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.55 var(--f-body);-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);font-weight:400;text-transform:uppercase;margin:0;text-wrap:balance}
+.track-label{font:500 11px/1.2 var(--f-body);letter-spacing:.34em;text-transform:uppercase}
+
+/* Brand marks, drawn as masks so they can take any brand color */
+.logo{display:inline-block;background:currentColor;-webkit-mask:url(b/logo.png) center/contain no-repeat;mask:url(b/logo.png) center/contain no-repeat;aspect-ratio:778/179}
+.gmark{display:inline-block;background:currentColor;-webkit-mask:url(b/g.png) center/contain no-repeat;mask:url(b/g.png) center/contain no-repeat;aspect-ratio:314/272}
+
+/* Torn cream tape, as in the brand's quote labels */
+.tape{display:inline-block;background:var(--cream);color:var(--ink);font-family:var(--f-display);text-transform:uppercase;line-height:1;padding:.42em .7em .36em;
+  clip-path:polygon(0 6%,3% 0,22% 4%,40% 0,63% 5%,84% 0,100% 4%,99% 52%,100% 96%,78% 100%,55% 95%,33% 100%,12% 96%,0 100%,1% 48%);box-shadow:0 2px 0 rgba(0,0,0,.08)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;background:linear-gradient(rgba(253,181,73,.62),rgba(253,181,73,.62)),var(--orange) url(b/paper.jpg) center/cover;color:var(--ink);padding-top:26px}
+.hero::before{display:none;content:"";position:absolute;inset:-20% -30% -20% 20%;pointer-events:none;
+  background:repeating-radial-gradient(circle at 92% 50%,rgba(246,223,169,.0) 0 58px,rgba(246,223,169,.38) 58px 116px);opacity:.9}
+.hero .wrap{position:relative}
+.hero-bar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.hero-bar .logo{width:150px;color:var(--ink)}
+.hero h1{font-size:clamp(58px,12.5vw,176px);line-height:.9;letter-spacing:.005em;margin-top:64px}
+.hero h1 span{display:block}
+.hero h1 .big{font-size:clamp(50px,15vw,214px);line-height:.88;color:var(--ink);white-space:nowrap}
+.hero h1 .sub{font-size:clamp(28px,5.4vw,78px);line-height:.95;margin-top:.14em;color:#fff}
+.hero .tape{font-size:clamp(20px,3.2vw,38px);transform:rotate(-1.6deg);margin-top:22px}
+.hero-lede{max-width:56ch;font-size:18px;margin:30px 0 0;color:var(--ink-2)}
+.hero-lede strong{color:var(--ink);font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:40px}
+.stat{background:var(--ink);color:var(--cream);padding:18px 18px 16px;border-radius:4px}
+.stat b{display:block;font-family:var(--f-display);font-weight:400;font-size:52px;line-height:.95;color:var(--orange);font-variant-numeric:tabular-nums}
+.stat span{color:var(--cream)}
+.film{display:flex;gap:8px;margin-top:34px;transform:translateX(-3%);width:106%}
+.film img{flex:1 1 0;min-width:0;aspect-ratio:4/5;object-fit:cover;border-radius:6px 6px 0 0;border:3px solid var(--ink);border-bottom:0}
+
+/* ---------- Sections ---------- */
+section{padding-block:76px}
+.sec-head{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:20px 48px;align-items:end;border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:38px}
+.sec-head .track-label{color:var(--ink-2)}
+.sec-head h2{font-size:clamp(42px,6.4vw,84px);line-height:.92;margin-top:12px}
+.sec-head h2 em{font-style:normal;display:inline-block;background:var(--orange);padding:.06em .14em .02em;margin-top:.1em;line-height:.9}
+.sec-head p{margin:0;color:var(--muted);max-width:58ch}
+.sec-head p strong{color:var(--ink);font-weight:700}
+
+
+.hero{background:rgb(250,229,177) url(b/ondas.jpg?v=3) right center/cover no-repeat}
+.hero h1 .sub{display:table;color:var(--ink);background:var(--orange);padding:.12em .3em .06em;margin-top:.16em}
+.hero .tape{background:var(--ink);color:var(--cream);display:table}
+.city:nth-of-type(even){background:var(--cream-2)}
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:44px}
+.kpis div{background:var(--ink);color:var(--cream);border-radius:4px;padding:14px 16px}
+.kpis b{display:block;font-family:var(--f-display);font-weight:400;font-size:clamp(30px,3.6vw,46px);line-height:1;color:var(--orange);font-variant-numeric:tabular-nums}
+.kpis .track-label{color:var(--cream);font-size:10px}
+h3.sub{font-size:clamp(24px,2.6vw,32px);margin:0 0 14px}
+.legend{font-size:13px;color:var(--muted);margin:0 0 16px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.legend i{display:inline-block;width:14px;height:10px;background:var(--ink);margin-right:6px}.legend i.o{background:var(--orange)}
+.bars{display:flex;flex-direction:column;gap:12px;margin-bottom:50px}
+.bar{display:grid;grid-template-columns:minmax(200px,320px) 1fr;gap:18px;align-items:center}
+.bl b{display:block;font-family:var(--f-display);font-weight:400;font-size:20px;line-height:1.05;text-transform:uppercase}
+.bl span{font-size:13px;color:var(--muted)}.bl em{font-style:normal;color:var(--ink);font-weight:700;background:var(--orange);padding:0 5px;border-radius:2px}
+.bt{position:relative;height:26px;background:var(--paper);border:2px solid var(--ink);border-radius:3px;overflow:hidden}
+.bt i{position:absolute;left:0;top:0;bottom:0;background:var(--ink)}.bt i.o{background:var(--orange);top:6px;bottom:6px}
+.two{display:grid;grid-template-columns:1.1fr 1fr;gap:40px}
+table{width:100%;border-collapse:collapse;background:var(--paper);border:2px solid var(--ink)}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);font-size:14px}
+th{background:var(--ink);color:var(--cream);font:700 10.5px var(--f-body);letter-spacing:.16em;text-transform:uppercase}
+td+td,th+th{text-align:right;font-variant-numeric:tabular-nums;width:1%;white-space:nowrap}
+.ventas,.notes{list-style:none;margin:0 0 32px;padding:0;display:flex;flex-direction:column;gap:10px}
+.ventas li{background:var(--orange);border:2px solid var(--ink);border-radius:4px;padding:10px 14px}
+.ventas b{display:block;font-family:var(--f-display);font-weight:400;font-size:20px;text-transform:uppercase;line-height:1.05}
+.ventas span{font-size:13px;color:var(--ink-2)}
+.notes li{padding-left:16px;border-left:4px solid var(--orange);font-size:15px;line-height:1.5}
+.method{color:var(--muted);font-size:14px;max-width:85ch;line-height:1.6}
+@media (max-width:860px){.two{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.bar{grid-template-columns:1fr;gap:6px}.sec-head{grid-template-columns:1fr}.hero h1{margin-top:44px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}section{padding-block:56px}}
+</style></head><body>
+<header class="hero"><div class="wrap">
+<div class="hero-bar"><span class="logo" role="img" aria-label="Gighopp"></span><span class="track-label">Estudio de citas · 15 – 30 nov 2026</span></div>
+<h1><span class="big">Windows Pros</span><span class="sub">¿De dónde vienen las citas?</span></h1>
+<span class="tape">Dallas y Chicago · cruce con el CRM</span>
+<p class="hero-lede">Tomamos las <strong>113 citas</strong> de la hoja de la última quincena de noviembre y buscamos cada una en el CRM para ver <strong>qué anuncio y qué conjunto trajo al lead</strong>.</p>
+<div class="stats"><div class="stat"><b>61</b><span class="track-label">citas Dallas</span></div><div class="stat"><b>52</b><span class="track-label">citas Chicago</span></div><div class="stat"><b>6</b><span class="track-label">ventas</span></div><div class="stat"><b>102</b><span class="track-label">cruzadas</span></div></div>
+</div></header>
+<main><section class="city" id="dallas"><div class="wrap">
+<div class="sec-head"><div><span class="track-label">15 – 30 de noviembre</span><h2>Dallas</h2></div><p>Cada cita de la hoja se buscó en el CRM para ver el anuncio que trajo al lead. Se tomó la última fuente de atribución del contacto.</p></div>
+<div class="kpis"><div><b>61</b><span class="track-label">citas agendadas</span></div><div><b>56</b><span class="track-label">cruzadas con el CRM</span></div><div><b>30</b><span class="track-label">se presentaron</span></div><div><b>2</b><span class="track-label">ventas</span></div><div><b>66%</b><span class="track-label">de leads nuevos (nov)</span></div></div>
+<h3 class="sub">¿Qué anuncio trajo cada cita?</h3><p class="legend"><i></i> Citas agendadas <i class="o"></i> Se presentaron (no cerró, mal crédito o venta)</p>
+<div class="bars"><div class="bar"><div class="bl"><b>Noticiero de estudio</b><span>22 citas · 11 se presentaron · <em>1 venta</em></span></div><div class="bt"><i style="width:100.0%"></i><i class="o" style="width:50.0%"></i></div></div><div class="bar"><div class="bl"><b>Mamá Condado v3</b><span>8 citas · 3 se presentaron</span></div><div class="bt"><i style="width:36.4%"></i><i class="o" style="width:13.6%"></i></div></div><div class="bar"><div class="bl"><b>Noticiero hombre Lowes</b><span>7 citas · 4 se presentaron · <em>1 venta</em></span></div><div class="bt"><i style="width:31.8%"></i><i class="o" style="width:18.2%"></i></div></div><div class="bar"><div class="bl"><b>Fila en Lowe&#x27;s</b><span>4 citas · 1 se presentaron</span></div><div class="bt"><i style="width:18.2%"></i><i class="o" style="width:4.5%"></i></div></div><div class="bar"><div class="bl"><b>Rubia prepara para invierno</b><span>3 citas · 1 se presentaron</span></div><div class="bt"><i style="width:13.6%"></i><i class="o" style="width:4.5%"></i></div></div><div class="bar"><div class="bl"><b>Ventana moderna</b><span>3 citas · 3 se presentaron</span></div><div class="bt"><i style="width:13.6%"></i><i class="o" style="width:13.6%"></i></div></div><div class="bar"><div class="bl"><b>Rubia - Video nuevo</b><span>2 citas · 1 se presentaron</span></div><div class="bt"><i style="width:9.1%"></i><i class="o" style="width:4.5%"></i></div></div><div class="bar"><div class="bl"><b>Mexicano 2</b><span>2 citas · 1 se presentaron</span></div><div class="bt"><i style="width:9.1%"></i><i class="o" style="width:4.5%"></i></div></div><div class="bar"><div class="bl"><b>Rubia - Ventanas</b><span>2 citas · 1 se presentaron</span></div><div class="bt"><i style="width:9.1%"></i><i class="o" style="width:4.5%"></i></div></div><div class="bar"><div class="bl"><b>UGC Invierno modelo</b><span>1 citas · 0 se presentaron</span></div><div class="bt"><i style="width:4.5%"></i><i class="o" style="width:0.0%"></i></div></div><div class="bar"><div class="bl"><b>Rubia video nuevo 2026</b><span>1 citas · 1 se presentaron</span></div><div class="bt"><i style="width:4.5%"></i><i class="o" style="width:4.5%"></i></div></div><div class="bar"><div class="bl"><b>Home Depot</b><span>1 citas · 1 se presentaron</span></div><div class="bt"><i style="width:4.5%"></i><i class="o" style="width:4.5%"></i></div></div></div>
+<div class="two"><div><h3 class="sub">Por conjunto de anuncios</h3><table><thead><tr><th>Conjunto</th><th>Citas</th><th>Se presentaron</th><th>Ventas</th></tr></thead><tbody><tr><td>Dallas video Base 9</td><td>22</td><td>11</td><td>1</td></tr><tr><td>Dallas - Video Invierno</td><td>11</td><td>6</td><td>1</td></tr><tr><td>Dallas - Preparado invierno Triguena</td><td>8</td><td>3</td><td>—</td></tr><tr><td>Dallas Imagenes Base</td><td>4</td><td>1</td><td>—</td></tr><tr><td>Dallas - Video Invierno (2) - UGC</td><td>4</td><td>3</td><td>—</td></tr><tr><td>Dallas video base 4 (lookalike) 1%</td><td>2</td><td>2</td><td>—</td></tr><tr><td>Dallas venta directa</td><td>2</td><td>1</td><td>—</td></tr><tr><td>Dallas video Base 10</td><td>1</td><td>0</td><td>—</td></tr><tr><td>Dallas Videos Base</td><td>1</td><td>0</td><td>—</td></tr><tr><td>Dallas imagenes base 4 (lookalike) 1%</td><td>1</td><td>1</td><td>—</td></tr></tbody></table></div>
+<div><h3 class="sub">De dónde salieron las ventas</h3><ul class="ventas"><li><b>Noticiero hombre Lowes</b><span>Conjunto: Dallas - Video Invierno · lead del Nov 19, 2026 · cita del 23 nov</span></li><li><b>Noticiero de estudio</b><span>Conjunto: Dallas video Base 9 · lead del Nov 24, 2026 · cita del 29 nov</span></li></ul><h3 class="sub">Lo que vemos</h3><ul class="notes"><li><b>El Noticiero de estudio es el que más citas trae:</b> 22 de 56 (39%), todas del conjunto “Dallas video Base 9”, con 1 de las 2 ventas.</li><li><b>El conjunto “Dallas - Video Invierno” es el segundo:</b> 11 citas entre Noticiero hombre Lowes, Rubia prepara para invierno y Rubia video nuevo 2026. Ahí está la otra venta (Noticiero hombre Lowes).</li><li><b>Mamá Condado v3 (Trigueña)</b> trajo 8 citas, se presentaron 3 y no hubo venta.</li><li><b>1 de cada 3 citas viene de leads viejos</b> (19 de 56, algunos de marzo o abril) que volvieron a llenar el formulario o se reactivaron.</li><li><b>En la hoja, 33 citas dicen “Condado” o están en blanco.</b> El CRM muestra que la mayoría eran del Noticiero de estudio (10) y de Mamá Condado v3 (8).</li></ul></div></div>
+</div></section><section class="city" id="chicago"><div class="wrap">
+<div class="sec-head"><div><span class="track-label">15 – 30 de noviembre</span><h2>Chicago</h2></div><p>Mismo cruce que en Dallas: cada cita de la hoja contra la última fuente de atribución del contacto en el CRM.</p></div>
+<div class="kpis"><div><b>52</b><span class="track-label">citas agendadas</span></div><div><b>46</b><span class="track-label">cruzadas con el CRM</span></div><div><b>37</b><span class="track-label">se presentaron</span></div><div><b>4</b><span class="track-label">ventas</span></div><div><b>59%</b><span class="track-label">de leads nuevos (nov)</span></div></div>
+<h3 class="sub">¿Qué anuncio trajo cada cita?</h3><p class="legend"><i></i> Citas agendadas <i class="o"></i> Se presentaron (no cerró, mal crédito o venta)</p>
+<div class="bars"><div class="bar"><div class="bl"><b>Mamá Condado v3</b><span>16 citas · 10 se presentaron</span></div><div class="bt"><i style="width:100.0%"></i><i class="o" style="width:62.5%"></i></div></div><div class="bar"><div class="bl"><b>Noticiero de estudio</b><span>6 citas · 6 se presentaron · <em>1 venta</em></span></div><div class="bt"><i style="width:37.5%"></i><i class="o" style="width:37.5%"></i></div></div><div class="bar"><div class="bl"><b>Rubia video nuevo 2026</b><span>4 citas · 3 se presentaron · <em>1 venta</em></span></div><div class="bt"><i style="width:25.0%"></i><i class="o" style="width:18.8%"></i></div></div><div class="bar"><div class="bl"><b>Rubia - Video nuevo</b><span>3 citas · 3 se presentaron</span></div><div class="bt"><i style="width:18.8%"></i><i class="o" style="width:18.8%"></i></div></div><div class="bar"><div class="bl"><b>Rubia prepara para invierno</b><span>3 citas · 1 se presentaron</span></div><div class="bt"><i style="width:18.8%"></i><i class="o" style="width:6.2%"></i></div></div><div class="bar"><div class="bl"><b>Home Depot</b><span>2 citas · 1 se presentaron</span></div><div class="bt"><i style="width:12.5%"></i><i class="o" style="width:6.2%"></i></div></div><div class="bar"><div class="bl"><b>Referido</b><span>2 citas · 1 se presentaron</span></div><div class="bt"><i style="width:12.5%"></i><i class="o" style="width:6.2%"></i></div></div><div class="bar"><div class="bl"><b>Wisconsin - Desantis</b><span>1 citas · 1 se presentaron · <em>1 venta</em></span></div><div class="bt"><i style="width:6.2%"></i><i class="o" style="width:6.2%"></i></div></div><div class="bar"><div class="bl"><b>Escudo</b><span>1 citas · 1 se presentaron · <em>1 venta</em></span></div><div class="bt"><i style="width:6.2%"></i><i class="o" style="width:6.2%"></i></div></div><div class="bar"><div class="bl"><b>Fila en Mendards</b><span>1 citas · 1 se presentaron</span></div><div class="bt"><i style="width:6.2%"></i><i class="o" style="width:6.2%"></i></div></div><div class="bar"><div class="bl"><b>Wisconsin - Rubia prepara para invierno - Copy 1</b><span>1 citas · 1 se presentaron</span></div><div class="bt"><i style="width:6.2%"></i><i class="o" style="width:6.2%"></i></div></div><div class="bar"><div class="bl"><b>UGC Invierno modelo</b><span>1 citas · 1 se presentaron</span></div><div class="bt"><i style="width:6.2%"></i><i class="o" style="width:6.2%"></i></div></div><div class="bar"><div class="bl"><b>Rubia - Ventanas</b><span>1 citas · 1 se presentaron</span></div><div class="bt"><i style="width:6.2%"></i><i class="o" style="width:6.2%"></i></div></div><div class="bar"><div class="bl"><b>Rubia - Ventanas - Invierno 2</b><span>1 citas · 1 se presentaron</span></div><div class="bt"><i style="width:6.2%"></i><i class="o" style="width:6.2%"></i></div></div><div class="bar"><div class="bl"><b>Bio Solutions - Nuevo Video</b><span>1 citas · 1 se presentaron</span></div><div class="bt"><i style="width:6.2%"></i><i class="o" style="width:6.2%"></i></div></div><div class="bar"><div class="bl"><b>Rubia - No compres paneles solares</b><span>1 citas · 0 se presentaron</span></div><div class="bt"><i style="width:6.2%"></i><i class="o" style="width:0.0%"></i></div></div><div class="bar"><div class="bl"><b>Dallas - Rubia prepara para invierno</b><span>1 citas · 1 se presentaron</span></div><div class="bt"><i style="width:6.2%"></i><i class="o" style="width:6.2%"></i></div></div></div>
+<div class="two"><div><h3 class="sub">Por conjunto de anuncios</h3><table><thead><tr><th>Conjunto</th><th>Citas</th><th>Se presentaron</th><th>Ventas</th></tr></thead><tbody><tr><td>Chicago - Preparado para iniverno Triguena</td><td>16</td><td>10</td><td>—</td></tr><tr><td>Chicago - Videos Inviernos</td><td>7</td><td>4</td><td>1</td></tr><tr><td>Chicago Videos Base (2)</td><td>6</td><td>5</td><td>—</td></tr><tr><td>Chicago</td><td>4</td><td>3</td><td>1</td></tr><tr><td>Chicago Videos Base - Copy</td><td>2</td><td>2</td><td>—</td></tr><tr><td>Chicago Videos Base</td><td>2</td><td>2</td><td>—</td></tr><tr><td>Chicago Imagenes Base</td><td>2</td><td>2</td><td>1</td></tr><tr><td>REFERIDO</td><td>2</td><td>1</td><td>—</td></tr><tr><td>Wisconsin - Video Inviernos</td><td>1</td><td>1</td><td>—</td></tr><tr><td>Chicago Videos Base (3) - UGC Invierno</td><td>1</td><td>1</td><td>—</td></tr><tr><td>Wisconsin Imagenes Base</td><td>1</td><td>1</td><td>1</td></tr><tr><td>Aurora y Chicago</td><td>1</td><td>1</td><td>—</td></tr><tr><td>Dallas - Video Invierno</td><td>1</td><td>1</td><td>—</td></tr></tbody></table></div>
+<div><h3 class="sub">De dónde salieron las ventas</h3><ul class="ventas"><li><b>Noticiero de estudio</b><span>Conjunto: Chicago · lead del Aug 6, 2025 · cita del 15 nov</span></li><li><b>Rubia video nuevo 2026</b><span>Conjunto: Chicago - Videos Inviernos · lead del Nov 9, 2026 · cita del 17 nov</span></li><li><b>Wisconsin - Desantis</b><span>Conjunto: Wisconsin Imagenes Base · lead del Feb 23, 2026 · cita del 17 nov</span></li><li><b>Escudo</b><span>Conjunto: Chicago Imagenes Base · lead del Oct 15, 2025 · cita del 23 nov</span></li></ul><h3 class="sub">Lo que vemos</h3><ul class="notes"><li><b>Mamá Condado v3 (Trigueña) es la que más citas trae:</b> 16 de 46 (35%) y se presentaron 10, pero no cerró ninguna. Casi todas quedaron en “no se pasó ni aplicación”.</li><li><b>El Noticiero de estudio rinde mejor:</b> 6 citas, las 6 se presentaron y 1 venta. Viene sobre todo de los conjuntos “Chicago Videos Base (2)” y “Chicago Videos Base - Copy”, y 5 de las 6 son leads nuevos de noviembre.</li><li><b>3 de las 4 ventas vinieron de leads viejos:</b> uno de agosto de 2025, uno de octubre de 2025 y uno de febrero de 2026. La base de datos sigue vendiendo.</li><li><b>La única venta de un lead nuevo</b> fue de Rubia video nuevo 2026 (conjunto “Chicago - Videos Inviernos”).</li><li><b>3 citas de Chicago entraron por anuncios de otro estado:</b> 2 de Wisconsin (una fue venta) y 1 de Dallas.</li><li><b>En 8 citas la hoja dice un anuncio y el CRM otro.</b> Casi siempre son leads viejos que la hoja anota con la campaña actual.</li></ul></div></div>
+</div></section>
+<section><div class="wrap"><h3 class="sub">Cómo se hizo</h3><p class="method">Cada fila de la hoja cuenta como una cita: si una persona se reagendó, aparece varias veces. “Se presentaron” suma las citas que terminaron en no cerró, mal crédito, venta o instalación cancelada. A cada cita se le asignó el anuncio de la <b>última fuente de atribución</b> del contacto en el CRM, que es lo que lo trajo de vuelta. “Leads nuevos” son los contactos creados en noviembre de 2026. No se encontraron en el CRM 5 citas de Dallas y 6 de Chicago (nombres escritos distinto o contactos de otra cuenta). En las capturas no venían los días 25, 26 y 27 de noviembre.</p></div></section>
+</main>
+<footer><div class="wrap"><div class="sign"><span class="logo" role="img" aria-label="Gighopp"></span><span class="track-label tagline">Agencia de marketing · Creatividad e ingeniería</span></div><span class="track-label">Uso interno · Windows Pros</span></div></footer>
+</body></html>
