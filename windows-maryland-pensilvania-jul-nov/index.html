@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Windows Pros · Maryland y Pensilvania</title>
+<meta name="description" content="Todo lo que Gighopp subió para Windows Pros en Maryland y Pensilvania de julio a noviembre de 2026, mes por mes.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto:wght@400;500;700&display=swap">
+<style>
+/* Gighopp brand system 2027: Pantone 1365 C orange, 7401 C cream, black.
+   Display = Impact (Anton as the web fallback), body = Roboto. */
+:root{
+  --orange:#FDB549;
+  --orange-2:#F3A42C;
+  --cream:#F6DFA9;
+  --cream-2:#FBF1D6;
+  --paper:#FCFAF4;
+  --ink:#0B0B0B;
+  --ink-2:#3A352C;
+  --muted:#5E564A;
+  --rule:#E6D9B8;
+  --f-display:Impact,"Anton","Haettenschweiler","Arial Narrow Bold",sans-serif;
+  --f-body:"Roboto",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.55 var(--f-body);-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);font-weight:400;text-transform:uppercase;margin:0;text-wrap:balance}
+.track-label{font:500 11px/1.2 var(--f-body);letter-spacing:.34em;text-transform:uppercase}
+
+/* Brand marks, drawn as masks so they can take any brand color */
+.logo{display:inline-block;background:currentColor;-webkit-mask:url(b/logo.png) center/contain no-repeat;mask:url(b/logo.png) center/contain no-repeat;aspect-ratio:778/179}
+.gmark{display:inline-block;background:currentColor;-webkit-mask:url(b/g.png) center/contain no-repeat;mask:url(b/g.png) center/contain no-repeat;aspect-ratio:314/272}
+
+/* Torn cream tape, as in the brand's quote labels */
+.tape{display:inline-block;background:var(--cream);color:var(--ink);font-family:var(--f-display);text-transform:uppercase;line-height:1;padding:.42em .7em .36em;
+  clip-path:polygon(0 6%,3% 0,22% 4%,40% 0,63% 5%,84% 0,100% 4%,99% 52%,100% 96%,78% 100%,55% 95%,33% 100%,12% 96%,0 100%,1% 48%);box-shadow:0 2px 0 rgba(0,0,0,.08)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;background:linear-gradient(rgba(253,181,73,.62),rgba(253,181,73,.62)),var(--orange) url(b/paper.jpg) center/cover;color:var(--ink);padding-top:26px}
+.hero::before{display:none;content:"";position:absolute;inset:-20% -30% -20% 20%;pointer-events:none;
+  background:repeating-radial-gradient(circle at 92% 50%,rgba(246,223,169,.0) 0 58px,rgba(246,223,169,.38) 58px 116px);opacity:.9}
+.hero .wrap{position:relative}
+.hero-bar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.hero-bar .logo{width:150px;color:var(--ink)}
+.hero h1{font-size:clamp(58px,12.5vw,176px);line-height:.9;letter-spacing:.005em;margin-top:64px}
+.hero h1 span{display:block}
+.hero h1 .big{font-size:clamp(50px,15vw,214px);line-height:.88;color:var(--ink);white-space:nowrap}
+.hero h1 .sub{font-size:clamp(28px,5.4vw,78px);line-height:.95;margin-top:.14em;color:#fff}
+.hero .tape{font-size:clamp(20px,3.2vw,38px);transform:rotate(-1.6deg);margin-top:22px}
+.hero-lede{max-width:56ch;font-size:18px;margin:30px 0 0;color:var(--ink-2)}
+.hero-lede strong{color:var(--ink);font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:40px}
+.stat{background:var(--ink);color:var(--cream);padding:18px 18px 16px;border-radius:4px}
+.stat b{display:block;font-family:var(--f-display);font-weight:400;font-size:52px;line-height:.95;color:var(--orange);font-variant-numeric:tabular-nums}
+.stat span{color:var(--cream)}
+.film{display:flex;gap:8px;margin-top:34px;transform:translateX(-3%);width:106%}
+.film img{flex:1 1 0;min-width:0;aspect-ratio:4/5;object-fit:cover;border-radius:6px 6px 0 0;border:3px solid var(--ink);border-bottom:0}
+
+/* ---------- Sections ---------- */
+section{padding-block:76px}
+.sec-head{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:20px 48px;align-items:end;border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:38px}
+.sec-head .track-label{color:var(--ink-2)}
+.sec-head h2{font-size:clamp(42px,6.4vw,84px);line-height:.92;margin-top:12px}
+.sec-head h2 em{font-style:normal;display:inline-block;background:var(--orange);padding:.06em .14em .02em;margin-top:.1em;line-height:.9}
+.sec-head p{margin:0;color:var(--muted);max-width:58ch}
+.sec-head p strong{color:var(--ink);font-weight:700}
+
+
+.hero{background:rgb(250,229,177) url(b/ondas.jpg?v=3) right center/cover no-repeat}
+@media (max-width:720px){.hero{background-position:72% 0;background-size:auto 900px}}
+.hero h1 .sub{display:table;color:var(--ink);background:var(--orange);padding:.12em .3em .06em;margin-top:.16em;clip-path:polygon(0 8%,4% 0,30% 5%,55% 0,80% 6%,100% 2%,99% 50%,100% 94%,74% 100%,46% 95%,20% 100%,0 96%,1% 50%)}
+.hero .tape{background:var(--ink);color:var(--cream);display:table}
+.stat b{font-size:clamp(34px,4.4vw,52px)}
+.film img{object-fit:cover}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}
+.nav a{font:700 12px var(--f-body);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;background:var(--paper);border:2px solid var(--ink);padding:8px 14px;border-radius:999px}
+.nav a:hover{background:var(--ink);color:var(--cream)}
+.top{background:var(--ink);color:var(--cream)}
+.top .sec-head{border-color:var(--orange)}.top .sec-head .track-label{color:var(--orange)}.top .sec-head h2 em{color:var(--ink)}.top .sec-head p{color:#CFC3A6}.top .sec-head p strong{color:var(--cream)}
+.toplist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.toplist li{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:center;background:#141310;border:2px solid #2f2b24;border-radius:8px;padding:12px}
+.toplist img{width:96px;height:120px;object-fit:contain;background:#000;border-radius:4px}
+.toplist .track-label{color:var(--orange);letter-spacing:.2em;font-size:10px}
+.toplist h3{font-size:24px;line-height:.95;margin:6px 0 6px;color:var(--cream)}
+.toplist p{margin:0;color:#CFC3A6;font-size:14px}.toplist p b{color:var(--orange);font-size:18px}
+.month:nth-of-type(even){background:var(--cream-2)}
+.mstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.mstats div{background:var(--ink);color:var(--cream);border-radius:4px;padding:10px 12px}
+.mstats b{display:block;font-family:var(--f-display);font-weight:400;font-size:clamp(22px,2.6vw,32px);line-height:1;color:var(--orange);font-variant-numeric:tabular-nums}
+.mstats .track-label{font-size:9.5px;letter-spacing:.2em;color:var(--cream)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px}
+.card{background:var(--paper);border:3px solid var(--ink);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.thumb{position:relative;aspect-ratio:4/5;background:#111;display:flex;align-items:center;justify-content:center;border-bottom:3px solid var(--ink)}
+.thumb img{width:100%;height:100%;object-fit:contain;display:block}
+.play{position:absolute;left:12px;bottom:12px;width:40px;height:40px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 3px var(--ink);display:flex;align-items:center;justify-content:center}
+.play::before{content:"";margin-left:4px;border-left:13px solid var(--ink);border-top:8px solid transparent;border-bottom:8px solid transparent}
+.meta{padding:14px 14px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.row1{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.kind{font:700 10.5px var(--f-body);letter-spacing:.2em;text-transform:uppercase;background:var(--orange);padding:4px 8px;border-radius:3px}
+.when{font:500 12px var(--f-body);color:var(--muted)}
+.card h3{font-size:22px;line-height:.98;margin:4px 0 0}
+.set{margin:0;font-size:12.5px;color:var(--muted);line-height:1.35}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:auto 0 0;padding-top:8px;border-top:1px solid var(--rule)}
+.nums dt{font:500 9.5px var(--f-body);letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.nums dd{margin:2px 0 0;font-family:var(--f-display);font-size:24px;line-height:1;font-variant-numeric:tabular-nums}
+.cpl{margin:2px 0 0;font-size:12.5px;color:var(--ink-2)}
+.states{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.stbox{background:var(--orange);border:3px solid var(--ink);border-radius:4px;padding:12px 16px;display:flex;flex-direction:column;gap:2px}
+.stbox b{font-family:var(--f-display);font-weight:400;font-size:clamp(26px,3vw,38px);line-height:1}
+.stbox span:last-child{font-size:14px;color:var(--ink-2)}
+.stgroup+.stgroup{margin-top:46px}
+.sth{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;font-size:clamp(28px,3.4vw,40px);margin:0 0 18px}
+.sth span{background:var(--ink);color:var(--cream);padding:.1em .3em .04em}
+.sth small{font:500 13px var(--f-body);letter-spacing:.08em;text-transform:none;color:var(--muted)}
+.note{margin-top:30px;color:var(--muted);font-size:14px;max-width:80ch}
+@media (max-width:980px){.toplist{grid-template-columns:1fr 1fr}.mstats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:720px){.states{grid-template-columns:1fr}.hero h1{margin-top:44px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.film{transform:none;width:100%;gap:8px;margin:30px 0 0;padding-bottom:30px}.film img{aspect-ratio:9/16;border-radius:8px;border-bottom:3px solid var(--ink)}.film img:nth-child(n+4){display:none}.sec-head{grid-template-columns:1fr}.mstats{grid-template-columns:repeat(3,minmax(0,1fr))}section{padding-block:56px}.toplist{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr;gap:12px}.card h3{font-size:19px}.nums dd{font-size:20px}.meta{padding:10px}}
+</style></head><body>
+<header class="hero"><div class="wrap">
+<div class="hero-bar"><span class="logo" role="img" aria-label="Gighopp"></span><span class="track-label">Informe de material · Julio – Noviembre 2026</span></div>
+<h1><span class="big">Windows Pros</span><span class="sub">Maryland y Pensilvania</span></h1>
+<span class="tape">Todo lo que se subió, mes a mes</span>
+<p class="hero-lede">Estas son las <strong>77 piezas</strong> que corrieron en Maryland y Pensilvania entre julio y noviembre de 2026: <strong>38 videos y 39 imágenes</strong>. De cada video mostramos solo su portada.</p>
+<div class="stats"><div class="stat"><b>77</b><span class="track-label">piezas</span></div><div class="stat"><b>38</b><span class="track-label">videos</span></div><div class="stat"><b>39</b><span class="track-label">imágenes</span></div><div class="stat"><b>2</b><span class="track-label">estados</span></div></div>
+<div class="states"><div class="stbox"><span class="track-label">Maryland</span><b>70 piezas</b><span>32 videos · 38 imágenes</span></div><div class="stbox"><span class="track-label">Pensilvania</span><b>7 piezas</b><span>6 videos · 1 imagen</span></div></div>
+<nav class="nav" aria-label="Meses"><a href="#julio">Julio</a><a href="#agosto">Agosto</a><a href="#septiembre">Septiembre</a><a href="#octubre">Octubre</a><a href="#noviembre">Noviembre</a></nav>
+<div class="film" aria-hidden="true"><img src="t/t31.jpg" alt=""><img src="t/t03.jpg" alt=""><img src="t/t00.jpg" alt=""><img src="t/t36.jpg" alt=""></div>
+</div></header>
+<main>
+<section class="month" id="julio"><div class="wrap"><div class="sec-head"><div><span class="track-label">Julio 2026</span><h2>Julio</h2></div><p><strong>No se subió material nuevo en julio.</strong> Maryland arrancó el 8 de agosto y Pensilvania el 16 de noviembre.</p></div></div></section><section class="month" id="agosto"><div class="wrap"><div class="sec-head"><div><span class="track-label">Agosto 2026 · 10 piezas</span><h2>Agosto</h2></div>
+<div class="mstats"><div><b>10</b><span class="track-label">piezas</span></div><div><b>5</b><span class="track-label">videos</span></div><div><b>5</b><span class="track-label">imágenes</span></div></div></div>
+<div class="stgroup"><h3 class="sth"><span>Maryland</span><small>10 piezas</small></h3><div class="grid"><article class="card"><div class="thumb vid"><img src="t/t03.jpg" alt="Rubia - Video nuevo" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 8 ago</span></div><h3>Rubia - Video nuevo</h3><p class="set">Maryland - Videos base  (5)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t06.jpg" alt="Home Depot" width="420" height="420"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 8 ago</span></div><h3>Home Depot</h3><p class="set">Maryland Imagenes Base (5)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t05.jpg" alt="Fila en Lowe&#x27;s" width="420" height="420"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 8 ago</span></div><h3>Fila en Lowe&#x27;s</h3><p class="set">Maryland Imagenes Base (5)</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t00.jpg" alt="Noticiero de estudio" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 8 ago</span></div><h3>Noticiero de estudio</h3><p class="set">Maryland - Videos base  (5)</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t02.jpg" alt="Rubia - Ventanas" width="420" height="236"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 8 ago</span></div><h3>Rubia - Ventanas</h3><p class="set">Maryland - Videos base  (5)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t09.jpg" alt="Senora entrevista" width="420" height="236"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 8 ago</span></div><h3>Senora entrevista</h3><p class="set">Maryland Imagenes Base (5)</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t04.jpg" alt="Rubia - No compres paneles solares" width="420" height="236"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 8 ago</span></div><h3>Rubia - No compres paneles solares</h3><p class="set">Maryland - Videos base  (5)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t07.jpg" alt="Desantis" width="420" height="286"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 8 ago</span></div><h3>Desantis</h3><p class="set">Maryland Imagenes Base (5)</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t01.jpg" alt="Noticiero de campo" width="420" height="525"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 8 ago</span></div><h3>Noticiero de campo</h3><p class="set">Maryland - Videos base  (5)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t08.jpg" alt="Imagen señora" width="420" height="525"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 8 ago</span></div><h3>Imagen señora</h3><p class="set">Maryland Imagenes Base (5)</p>
+</div></article></div></div></div></section><section class="month" id="septiembre"><div class="wrap"><div class="sec-head"><div><span class="track-label">Septiembre 2026 · 14 piezas</span><h2>Septiembre</h2></div>
+<div class="mstats"><div><b>14</b><span class="track-label">piezas</span></div><div><b>5</b><span class="track-label">videos</span></div><div><b>9</b><span class="track-label">imágenes</span></div></div></div>
+<div class="stgroup"><h3 class="sth"><span>Maryland</span><small>14 piezas</small></h3><div class="grid"><article class="card"><div class="thumb vid"><img src="t/t10.jpg" alt="Mexicano Amarrado" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 10 sep</span></div><h3>Mexicano Amarrado</h3><p class="set">Maryland venta directa (Mexicano 2)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t12.jpg" alt="Instala hoy Mexicano" width="420" height="468"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 10 sep</span></div><h3>Instala hoy Mexicano</h3><p class="set">Maryland venta directa (Mexicano 2)</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t11.jpg" alt="Duelo de Ventanas" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 10 sep</span></div><h3>Duelo de Ventanas</h3><p class="set">Maryland venta directa (Mexicano 2)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t13.jpg" alt="Tu casa en 7 días Mexicano" width="420" height="630"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 10 sep</span></div><h3>Tu casa en 7 días Mexicano</h3><p class="set">Maryland venta directa (Mexicano 2)</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t00.jpg" alt="Noticiero de estudio v2" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 21 sep</span></div><h3>Noticiero de estudio v2</h3><p class="set">Maryland - Videos base  (6) - Noticiero · Maryland - Videos base (7) - Noticiero</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t01.jpg" alt="Noticiero de campo" width="420" height="525"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 21 sep</span></div><h3>Noticiero de campo</h3><p class="set">Maryland - Videos base  (6) - Noticiero · Maryland - Videos base (7) - Noticiero</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t14.jpg" alt="Noticiero estudio Estela" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 22 sep</span></div><h3>Noticiero estudio Estela</h3><p class="set">Maryland - Videos base (7) - Noticiero</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t06.jpg" alt="Home Depot" width="420" height="420"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 28 sep</span></div><h3>Home Depot</h3><p class="set">Maryland Imagenes Base (5)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t05.jpg" alt="Imagen Fila" width="420" height="420"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 28 sep</span></div><h3>Imagen Fila</h3><p class="set">Maryland Imagenes Base (5)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t16.jpg" alt="Home Depot V2" width="420" height="280"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 28 sep</span></div><h3>Home Depot V2</h3><p class="set">Maryland Imagenes Base (5)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t18.jpg" alt="Senora entrevista" width="420" height="236"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 28 sep</span></div><h3>Senora entrevista</h3><p class="set">Maryland Imagenes Base (5)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t15.jpg" alt="Imagen Influencer 2" width="420" height="630"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 28 sep</span></div><h3>Imagen Influencer 2</h3><p class="set">Maryland Imagenes Base (5)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t17.jpg" alt="Imagen Influencer 1" width="420" height="630"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 28 sep</span></div><h3>Imagen Influencer 1</h3><p class="set">Maryland Imagenes Base (5)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t08.jpg" alt="Imagen nueva 3" width="420" height="525"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 28 sep</span></div><h3>Imagen nueva 3</h3><p class="set">Maryland Imagenes Base (5)</p>
+</div></article></div></div></div></section><section class="month" id="octubre"><div class="wrap"><div class="sec-head"><div><span class="track-label">Octubre 2026 · 43 piezas</span><h2>Octubre</h2></div>
+<div class="mstats"><div><b>43</b><span class="track-label">piezas</span></div><div><b>20</b><span class="track-label">videos</span></div><div><b>23</b><span class="track-label">imágenes</span></div></div></div>
+<div class="stgroup"><h3 class="sth"><span>Maryland</span><small>43 piezas</small></h3><div class="grid"><article class="card"><div class="thumb vid"><img src="t/t19.jpg" alt="Mexicano Mudo" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 3 oct</span></div><h3>Mexicano Mudo</h3><p class="set">Maryland venta Directa (2x1)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t24.jpg" alt="Banner Blue" width="420" height="526"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 3 oct</span></div><h3>Banner Blue</h3><p class="set">Maryland venta Directa (2x1)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t23.jpg" alt="Meme llorón" width="420" height="420"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 3 oct</span></div><h3>Meme llorón</h3><p class="set">Maryland venta Directa (2x1)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t22.jpg" alt="Mujer shock" width="420" height="420"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 3 oct</span></div><h3>Mujer shock</h3><p class="set">Maryland venta Directa (2x1)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t20.jpg" alt="Manolo" width="420" height="420"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 3 oct</span></div><h3>Manolo</h3><p class="set">Maryland venta Directa (2x1)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t21.jpg" alt="Verde" width="420" height="525"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 3 oct</span></div><h3>Verde</h3><p class="set">Maryland venta Directa (2x1)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t25.jpg" alt="Boyfriend" width="420" height="420"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 3 oct</span></div><h3>Boyfriend</h3><p class="set">Maryland venta Directa (2x1)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t28.jpg" alt="Mexicano imagen roja" width="420" height="460"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 5 oct</span></div><h3>Mexicano imagen roja</h3><p class="set">Maryland venta Directa (2x1) · Maryland Halloweed y navidad</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t26.jpg" alt="Winter ventanas img" width="420" height="420"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 5 oct</span></div><h3>Winter ventanas img</h3><p class="set">Maryland venta Directa (2x1)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t27.jpg" alt="Imagen invierno" width="420" height="525"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 5 oct</span></div><h3>Imagen invierno</h3><p class="set">Maryland venta Directa (2x1)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t29.jpg" alt="Vieja vs nueva invierno" width="420" height="460"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 5 oct</span></div><h3>Vieja vs nueva invierno</h3><p class="set">Maryland venta Directa (2x1)</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t31.jpg" alt="Rubia prepara para invierno" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 6 oct</span></div><h3>Rubia prepara para invierno</h3><p class="set">Maryland Videos Inivernos</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t32.jpg" alt="Rubia video nuevo 2026" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 6 oct</span></div><h3>Rubia video nuevo 2026</h3><p class="set">Maryland Videos Inivernos</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t33.jpg" alt="Noticiero Home Depot" width="420" height="236"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 6 oct</span></div><h3>Noticiero Home Depot</h3><p class="set">Maryland Videos Inivernos</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t05.jpg" alt="Imagen Fila Lowe&#x27;s" width="420" height="420"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 6 oct</span></div><h3>Imagen Fila Lowe&#x27;s</h3><p class="set">Maryland Imagenes Base (6)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t06.jpg" alt="Home Depot" width="420" height="420"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 6 oct</span></div><h3>Home Depot</h3><p class="set">Maryland Imagenes Base (6)</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t34.jpg" alt="Noticiero Home Depot v2" width="420" height="236"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 6 oct</span></div><h3>Noticiero Home Depot v2</h3><p class="set">Maryland Videos Inivernos</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t35.jpg" alt="Senora entrevista" width="420" height="236"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 6 oct</span></div><h3>Senora entrevista</h3><p class="set">Maryland Imagenes Base (6)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t30.jpg" alt="Imagen fábrica" width="420" height="525"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 6 oct</span></div><h3>Imagen fábrica</h3><p class="set">Maryland venta Directa (2x1)</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t36.jpg" alt="Noticiero Home Depot hombre" width="420" height="236"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 8 oct</span></div><h3>Noticiero Home Depot hombre</h3><p class="set">Maryland Videos Inivernos</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t38.jpg" alt="Navidad 1" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 9 oct</span></div><h3>Navidad 1</h3><p class="set">Maryland Halloweed y navidad</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t12.jpg" alt="Instala hoy Mexicano" width="420" height="468"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 9 oct</span></div><h3>Instala hoy Mexicano</h3><p class="set">Maryland Halloweed y navidad</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t37.jpg" alt="El Hielo" width="420" height="315"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 9 oct</span></div><h3>El Hielo</h3><p class="set">Maryland Halloweed y navidad</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t05.jpg" alt="Imagen Fila Lowe&#x27;s" width="420" height="420"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 14 oct</span></div><h3>Imagen Fila Lowe&#x27;s</h3><p class="set">Maryland Imagenes Base (7)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t06.jpg" alt="Home Depot" width="420" height="420"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 14 oct</span></div><h3>Home Depot</h3><p class="set">Maryland Imagenes Base (7)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t39.jpg" alt="Senora entrevista" width="420" height="236"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 14 oct</span></div><h3>Senora entrevista</h3><p class="set">Maryland Imagenes Base (7)</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t40.jpg" alt="Electricidad test" width="420" height="504"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 22 oct</span></div><h3>Electricidad test</h3><p class="set">Maryland venta directa test</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t41.jpg" alt="Remedio test" width="420" height="504"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 22 oct</span></div><h3>Remedio test</h3><p class="set">Maryland venta directa test</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t42.jpg" alt="Dibujo 2x1 test" width="420" height="525"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 22 oct</span></div><h3>Dibujo 2x1 test</h3><p class="set">Maryland venta directa test</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t44.jpg" alt="Noticiero Lowe&#x27;s hombre (B)" width="420" height="236"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 23 oct</span></div><h3>Noticiero Lowe&#x27;s hombre (B)</h3><p class="set">Maryland - Videos  (8) - Noticiero</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t43.jpg" alt="Noticiero Home Depot hombre (B)" width="420" height="236"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 23 oct</span></div><h3>Noticiero Home Depot hombre (B)</h3><p class="set">Maryland - Videos  (8) - Noticiero</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t50.jpg" alt="2026 Rubia prepara para invierno" width="420" height="525"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 23 oct</span></div><h3>2026 Rubia prepara para invierno</h3><p class="set">Maryland Videos Inivernos</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t46.jpg" alt="Mexicano Regalos V2" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 23 oct</span></div><h3>Mexicano Regalos V2</h3><p class="set">Maryland venta directa test</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t49.jpg" alt="Video Mariachi 2x1 test" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 23 oct</span></div><h3>Video Mariachi 2x1 test</h3><p class="set">Maryland venta directa test</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t45.jpg" alt="Mexicano Regalos" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 23 oct</span></div><h3>Mexicano Regalos</h3><p class="set">Maryland venta directa test</p>
+</div></article><article class="card"><div class="thumb "><img src="t/t47.jpg" alt="Imagen 2x1 Vaquero test" width="420" height="420"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 23 oct</span></div><h3>Imagen 2x1 Vaquero test</h3><p class="set">Maryland venta directa test</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t48.jpg" alt="Video 2x1 test" width="420" height="420"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 23 oct</span></div><h3>Video 2x1 test</h3><p class="set">Maryland venta directa test</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t54.jpg" alt="Ventana moderna" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 27 oct</span></div><h3>Ventana moderna</h3><p class="set">Maryland - Videos (10) - UGC Invierno</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t52.jpg" alt="UGC Invierno modelo" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 27 oct</span></div><h3>UGC Invierno modelo</h3><p class="set">Maryland - Videos (10) - UGC Invierno</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t55.jpg" alt="Ventanas invierno v8" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 27 oct</span></div><h3>Ventanas invierno v8</h3><p class="set">Maryland - Videos (10) - UGC Invierno</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t51.jpg" alt="Noticiero Lowe&#x27;s hombre (C)" width="420" height="236"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 27 oct</span></div><h3>Noticiero Lowe&#x27;s hombre (C)</h3><p class="set">Maryland - Videos (9) - Noticiero (Formulario)</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t53.jpg" alt="Casa animada invierno" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 27 oct</span></div><h3>Casa animada invierno</h3><p class="set">Maryland - Videos (10) - UGC Invierno</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t43.jpg" alt="Noticiero Home Depot hombre (C)" width="420" height="236"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 27 oct</span></div><h3>Noticiero Home Depot hombre (C)</h3><p class="set">Maryland - Videos (9) - Noticiero (Formulario)</p>
+</div></article></div></div></div></section><section class="month" id="noviembre"><div class="wrap"><div class="sec-head"><div><span class="track-label">Noviembre 2026 · 10 piezas</span><h2>Noviembre</h2></div>
+<div class="mstats"><div><b>10</b><span class="track-label">piezas</span></div><div><b>8</b><span class="track-label">videos</span></div><div><b>2</b><span class="track-label">imágenes</span></div></div></div>
+<div class="stgroup"><h3 class="sth"><span>Maryland</span><small>3 piezas</small></h3><div class="grid"><article class="card"><div class="thumb "><img src="t/t56.jpg" alt="Rubia prepara para invierno" width="420" height="525"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Maryland · 12 nov</span></div><h3>Rubia prepara para invierno</h3><p class="set">Maryland videos inviernos (2) cali</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t57.jpg" alt="Rubia video nuevo 2026" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 12 nov</span></div><h3>Rubia video nuevo 2026</h3><p class="set">Maryland videos inviernos (2) cali</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/t58.jpg" alt="Rubia - Ventanas" width="420" height="236"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Maryland · 12 nov</span></div><h3>Rubia - Ventanas</h3><p class="set">Maryland videos inviernos (2) cali</p>
+</div></article></div></div><div class="stgroup"><h3 class="sth"><span>Pensilvania</span><small>7 piezas</small></h3><div class="grid"><article class="card"><div class="thumb vid"><img src="t/p3.jpg" alt="Mamá Condado v3" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Pensilvania · 16 nov</span></div><h3>Mamá Condado v3</h3><p class="set">Pensilvania - Preparado invierno Triguena</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/p2.jpg" alt="Rubia prepara para invierno" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Pensilvania · 16 nov</span></div><h3>Rubia prepara para invierno</h3><p class="set">Pensilvania - Videos Inviernos</p>
+</div></article><article class="card"><div class="thumb "><img src="t/p6.jpg" alt="Rubia prepara para invierno (imagen)" width="420" height="525"></div>
+<div class="meta"><div class="row1"><span class="kind">Imagen</span><span class="when">Pensilvania · 16 nov</span></div><h3>Rubia prepara para invierno (imagen)</h3><p class="set">Pensilvania - Videos Inviernos</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/p5.jpg" alt="Rubia video nuevo 2026" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Pensilvania · 16 nov</span></div><h3>Rubia video nuevo 2026</h3><p class="set">Pensilvania - Videos Inviernos</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/p4.jpg" alt="Presentadora noticiero" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Pensilvania · 16 nov</span></div><h3>Presentadora noticiero</h3><p class="set">Pensilvania - Preparado invierno Triguena</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/p0.jpg" alt="Reportaje ventanas" width="420" height="747"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Pensilvania · 16 nov</span></div><h3>Reportaje ventanas</h3><p class="set">Pensilvania - Preparado invierno Triguena</p>
+</div></article><article class="card"><div class="thumb vid"><img src="t/p1.jpg" alt="Noticiero Home Depot v2" width="420" height="236"><span class="play" aria-hidden="true"></span></div>
+<div class="meta"><div class="row1"><span class="kind">Video</span><span class="when">Pensilvania · 16 nov</span></div><h3>Noticiero Home Depot v2</h3><p class="set">Pensilvania - Videos Inviernos</p>
+</div></article></div></div></div></section>
+<section><div class="wrap"><p class="note">Material publicado en Meta del 1 de julio al 30 de noviembre de 2026. Cuando la misma pieza se subió varias veces en el mismo mes, aparece una sola vez. No se incluyen las copias que nunca llegaron a publicarse.</p></div></section>
+</main>
+<footer><div class="wrap"><div class="sign"><span class="logo" role="img" aria-label="Gighopp"></span><span class="track-label tagline">Agencia de marketing · Creatividad e ingeniería</span></div><span class="track-label">Para Windows Pros · Maryland y Pensilvania · Jul – Nov 2026</span></div></footer>
+</body></html>
