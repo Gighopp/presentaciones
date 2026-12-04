@@ -1,0 +1,123 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Qué apagar y qué dejar</title><meta name="description" content="Recomendación visual de qué conjuntos de Windows Pros apagar, bajar o mantener en Dallas y Chicago, según el costo por cita del 15 al 30 de noviembre.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto:wght@400;500;700&display=swap">
+<style>
+/* Gighopp brand system 2027: Pantone 1365 C orange, 7401 C cream, black.
+   Display = Impact (Anton as the web fallback), body = Roboto. */
+:root{
+  --orange:#FDB549;
+  --orange-2:#F3A42C;
+  --cream:#F6DFA9;
+  --cream-2:#FBF1D6;
+  --paper:#FCFAF4;
+  --ink:#0B0B0B;
+  --ink-2:#3A352C;
+  --muted:#5E564A;
+  --rule:#E6D9B8;
+  --f-display:Impact,"Anton","Haettenschweiler","Arial Narrow Bold",sans-serif;
+  --f-body:"Roboto",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.55 var(--f-body);-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);font-weight:400;text-transform:uppercase;margin:0;text-wrap:balance}
+.track-label{font:500 11px/1.2 var(--f-body);letter-spacing:.34em;text-transform:uppercase}
+
+/* Brand marks, drawn as masks so they can take any brand color */
+.logo{display:inline-block;background:currentColor;-webkit-mask:url(b/logo.png) center/contain no-repeat;mask:url(b/logo.png) center/contain no-repeat;aspect-ratio:778/179}
+.gmark{display:inline-block;background:currentColor;-webkit-mask:url(b/g.png) center/contain no-repeat;mask:url(b/g.png) center/contain no-repeat;aspect-ratio:314/272}
+
+/* Torn cream tape, as in the brand's quote labels */
+.tape{display:inline-block;background:var(--cream);color:var(--ink);font-family:var(--f-display);text-transform:uppercase;line-height:1;padding:.42em .7em .36em;
+  clip-path:polygon(0 6%,3% 0,22% 4%,40% 0,63% 5%,84% 0,100% 4%,99% 52%,100% 96%,78% 100%,55% 95%,33% 100%,12% 96%,0 100%,1% 48%);box-shadow:0 2px 0 rgba(0,0,0,.08)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;background:linear-gradient(rgba(253,181,73,.62),rgba(253,181,73,.62)),var(--orange) url(b/paper.jpg) center/cover;color:var(--ink);padding-top:26px}
+.hero::before{display:none;content:"";position:absolute;inset:-20% -30% -20% 20%;pointer-events:none;
+  background:repeating-radial-gradient(circle at 92% 50%,rgba(246,223,169,.0) 0 58px,rgba(246,223,169,.38) 58px 116px);opacity:.9}
+.hero .wrap{position:relative}
+.hero-bar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.hero-bar .logo{width:150px;color:var(--ink)}
+.hero h1{font-size:clamp(58px,12.5vw,176px);line-height:.9;letter-spacing:.005em;margin-top:64px}
+.hero h1 span{display:block}
+.hero h1 .big{font-size:clamp(50px,15vw,214px);line-height:.88;color:var(--ink);white-space:nowrap}
+.hero h1 .sub{font-size:clamp(28px,5.4vw,78px);line-height:.95;margin-top:.14em;color:#fff}
+.hero .tape{font-size:clamp(20px,3.2vw,38px);transform:rotate(-1.6deg);margin-top:22px}
+.hero-lede{max-width:56ch;font-size:18px;margin:30px 0 0;color:var(--ink-2)}
+.hero-lede strong{color:var(--ink);font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:40px}
+.stat{background:var(--ink);color:var(--cream);padding:18px 18px 16px;border-radius:4px}
+.stat b{display:block;font-family:var(--f-display);font-weight:400;font-size:52px;line-height:.95;color:var(--orange);font-variant-numeric:tabular-nums}
+.stat span{color:var(--cream)}
+.film{display:flex;gap:8px;margin-top:34px;transform:translateX(-3%);width:106%}
+.film img{flex:1 1 0;min-width:0;aspect-ratio:4/5;object-fit:cover;border-radius:6px 6px 0 0;border:3px solid var(--ink);border-bottom:0}
+
+/* ---------- Sections ---------- */
+section{padding-block:76px}
+.sec-head{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:20px 48px;align-items:end;border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:38px}
+.sec-head .track-label{color:var(--ink-2)}
+.sec-head h2{font-size:clamp(42px,6.4vw,84px);line-height:.92;margin-top:12px}
+.sec-head h2 em{font-style:normal;display:inline-block;background:var(--orange);padding:.06em .14em .02em;margin-top:.1em;line-height:.9}
+.sec-head p{margin:0;color:var(--muted);max-width:58ch}
+.sec-head p strong{color:var(--ink);font-weight:700}
+
+
+:root{--keep:#2F8F4E;--down:#F0A202;--off:#D7263D;--watch:#5B6CFF}
+.hero{background:rgb(250,229,177) url(b/ondas.jpg?v=3) right center/cover no-repeat}
+.hero h1 .sub{display:table;color:var(--ink);background:var(--orange);padding:.12em .3em .06em;margin-top:.16em}
+.keys{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.keys span{font:700 12px var(--f-body);letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:999px;color:#fff}
+.k1{background:var(--keep)}.k2{background:var(--down)}.k3{background:var(--off)}.k4{background:var(--watch)}
+.city:nth-of-type(even){background:var(--cream-2)}
+.chart{display:flex;flex-direction:column;gap:16px;margin-bottom:40px}
+.row{display:grid;grid-template-columns:minmax(220px,330px) 1fr 150px;gap:16px;align-items:center}
+.lab b{display:block;font-family:var(--f-display);font-weight:400;font-size:20px;line-height:1.05;text-transform:uppercase}
+.lab span{font-size:13px;color:var(--muted)}
+.track{height:44px;background:var(--paper);border:2px solid var(--ink);border-radius:4px;overflow:hidden}
+.track i{display:flex;align-items:center;justify-content:flex-end;height:100%;min-width:64px;padding-right:10px;box-sizing:border-box}
+.track em{font-style:normal;font-family:var(--f-display);font-size:24px;color:#fff}
+.tag{font:700 12px var(--f-body);letter-spacing:.12em;text-transform:uppercase;text-align:center;padding:10px 8px;border-radius:4px;color:#fff}
+.keep .track i,.keep .tag{background:var(--keep)}.down .track i,.down .tag{background:var(--down)}.off .track i,.off .tag{background:var(--off)}.watch .track i,.watch .tag{background:var(--watch)}
+.down .track em,.down .tag{color:var(--ink)}
+.two{display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:start}
+.why{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.why li{padding-left:16px;border-left:4px solid var(--orange);font-size:16px;line-height:1.5}
+.budget{background:var(--ink);color:var(--cream);border-radius:6px;padding:18px 20px}
+.budget .track-label{color:var(--orange)}
+.bb{display:flex;align-items:center;gap:16px;margin-top:10px}
+.bb small{display:block;font-size:12px;color:#CFC3A6}.bb b{font-family:var(--f-display);font-weight:400;font-size:44px;color:var(--orange);line-height:1}
+.arrow{font-size:30px;color:var(--cream)}
+.note{color:var(--muted);font-size:14px;max-width:85ch;line-height:1.6}
+@media (max-width:860px){.row{grid-template-columns:1fr;gap:6px}.tag{justify-self:start}.two{grid-template-columns:1fr}.sec-head{grid-template-columns:1fr}.hero h1{margin-top:44px}section{padding-block:56px}}
+</style></head><body>
+<header class="hero"><div class="wrap">
+<div class="hero-bar"><span class="logo" role="img" aria-label="Gighopp"></span><span class="track-label">Recomendación · Diciembre 2026</span></div>
+<h1><span class="big">Windows Pros</span><span class="sub">Qué apagar y qué dejar</span></h1>
+<p class="hero-lede">Con los conjuntos nuevos de <strong>Diciembre semana 1</strong> ($35/día en Dallas y en Chicago), esto es lo que conviene mover. Lo medimos por <strong>cuánto cuesta cada cita</strong> que trajo cada conjunto del 15 al 30 de noviembre.</p>
+<div class="keys"><span class="k1">Mantener</span><span class="k2">Bajar presupuesto</span><span class="k4">Vigilar</span><span class="k3">Apagar</span></div>
+</div></header>
+<main><section class="city"><div class="wrap"><div class="sec-head"><div><span class="track-label">Costo por cita · 15–30 nov</span><h2>Dallas</h2></div><p>Barra más corta = cita más barata. El color es lo que recomendamos hacer.</p></div>
+<div class="chart"><div class="row keep"><div class="lab"><b>Dallas - Video Invierno</b><span>$37/día · 11 citas · 1 venta</span></div>
+<div class="track"><i style="width:38.1%"><em>$54</em></i></div><span class="tag">Mantener</span></div><div class="row keep"><div class="lab"><b>Dallas video Base 9</b><span>$90/día · 22 citas · 1 venta</span></div>
+<div class="track"><i style="width:45.7%"><em>$65</em></i></div><span class="tag">Mantener</span></div><div class="row down"><div class="lab"><b>Dallas - Preparado invierno Triguena</b><span>$45/día · 8 citas · 0 ventas</span></div>
+<div class="track"><i style="width:58.3%"><em>$83</em></i></div><span class="tag">Bajar a $25</span></div><div class="row off"><div class="lab"><b>Dallas - Video Invierno (2) - UGC</b><span>$35/día · 4 citas · 0 ventas</span></div>
+<div class="track"><i style="width:100.0%"><em>$142</em></i></div><span class="tag">Apagar</span></div></div>
+<div class="two"><ul class="why"><li><b>Apagar UGC:</b> $142 por cita, 0 ventas y el anuncio más caro de mostrar de la cuenta.</li><li><b>Bajar Trigueña a $25:</b> $83 por cita y ninguna venta.</li><li><b>Base 9 y Video Invierno se quedan:</b> son los más baratos y de ahí salieron las 2 ventas.</li></ul><div class="budget"><span class="track-label">Gasto diario en Dallas</span><div class="bb"><div><small>Antes</small><b>$207</b></div><div class="arrow">→</div><div><small>Con los cambios + conjunto nuevo</small><b>$187</b></div></div></div></div></div></section><section class="city"><div class="wrap"><div class="sec-head"><div><span class="track-label">Costo por cita · 15–30 nov</span><h2>Chicago</h2></div><p>Barra más corta = cita más barata. El color es lo que recomendamos hacer.</p></div>
+<div class="chart"><div class="row watch"><div class="lab"><b>Chicago - Preparado para iniverno Triguena</b><span>$45/día · 16 citas · 0 ventas</span></div>
+<div class="track"><i style="width:32.5%"><em>$41</em></i></div><span class="tag">Vigilar 1 semana</span></div><div class="row keep"><div class="lab"><b>Chicago - Videos Inviernos</b><span>$30/día · 7 citas · 1 venta</span></div>
+<div class="track"><i style="width:50.9%"><em>$63</em></i></div><span class="tag">Mantener</span></div><div class="row keep"><div class="lab"><b>Chicago Videos Base - Copy</b><span>$10/día · 2 citas · 0 ventas</span></div>
+<div class="track"><i style="width:65.4%"><em>$82</em></i></div><span class="tag">Mantener</span></div><div class="row off"><div class="lab"><b>Chicago Videos Base (2)</b><span>$45/día · 6 citas · 0 ventas</span></div>
+<div class="track"><i style="width:100.0%"><em>$125</em></i></div><span class="tag">Apagar</span></div></div>
+<div class="two"><ul class="why"><li><b>Apagar Videos Base (2):</b> $125 por cita y 0 ventas. Su Noticiero de estudio sigue corriendo en “Base - Copy”, más barato.</li><li><b>Trigueña en observación:</b> citas baratas ($41) pero ninguna cerró; casi todas sin aplicación. Si sigue igual una semana, bajarla a $30.</li><li><b>Videos Inviernos y Base - Copy se quedan.</b></li></ul><div class="budget"><span class="track-label">Gasto diario en Chicago</span><div class="bb"><div><small>Antes</small><b>$130</b></div><div class="arrow">→</div><div><small>Con los cambios + conjunto nuevo</small><b>$120</b></div></div></div></div></div></section>
+<section><div class="wrap"><p class="note">Costo por cita = lo que gastó el conjunto del 15 al 30 de noviembre entre las citas que el CRM le atribuye en ese periodo. Son pocas citas por conjunto: tómalo como tendencia. Faltan el 25, 26 y 27 de noviembre (no venían en las capturas). En Chicago, 3 de las 4 ventas vinieron de leads viejos, no de lo gastado en esta quincena.</p></div></section>
+</main>
+<footer><div class="wrap"><div class="sign"><span class="logo" role="img" aria-label="Gighopp"></span><span class="track-label tagline">Agencia de marketing · Creatividad e ingeniería</span></div><span class="track-label">Uso interno · Windows Pros</span></div></footer>
+</body></html>
