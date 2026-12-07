@@ -1,0 +1,204 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chicago · últimos 7 días</title><meta name="description" content="Recomendación visual de qué conjuntos de Windows Pros apagar, bajar o mantener en Dallas y Chicago, según el costo por cita del 15 al 30 de noviembre.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto:wght@400;500;700&display=swap">
+<style>
+/* Gighopp brand system 2027: Pantone 1365 C orange, 7401 C cream, black.
+   Display = Impact (Anton as the web fallback), body = Roboto. */
+:root{
+  --orange:#FDB549;
+  --orange-2:#F3A42C;
+  --cream:#F6DFA9;
+  --cream-2:#FBF1D6;
+  --paper:#FCFAF4;
+  --ink:#0B0B0B;
+  --ink-2:#3A352C;
+  --muted:#5E564A;
+  --rule:#E6D9B8;
+  --f-display:Impact,"Anton","Haettenschweiler","Arial Narrow Bold",sans-serif;
+  --f-body:"Roboto",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.55 var(--f-body);-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);font-weight:400;text-transform:uppercase;margin:0;text-wrap:balance}
+.track-label{font:500 11px/1.2 var(--f-body);letter-spacing:.34em;text-transform:uppercase}
+
+/* Brand marks, drawn as masks so they can take any brand color */
+.logo{display:inline-block;background:currentColor;-webkit-mask:url(b/logo.png) center/contain no-repeat;mask:url(b/logo.png) center/contain no-repeat;aspect-ratio:778/179}
+.gmark{display:inline-block;background:currentColor;-webkit-mask:url(b/g.png) center/contain no-repeat;mask:url(b/g.png) center/contain no-repeat;aspect-ratio:314/272}
+
+/* Torn cream tape, as in the brand's quote labels */
+.tape{display:inline-block;background:var(--cream);color:var(--ink);font-family:var(--f-display);text-transform:uppercase;line-height:1;padding:.42em .7em .36em;
+  clip-path:polygon(0 6%,3% 0,22% 4%,40% 0,63% 5%,84% 0,100% 4%,99% 52%,100% 96%,78% 100%,55% 95%,33% 100%,12% 96%,0 100%,1% 48%);box-shadow:0 2px 0 rgba(0,0,0,.08)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;background:linear-gradient(rgba(253,181,73,.62),rgba(253,181,73,.62)),var(--orange) url(b/paper.jpg) center/cover;color:var(--ink);padding-top:26px}
+.hero::before{display:none;content:"";position:absolute;inset:-20% -30% -20% 20%;pointer-events:none;
+  background:repeating-radial-gradient(circle at 92% 50%,rgba(246,223,169,.0) 0 58px,rgba(246,223,169,.38) 58px 116px);opacity:.9}
+.hero .wrap{position:relative}
+.hero-bar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.hero-bar .logo{width:150px;color:var(--ink)}
+.hero h1{font-size:clamp(58px,12.5vw,176px);line-height:.9;letter-spacing:.005em;margin-top:64px}
+.hero h1 span{display:block}
+.hero h1 .big{font-size:clamp(50px,15vw,214px);line-height:.88;color:var(--ink);white-space:nowrap}
+.hero h1 .sub{font-size:clamp(28px,5.4vw,78px);line-height:.95;margin-top:.14em;color:#fff}
+.hero .tape{font-size:clamp(20px,3.2vw,38px);transform:rotate(-1.6deg);margin-top:22px}
+.hero-lede{max-width:56ch;font-size:18px;margin:30px 0 0;color:var(--ink-2)}
+.hero-lede strong{color:var(--ink);font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:40px}
+.stat{background:var(--ink);color:var(--cream);padding:18px 18px 16px;border-radius:4px}
+.stat b{display:block;font-family:var(--f-display);font-weight:400;font-size:52px;line-height:.95;color:var(--orange);font-variant-numeric:tabular-nums}
+.stat span{color:var(--cream)}
+.film{display:flex;gap:8px;margin-top:34px;transform:translateX(-3%);width:106%}
+.film img{flex:1 1 0;min-width:0;aspect-ratio:4/5;object-fit:cover;border-radius:6px 6px 0 0;border:3px solid var(--ink);border-bottom:0}
+
+/* ---------- Sections ---------- */
+section{padding-block:76px}
+.sec-head{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:20px 48px;align-items:end;border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:38px}
+.sec-head .track-label{color:var(--ink-2)}
+.sec-head h2{font-size:clamp(42px,6.4vw,84px);line-height:.92;margin-top:12px}
+.sec-head h2 em{font-style:normal;display:inline-block;background:var(--orange);padding:.06em .14em .02em;margin-top:.1em;line-height:.9}
+.sec-head p{margin:0;color:var(--muted);max-width:58ch}
+.sec-head p strong{color:var(--ink);font-weight:700}
+
+
+:root{--keep:#2F8F4E;--down:#F0A202;--off:#D7263D;--watch:#5B6CFF}
+.hero{background:rgb(250,229,177) url(b/ondas.jpg?v=3) right center/cover no-repeat}
+.hero h1 .sub{display:table;color:var(--ink);background:var(--orange);padding:.12em .3em .06em;margin-top:.16em}
+.keys{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.keys span{font:700 12px var(--f-body);letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:999px;color:#fff}
+.k1{background:var(--keep)}.k2{background:var(--down)}.k3{background:var(--off)}.k4{background:var(--watch)}
+.city:nth-of-type(even){background:var(--cream-2)}
+.chart{display:flex;flex-direction:column;gap:16px;margin-bottom:40px}
+.row{display:grid;grid-template-columns:minmax(220px,330px) 1fr 150px;gap:16px;align-items:center}
+.lab b{display:block;font-family:var(--f-display);font-weight:400;font-size:20px;line-height:1.05;text-transform:uppercase}
+.lab span{font-size:13px;color:var(--muted)}
+.track{height:44px;background:var(--paper);border:2px solid var(--ink);border-radius:4px;overflow:hidden}
+.track i{display:flex;align-items:center;justify-content:flex-end;height:100%;min-width:64px;padding-right:10px;box-sizing:border-box}
+.track em{font-style:normal;font-family:var(--f-display);font-size:24px;color:#fff}
+.tag{font:700 12px var(--f-body);letter-spacing:.12em;text-transform:uppercase;text-align:center;padding:10px 8px;border-radius:4px;color:#fff}
+.keep .track i,.keep .tag{background:var(--keep)}.down .track i,.down .tag{background:var(--down)}.off .track i,.off .tag{background:var(--off)}.watch .track i,.watch .tag{background:var(--watch)}
+.down .track em,.down .tag{color:var(--ink)}
+.two{display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:start}
+.why{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.why li{padding-left:16px;border-left:4px solid var(--orange);font-size:16px;line-height:1.5}
+.budget{background:var(--ink);color:var(--cream);border-radius:6px;padding:18px 20px}
+.budget .track-label{color:var(--orange)}
+.bb{display:flex;align-items:center;gap:16px;margin-top:10px}
+.bb small{display:block;font-size:12px;color:#CFC3A6}.bb b{font-family:var(--f-display);font-weight:400;font-size:44px;color:var(--orange);line-height:1}
+.arrow{font-size:30px;color:var(--cream)}
+.note{color:var(--muted);font-size:14px;max-width:85ch;line-height:1.6}
+@media (max-width:860px){.row{grid-template-columns:1fr;gap:6px}.tag{justify-self:start}.two{grid-template-columns:1fr}.sec-head{grid-template-columns:1fr}.hero h1{margin-top:44px}section{padding-block:56px}}
+
+.lab .st{display:block;margin-top:3px;font-size:13px;color:var(--ink);font-weight:500}
+.lab .st b{display:inline;font:inherit;font-weight:700;text-transform:none}
+.scatter{margin:8px 0 34px;border:2px solid var(--ink);border-radius:6px;background:var(--paper);padding:10px}
+.scatter svg{width:100%;height:auto;display:block}
+.scatter .cap{font-size:13px;color:var(--muted);margin:6px 4px 2px}
+.formula{border:2px solid var(--ink);border-radius:6px;padding:18px 20px;margin:0 0 8px;background:var(--paper)}
+.formula p{margin:6px 0}
+.formula .eq{font-family:var(--f-display);font-size:26px;line-height:1.1;text-transform:uppercase}
+.avg{font-size:14px;margin:-18px 0 22px;color:var(--ink)}
+
+.lab .st{display:block;margin-top:3px;font-size:13px;color:var(--ink);font-weight:500}
+.lab .st b{display:inline;font:inherit;font-weight:700;text-transform:none}
+.scatter{margin:8px 0 34px;border:2px solid var(--ink);border-radius:6px;background:var(--paper);padding:10px}
+.scatter svg{width:100%;height:auto;display:block}
+.scatter .cap{font-size:13px;color:var(--muted);margin:6px 4px 2px}
+.formula{border:2px solid var(--ink);border-radius:6px;padding:18px 20px;margin:0 0 8px;background:var(--paper)}
+.formula p{margin:6px 0}
+.formula .eq{font-family:var(--f-display);font-size:26px;line-height:1.1;text-transform:uppercase}
+.avg{font-size:14px;margin:-18px 0 22px;color:var(--ink)}
+
+.lab .st{display:block;margin-top:3px;font-size:13px;color:var(--ink);font-weight:500}
+.lab .st b{display:inline;font:inherit;font-weight:700;text-transform:none}
+.scatter{margin:8px 0 34px;border:2px solid var(--ink);border-radius:6px;background:var(--paper);padding:10px}
+.scatter svg{width:100%;height:auto;display:block}
+.scatter .cap{font-size:13px;color:var(--muted);margin:6px 4px 2px}
+.formula{border:2px solid var(--ink);border-radius:6px;padding:18px 20px;margin:0 0 8px;background:var(--paper)}
+.formula p{margin:6px 0}
+.formula .eq{font-family:var(--f-display);font-size:26px;line-height:1.1;text-transform:uppercase}
+.avg{font-size:14px;margin:-18px 0 22px;color:var(--ink)}
+
+.lab .st{display:block;margin-top:3px;font-size:13px;color:var(--ink);font-weight:500}
+.lab .st b{display:inline;font:inherit;font-weight:700;text-transform:none}
+.scatter{margin:8px 0 34px;border:2px solid var(--ink);border-radius:6px;background:var(--paper);padding:10px}
+.scatter svg{width:100%;height:auto;display:block}
+.scatter .cap{font-size:13px;color:var(--muted);margin:6px 4px 2px}
+.formula{border:2px solid var(--ink);border-radius:6px;padding:18px 20px;margin:0 0 8px;background:var(--paper)}
+.formula p{margin:6px 0}
+.formula .eq{font-family:var(--f-display);font-size:26px;line-height:1.1;text-transform:uppercase}
+.trend{margin:-4px 0 26px;padding:8px 10px 6px;border-left:3px solid var(--ink);background:rgba(255,255,255,.45)}
+.trend svg{width:100%;height:auto;display:block}
+.trend p{margin:4px 0 0;font-size:13px}
+.trend p span{color:var(--muted)}
+.chart .row{margin-top:18px}
+.avg{font-size:14px;margin:-18px 0 22px;color:var(--ink)}
+
+.wrap7{max-width:1100px;margin:0 auto;padding:0 24px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0 0}
+.kpis div{background:var(--ink);color:#fff;border-radius:8px;padding:16px 18px}
+.kpis b{display:block;font-family:var(--f-display);font-size:40px;line-height:1;color:var(--orange)}
+.kpis span{font-size:13px;opacity:.85}
+.card{background:var(--paper);border:2px solid var(--ink);border-radius:10px;padding:22px 22px 18px;margin:0 0 28px}
+.card .ch{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;flex-wrap:wrap}
+.card h3{font-family:var(--f-display);font-weight:400;font-size:28px;line-height:1;text-transform:uppercase;margin:0}
+.card .meta{font-size:13px;color:var(--muted)}
+.pill{font:700 12px/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase;padding:9px 12px;border-radius:6px;color:#fff}
+.pill.up{background:#D7263D}.pill.down{background:#2F8F4E}.pill.flat{background:#5B6CFF}
+.chartbox{margin:14px 0 6px}.chartbox svg{width:100%;height:auto;display:block}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:8px}
+.tile{border:1.5px solid rgba(0,0,0,.15);border-radius:8px;padding:10px 12px;background:#fff}
+.tile b{display:block;font-family:var(--f-display);font-size:26px;line-height:1.05}
+.tile span{font-size:12px;color:var(--muted);line-height:1.3;display:block;margin-top:3px}
+.tile.hl-up{background:#fde8ea;border-color:#D7263D}.tile.hl-down{background:#e4f3e8;border-color:#2F8F4E}.tile.hl-flat{background:#e9ebff;border-color:#5B6CFF}
+.vx{margin:14px 0 0;font-size:15px;line-height:1.55;border-left:4px solid var(--orange);padding-left:14px}
+.legend{font-size:13px;color:var(--muted);margin:0 0 22px}
+.cmp{width:100%;border-collapse:collapse;font-size:15px;background:var(--paper);border:2px solid var(--ink)}
+.cmp th,.cmp td{padding:10px 12px;border-bottom:1px solid rgba(0,0,0,.12);text-align:right}
+.cmp th:first-child,.cmp td:first-child{text-align:left}
+.cmp th{font:700 11px/1.2 var(--f-body);letter-spacing:.14em;text-transform:uppercase;background:var(--ink);color:#fff}
+.cmp .u{color:#D7263D;font-weight:700}.cmp .d{color:#2F8F4E;font-weight:700}
+.scroll{overflow-x:auto}
+@media (max-width:760px){.kpis{grid-template-columns:repeat(2,1fr)}.kpis b{font-size:30px}.card h3{font-size:22px}}
+</style><meta name="robots" content="noindex"></head><body><header class="hero"><div class="wrap">
+<div class="hero-bar"><span class="logo" role="img" aria-label="Gighopp"></span><span class="track-label">Windows Pros · 1 al 7 de diciembre 2026</span></div>
+<h1><span class="big">Chicago</span><span class="sub">¿Por qué subió el lead?</span></h1>
+<p class="hero-lede">En los últimos 7 días el lead de Chicago pasó de <strong>$9.28</strong> a <strong>$12.25</strong> (+32%). Gastamos $956 y llegaron 78 leads; la semana anterior fueron $900 y 97 leads.</p>
+<div class="kpis"><div><b>$12.25</b><span>Costo por lead · 1–7 dic</span></div><div><b>$9.28</b><span>Semana pasada · 24–30 nov</span></div><div><b>78</b><span>Leads (antes 97)</span></div><div><b>$956</b><span>Gastado (antes $900)</span></div></div>
+</div></header>
+<main>
+<section class="city"><div class="wrap"><div class="sec-head"><div><span class="track-label">Todo Chicago, día por día</span><h2>Así se movió el precio</h2></div><p>La línea es el costo por lead de los últimos 3 días. La punteada verde es el promedio de la semana pasada. Las barras son lo gastado cada día.</p></div>
+<div class="card"><div class="chartbox"><svg viewBox="0 0 900 210" role="img"><line x1="52" x2="830" y1="85.5" y2="85.5" stroke="#000" opacity=".06"/><text x="44" y="89.5" font-size="12" text-anchor="end" fill="#666">$10</text><rect x="74.2" y="93.6" width="66.7" height="82.4" fill="#0B0B0B" opacity="0.13"/><text x="107.6" y="198" font-size="12" text-anchor="middle" fill="#555">1 dic</text><rect x="185.4" y="79.5" width="66.7" height="96.5" fill="#0B0B0B" opacity="0.13"/><text x="218.7" y="198" font-size="12" text-anchor="middle" fill="#555">2 dic</text><rect x="296.5" y="84.6" width="66.7" height="91.4" fill="#0B0B0B" opacity="0.13"/><text x="329.9" y="198" font-size="12" text-anchor="middle" fill="#555">3 dic</text><rect x="407.7" y="87.5" width="66.7" height="88.5" fill="#0B0B0B" opacity="0.13"/><text x="441.0" y="198" font-size="12" text-anchor="middle" fill="#555">4 dic</text><rect x="518.8" y="68.9" width="66.7" height="107.1" fill="#0B0B0B" opacity="0.13"/><text x="552.1" y="198" font-size="12" text-anchor="middle" fill="#555">5 dic</text><rect x="629.9" y="40.0" width="66.7" height="136.0" fill="#0B0B0B" opacity="0.13"/><text x="663.3" y="198" font-size="12" text-anchor="middle" fill="#555">6 dic</text><rect x="741.1" y="152.4" width="66.7" height="23.6" fill="#0B0B0B" opacity="0.07"/><text x="774.4" y="198" font-size="12" text-anchor="middle" fill="#555">7 dic*</text><line x1="52" x2="830" y1="92.0" y2="92.0" stroke="#2F8F4E" stroke-width="2" stroke-dasharray="6 5"/><text x="836" y="90.0" font-size="12" fill="#2F8F4E" font-weight="700">$9.28</text><text x="836" y="104.0" font-size="10" fill="#2F8F4E">sem. pasada</text><polyline fill="none" stroke="#D7263D" stroke-width="3.5" stroke-linejoin="round" points="107.6,88.4 218.7,77.0 329.9,72.2 441.0,69.9 552.1,48.0 663.3,61.4 774.4,48.8"/><circle cx="107.6" cy="88.4" r="4.5" fill="#D7263D"/><text x="107.6" y="78.4" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$10</text><circle cx="218.7" cy="77.0" r="4.5" fill="#D7263D"/><text x="218.7" y="67.0" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$11</text><circle cx="329.9" cy="72.2" r="4.5" fill="#D7263D"/><text x="329.9" y="62.2" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$11</text><circle cx="441.0" cy="69.9" r="4.5" fill="#D7263D"/><text x="441.0" y="59.9" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$12</text><circle cx="552.1" cy="48.0" r="4.5" fill="#D7263D"/><text x="552.1" y="38.0" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$14</text><circle cx="663.3" cy="61.4" r="4.5" fill="#D7263D"/><text x="663.3" y="51.4" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$13</text><circle cx="774.4" cy="48.8" r="4.5" fill="#D7263D"/><text x="774.4" y="38.8" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$14</text></svg></div></div>
+<div class="scroll"><table class="cmp"><tr><th>Conjunto</th><th>Lead sem. pasada</th><th>Lead esta semana</th><th>Leads</th><th>Cambio</th></tr><tr><td>Chicago - Preparado para iniverno Triguena</td><td>$6.03</td><td class="u">$10.31</td><td>52 → 26</td><td class="u">+71%</td></tr><tr><td>Chicago Videos Base (2)</td><td>$19.38</td><td class="d">$10.52</td><td>16 → 26</td><td class="d">-46%</td></tr><tr><td>Chicago - Videos Inviernos</td><td>$12.19</td><td class="u">$19.05</td><td>17 → 10</td><td class="u">+56%</td></tr><tr><td>Chicago - Videos Diciembre semana 1</td><td>—</td><td class="">$12.35</td><td>— → 13</td><td class="">nuevo</td></tr><tr><td>Chicago Videos Base - Copy</td><td>$5.75</td><td class="u">$21.01</td><td>12 → 3</td><td class="u">+265%</td></tr><tr style="font-weight:700"><td>Total Chicago</td><td>$9.28</td><td class="u">$12.25</td><td>97 → 78</td><td class="u">+32%</td></tr></table></div>
+<ul class="why" style="margin-top:26px">
+<li><b>La subida viene de Trigueña:</b> gastó casi lo mismo que la semana pasada y trajo la mitad de leads (52 → 26). Era el más barato y fuerte de Chicago, y se está cansando.</li>
+<li><b>Videos Inviernos y Base - Copy también se encarecieron.</b> Entre los dos trajeron 13 leads contra 29 la semana anterior.</li>
+<li><b>Base (2) va al revés:</b> bajó de $19 a $10.52 por lead. Hoy es el mejor de Chicago.</li>
+<li><b>Además entró el conjunto nuevo de diciembre</b> ($35 al día), que todavía está aprendiendo y trae el lead a $12.</li>
+<li><b>No es que Meta esté más caro:</b> el CPM (lo que cuesta mostrar el anuncio) casi no cambió. Lo que cambió es cuánta gente llena el formulario después de verlo.</li>
+</ul></div></section>
+<section class="city"><div class="wrap"><div class="sec-head"><div><span class="track-label">Conjunto por conjunto</span><h2>Cada gráfica, 7 días</h2></div><p>El “0” rojo es un día con gasto y sin leads. *El 7 de diciembre va a medio día.</p></div>
+<article class="card up"><div class="ch"><div><h3>Chicago - Preparado para iniverno Triguena</h3><span class="meta">$45/día · 1–7 dic</span></div><span class="pill up">Es el que más subió</span></div>
+<div class="chartbox"><svg viewBox="0 0 900 210" role="img"><line x1="52" x2="830" y1="74.9" y2="74.9" stroke="#000" opacity=".06"/><text x="44" y="78.9" font-size="12" text-anchor="end" fill="#666">$10</text><rect x="74.2" y="72.7" width="66.7" height="103.3" fill="#0B0B0B" opacity="0.13"/><text x="107.6" y="198" font-size="12" text-anchor="middle" fill="#555">1 dic</text><rect x="185.4" y="48.9" width="66.7" height="127.1" fill="#0B0B0B" opacity="0.13"/><text x="218.7" y="198" font-size="12" text-anchor="middle" fill="#555">2 dic</text><rect x="296.5" y="83.7" width="66.7" height="92.3" fill="#0B0B0B" opacity="0.13"/><text x="329.9" y="198" font-size="12" text-anchor="middle" fill="#555">3 dic</text><rect x="407.7" y="102.8" width="66.7" height="73.2" fill="#0B0B0B" opacity="0.13"/><text x="441.0" y="198" font-size="12" text-anchor="middle" fill="#555">4 dic</text><rect x="518.8" y="56.1" width="66.7" height="119.9" fill="#0B0B0B" opacity="0.13"/><text x="552.1" y="198" font-size="12" text-anchor="middle" fill="#555">5 dic</text><text x="552.1" y="170.0" font-size="13" font-weight="700" text-anchor="middle" fill="#D7263D">0</text><rect x="629.9" y="40.0" width="66.7" height="136.0" fill="#0B0B0B" opacity="0.13"/><text x="663.3" y="198" font-size="12" text-anchor="middle" fill="#555">6 dic</text><rect x="741.1" y="156.6" width="66.7" height="19.4" fill="#0B0B0B" opacity="0.07"/><text x="774.4" y="198" font-size="12" text-anchor="middle" fill="#555">7 dic*</text><line x1="52" x2="830" y1="115.0" y2="115.0" stroke="#2F8F4E" stroke-width="2" stroke-dasharray="6 5"/><text x="836" y="113.0" font-size="12" fill="#2F8F4E" font-weight="700">$6.03</text><text x="836" y="127.0" font-size="10" fill="#2F8F4E">sem. pasada</text><polyline fill="none" stroke="#D7263D" stroke-width="3.5" stroke-linejoin="round" points="107.6,106.5 218.7,59.8 329.9,75.8 441.0,68.6 552.1,48.0 663.3,65.3 774.4,52.6"/><circle cx="107.6" cy="106.5" r="4.5" fill="#D7263D"/><text x="107.6" y="96.5" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$7</text><circle cx="218.7" cy="59.8" r="4.5" fill="#D7263D"/><text x="218.7" y="49.8" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$11</text><circle cx="329.9" cy="75.8" r="4.5" fill="#D7263D"/><text x="329.9" y="65.8" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$10</text><circle cx="441.0" cy="68.6" r="4.5" fill="#D7263D"/><text x="441.0" y="58.6" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$11</text><circle cx="552.1" cy="48.0" r="4.5" fill="#D7263D"/><text x="552.1" y="38.0" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$13</text><circle cx="663.3" cy="65.3" r="4.5" fill="#D7263D"/><text x="663.3" y="55.3" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$11</text><circle cx="774.4" cy="52.6" r="4.5" fill="#D7263D"/><text x="774.4" y="42.6" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$12</text></svg></div>
+<div class="tiles"><div class="tile hl-up"><b>$10.31</b><span>Costo por lead (7 días)</span></div><div class="tile "><b>$6.03</b><span>Semana pasada (24–30 nov)</span></div><div class="tile hl-up"><b>+71%</b><span>Cambio</span></div><div class="tile "><b>26</b><span>Leads de Meta · antes 52</span></div><div class="tile "><b>$268</b><span>Gastado</span></div><div class="tile "><b>2.74%</b><span>CTR · antes 3.21%</span></div><div class="tile "><b>$21.13</b><span>CPM · antes $20.02</span></div></div><p class="vx">Con casi el mismo gasto trajo la mitad de leads: 26 contra 52 la semana pasada. Su lead pasó de $6 a $10. El clic bajó (CTR 3.21% → 2.74%) y el 5 de diciembre gastó $48 sin un solo lead. Es desgaste del anuncio: ya lo vio mucha gente de la zona.</p></article><article class="card down"><div class="ch"><div><h3>Chicago Videos Base (2)</h3><span class="meta">$45/día · 1–7 dic</span></div><span class="pill down">Es el único que bajó</span></div>
+<div class="chartbox"><svg viewBox="0 0 900 210" role="img"><line x1="52" x2="830" y1="112.1" y2="112.1" stroke="#000" opacity=".06"/><text x="44" y="116.1" font-size="12" text-anchor="end" fill="#666">$10</text><line x1="52" x2="830" y1="48.2" y2="48.2" stroke="#000" opacity=".06"/><text x="44" y="52.2" font-size="12" text-anchor="end" fill="#666">$20</text><rect x="74.2" y="81.3" width="66.7" height="94.7" fill="#0B0B0B" opacity="0.13"/><text x="107.6" y="198" font-size="12" text-anchor="middle" fill="#555">1 dic</text><rect x="185.4" y="53.1" width="66.7" height="122.9" fill="#0B0B0B" opacity="0.13"/><text x="218.7" y="198" font-size="12" text-anchor="middle" fill="#555">2 dic</text><rect x="296.5" y="91.5" width="66.7" height="84.5" fill="#0B0B0B" opacity="0.13"/><text x="329.9" y="198" font-size="12" text-anchor="middle" fill="#555">3 dic</text><rect x="407.7" y="88.8" width="66.7" height="87.2" fill="#0B0B0B" opacity="0.13"/><text x="441.0" y="198" font-size="12" text-anchor="middle" fill="#555">4 dic</text><rect x="518.8" y="73.5" width="66.7" height="102.5" fill="#0B0B0B" opacity="0.13"/><text x="552.1" y="198" font-size="12" text-anchor="middle" fill="#555">5 dic</text><rect x="629.9" y="40.0" width="66.7" height="136.0" fill="#0B0B0B" opacity="0.13"/><text x="663.3" y="198" font-size="12" text-anchor="middle" fill="#555">6 dic</text><rect x="741.1" y="157.1" width="66.7" height="18.9" fill="#0B0B0B" opacity="0.07"/><text x="774.4" y="198" font-size="12" text-anchor="middle" fill="#555">7 dic*</text><line x1="52" x2="830" y1="52.2" y2="52.2" stroke="#2F8F4E" stroke-width="2" stroke-dasharray="6 5"/><text x="836" y="50.2" font-size="12" fill="#2F8F4E" font-weight="700">$19.38</text><text x="836" y="64.2" font-size="10" fill="#2F8F4E">sem. pasada</text><polyline fill="none" stroke="#2F8F4E" stroke-width="3.5" stroke-linejoin="round" points="107.6,48.0 218.7,122.5 329.9,121.6 441.0,119.1 552.1,70.2 663.3,88.0 774.4,106.4"/><circle cx="107.6" cy="48.0" r="4.5" fill="#2F8F4E"/><text x="107.6" y="38.0" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$20</text><circle cx="218.7" cy="122.5" r="4.5" fill="#2F8F4E"/><text x="218.7" y="112.5" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$8</text><circle cx="329.9" cy="121.6" r="4.5" fill="#2F8F4E"/><text x="329.9" y="111.6" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$9</text><circle cx="441.0" cy="119.1" r="4.5" fill="#2F8F4E"/><text x="441.0" y="109.1" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$9</text><circle cx="552.1" cy="70.2" r="4.5" fill="#2F8F4E"/><text x="552.1" y="60.2" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$17</text><circle cx="663.3" cy="88.0" r="4.5" fill="#2F8F4E"/><text x="663.3" y="78.0" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$14</text><circle cx="774.4" cy="106.4" r="4.5" fill="#2F8F4E"/><text x="774.4" y="96.4" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$11</text></svg></div>
+<div class="tiles"><div class="tile hl-down"><b>$10.52</b><span>Costo por lead (7 días)</span></div><div class="tile "><b>$19.38</b><span>Semana pasada (24–30 nov)</span></div><div class="tile hl-down"><b>-46%</b><span>Cambio</span></div><div class="tile "><b>26</b><span>Leads de Meta · antes 16</span></div><div class="tile "><b>$274</b><span>Gastado</span></div><div class="tile "><b>2.93%</b><span>CTR · antes 2.70%</span></div><div class="tile "><b>$25.15</b><span>CPM · antes $26.07</span></div></div><p class="vx">Su lead bajó de $19 a $10.52 y trajo 26 leads, igual que Trigueña con el mismo gasto. Esta semana es el conjunto más sano de Chicago.</p></article><article class="card up"><div class="ch"><div><h3>Chicago - Videos Inviernos</h3><span class="meta">$30/día · 1–7 dic</span></div><span class="pill up">Subió mucho</span></div>
+<div class="chartbox"><svg viewBox="0 0 900 210" role="img"><line x1="52" x2="830" y1="142.5" y2="142.5" stroke="#000" opacity=".06"/><text x="44" y="146.5" font-size="12" text-anchor="end" fill="#666">$10</text><line x1="52" x2="830" y1="109.1" y2="109.1" stroke="#000" opacity=".06"/><text x="44" y="113.1" font-size="12" text-anchor="end" fill="#666">$20</text><line x1="52" x2="830" y1="75.6" y2="75.6" stroke="#000" opacity=".06"/><text x="44" y="79.6" font-size="12" text-anchor="end" fill="#666">$30</text><line x1="52" x2="830" y1="42.2" y2="42.2" stroke="#000" opacity=".06"/><text x="44" y="46.2" font-size="12" text-anchor="end" fill="#666">$40</text><rect x="74.2" y="51.3" width="66.7" height="124.7" fill="#0B0B0B" opacity="0.13"/><text x="107.6" y="198" font-size="12" text-anchor="middle" fill="#555">1 dic</text><rect x="185.4" y="61.5" width="66.7" height="114.5" fill="#0B0B0B" opacity="0.13"/><text x="218.7" y="198" font-size="12" text-anchor="middle" fill="#555">2 dic</text><text x="218.7" y="170.0" font-size="13" font-weight="700" text-anchor="middle" fill="#D7263D">0</text><rect x="296.5" y="94.4" width="66.7" height="81.6" fill="#0B0B0B" opacity="0.13"/><text x="329.9" y="198" font-size="12" text-anchor="middle" fill="#555">3 dic</text><rect x="407.7" y="93.6" width="66.7" height="82.4" fill="#0B0B0B" opacity="0.13"/><text x="441.0" y="198" font-size="12" text-anchor="middle" fill="#555">4 dic</text><rect x="518.8" y="50.8" width="66.7" height="125.2" fill="#0B0B0B" opacity="0.13"/><text x="552.1" y="198" font-size="12" text-anchor="middle" fill="#555">5 dic</text><rect x="629.9" y="40.0" width="66.7" height="136.0" fill="#0B0B0B" opacity="0.13"/><text x="663.3" y="198" font-size="12" text-anchor="middle" fill="#555">6 dic</text><rect x="741.1" y="147.4" width="66.7" height="28.6" fill="#0B0B0B" opacity="0.07"/><text x="774.4" y="198" font-size="12" text-anchor="middle" fill="#555">7 dic*</text><text x="774.4" y="170.0" font-size="13" font-weight="700" text-anchor="middle" fill="#D7263D">0</text><line x1="52" x2="830" y1="135.2" y2="135.2" stroke="#2F8F4E" stroke-width="2" stroke-dasharray="6 5"/><text x="836" y="133.2" font-size="12" fill="#2F8F4E" font-weight="700">$12.19</text><text x="836" y="147.2" font-size="10" fill="#2F8F4E">sem. pasada</text><polyline fill="none" stroke="#D7263D" stroke-width="3.5" stroke-linejoin="round" points="107.6,147.3 218.7,121.0 329.9,117.0 441.0,48.0 552.1,87.4 663.3,112.8 774.4,109.4"/><circle cx="107.6" cy="147.3" r="4.5" fill="#D7263D"/><text x="107.6" y="137.3" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$9</text><circle cx="218.7" cy="121.0" r="4.5" fill="#D7263D"/><text x="218.7" y="111.0" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$16</text><circle cx="329.9" cy="117.0" r="4.5" fill="#D7263D"/><text x="329.9" y="107.0" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$18</text><circle cx="441.0" cy="48.0" r="4.5" fill="#D7263D"/><text x="441.0" y="38.0" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$38</text><circle cx="552.1" cy="87.4" r="4.5" fill="#D7263D"/><text x="552.1" y="77.4" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$26</text><circle cx="663.3" cy="112.8" r="4.5" fill="#D7263D"/><text x="663.3" y="102.8" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$19</text><circle cx="774.4" cy="109.4" r="4.5" fill="#D7263D"/><text x="774.4" y="99.4" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$20</text></svg></div>
+<div class="tiles"><div class="tile hl-up"><b>$19.05</b><span>Costo por lead (7 días)</span></div><div class="tile "><b>$12.19</b><span>Semana pasada (24–30 nov)</span></div><div class="tile hl-up"><b>+56%</b><span>Cambio</span></div><div class="tile "><b>10</b><span>Leads de Meta · antes 17</span></div><div class="tile "><b>$190</b><span>Gastado</span></div><div class="tile "><b>2.73%</b><span>CTR · antes 2.53%</span></div><div class="tile "><b>$21.48</b><span>CPM · antes $21.79</span></div></div><p class="vx">Su lead pasó de $12 a $19, con apenas 10 leads en la semana. Gasta todos los días, pero la mayoría de los días trae 0 o 1 lead.</p></article><article class="card flat"><div class="ch"><div><h3>Chicago - Videos Diciembre semana 1</h3><span class="meta">$35/día · 1–7 dic</span></div><span class="pill flat">Arrancó en $12 por lead</span></div>
+<div class="chartbox"><svg viewBox="0 0 900 210" role="img"><line x1="52" x2="830" y1="141.9" y2="141.9" stroke="#000" opacity=".06"/><text x="44" y="145.9" font-size="12" text-anchor="end" fill="#666">$10</text><line x1="52" x2="830" y1="107.8" y2="107.8" stroke="#000" opacity=".06"/><text x="44" y="111.8" font-size="12" text-anchor="end" fill="#666">$20</text><line x1="52" x2="830" y1="73.6" y2="73.6" stroke="#000" opacity=".06"/><text x="44" y="77.6" font-size="12" text-anchor="end" fill="#666">$30</text><line x1="52" x2="830" y1="39.5" y2="39.5" stroke="#000" opacity=".06"/><text x="44" y="43.5" font-size="12" text-anchor="end" fill="#666">$40</text><rect x="74.2" y="176.0" width="66.7" height="0.0" fill="#0B0B0B" opacity="0.13"/><text x="107.6" y="198" font-size="12" text-anchor="middle" fill="#555">1 dic</text><rect x="185.4" y="170.9" width="66.7" height="5.1" fill="#0B0B0B" opacity="0.13"/><text x="218.7" y="198" font-size="12" text-anchor="middle" fill="#555">2 dic</text><rect x="296.5" y="68.3" width="66.7" height="107.7" fill="#0B0B0B" opacity="0.13"/><text x="329.9" y="198" font-size="12" text-anchor="middle" fill="#555">3 dic</text><rect x="407.7" y="60.2" width="66.7" height="115.8" fill="#0B0B0B" opacity="0.13"/><text x="441.0" y="198" font-size="12" text-anchor="middle" fill="#555">4 dic</text><rect x="518.8" y="86.0" width="66.7" height="90.0" fill="#0B0B0B" opacity="0.13"/><text x="552.1" y="198" font-size="12" text-anchor="middle" fill="#555">5 dic</text><rect x="629.9" y="40.0" width="66.7" height="136.0" fill="#0B0B0B" opacity="0.13"/><text x="663.3" y="198" font-size="12" text-anchor="middle" fill="#555">6 dic</text><rect x="741.1" y="147.5" width="66.7" height="28.5" fill="#0B0B0B" opacity="0.07"/><text x="774.4" y="198" font-size="12" text-anchor="middle" fill="#555">7 dic*</text><text x="774.4" y="170.0" font-size="13" font-weight="700" text-anchor="middle" fill="#D7263D">0</text><polyline fill="none" stroke="#5B6CFF" stroke-width="3.5" stroke-linejoin="round" points="329.9,48.0 441.0,143.6 552.1,146.4 663.3,143.7 774.4,118.3"/><circle cx="329.9" cy="48.0" r="4.5" fill="#5B6CFF"/><text x="329.9" y="38.0" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$38</text><circle cx="441.0" cy="143.6" r="4.5" fill="#5B6CFF"/><text x="441.0" y="133.6" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$10</text><circle cx="552.1" cy="146.4" r="4.5" fill="#5B6CFF"/><text x="552.1" y="136.4" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$9</text><circle cx="663.3" cy="143.7" r="4.5" fill="#5B6CFF"/><text x="663.3" y="133.7" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$9</text><circle cx="774.4" cy="118.3" r="4.5" fill="#5B6CFF"/><text x="774.4" y="108.3" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$17</text></svg></div>
+<div class="tiles"><div class="tile hl-flat"><b>$12.35</b><span>Costo por lead (7 días)</span></div><div class="tile "><b>—</b><span>Semana pasada (24–30 nov)</span></div><div class="tile hl-flat"><b>nuevo</b><span>Cambio</span></div><div class="tile "><b>13</b><span>Leads de Meta</span></div><div class="tile "><b>$161</b><span>Gastado</span></div><div class="tile "><b>2.24%</b><span>CTR</span></div><div class="tile "><b>$18.38</b><span>CPM</span></div></div><p class="vx">Lleva 5 días: 13 leads a $12.35. Tuvo un buen 4 de diciembre (7 leads), pero el 6 gastó $45 por 1 lead. Todavía está aprendiendo.</p></article><article class="card up"><div class="ch"><div><h3>Chicago Videos Base - Copy</h3><span class="meta">$10/día · 1–7 dic</span></div><span class="pill up">Se apagó solo</span></div>
+<div class="chartbox"><svg viewBox="0 0 900 210" role="img"><line x1="52" x2="830" y1="132.5" y2="132.5" stroke="#000" opacity=".06"/><text x="44" y="136.5" font-size="12" text-anchor="end" fill="#666">$10</text><line x1="52" x2="830" y1="89.0" y2="89.0" stroke="#000" opacity=".06"/><text x="44" y="93.0" font-size="12" text-anchor="end" fill="#666">$20</text><line x1="52" x2="830" y1="45.4" y2="45.4" stroke="#000" opacity=".06"/><text x="44" y="49.4" font-size="12" text-anchor="end" fill="#666">$30</text><rect x="74.2" y="70.9" width="66.7" height="105.1" fill="#0B0B0B" opacity="0.13"/><text x="107.6" y="198" font-size="12" text-anchor="middle" fill="#555">1 dic</text><rect x="185.4" y="58.2" width="66.7" height="117.8" fill="#0B0B0B" opacity="0.13"/><text x="218.7" y="198" font-size="12" text-anchor="middle" fill="#555">2 dic</text><rect x="296.5" y="86.9" width="66.7" height="89.1" fill="#0B0B0B" opacity="0.13"/><text x="329.9" y="198" font-size="12" text-anchor="middle" fill="#555">3 dic</text><text x="329.9" y="170.0" font-size="13" font-weight="700" text-anchor="middle" fill="#D7263D">0</text><rect x="407.7" y="95.1" width="66.7" height="80.9" fill="#0B0B0B" opacity="0.13"/><text x="441.0" y="198" font-size="12" text-anchor="middle" fill="#555">4 dic</text><text x="441.0" y="170.0" font-size="13" font-weight="700" text-anchor="middle" fill="#D7263D">0</text><rect x="518.8" y="93.3" width="66.7" height="82.7" fill="#0B0B0B" opacity="0.13"/><text x="552.1" y="198" font-size="12" text-anchor="middle" fill="#555">5 dic</text><text x="552.1" y="170.0" font-size="13" font-weight="700" text-anchor="middle" fill="#D7263D">0</text><rect x="629.9" y="40.0" width="66.7" height="136.0" fill="#0B0B0B" opacity="0.13"/><text x="663.3" y="198" font-size="12" text-anchor="middle" fill="#555">6 dic</text><rect x="741.1" y="145.6" width="66.7" height="30.4" fill="#0B0B0B" opacity="0.07"/><text x="774.4" y="198" font-size="12" text-anchor="middle" fill="#555">7 dic*</text><text x="774.4" y="170.0" font-size="13" font-weight="700" text-anchor="middle" fill="#D7263D">0</text><line x1="52" x2="830" y1="151.0" y2="151.0" stroke="#2F8F4E" stroke-width="2" stroke-dasharray="6 5"/><text x="836" y="149.0" font-size="12" fill="#2F8F4E" font-weight="700">$5.75</text><text x="836" y="163.0" font-size="10" fill="#2F8F4E">sem. pasada</text><polyline fill="none" stroke="#D7263D" stroke-width="3.5" stroke-linejoin="round" points="107.6,131.1 218.7,128.4 329.9,109.3 441.0,53.0 663.3,48.0 774.4,69.6"/><circle cx="107.6" cy="131.1" r="4.5" fill="#D7263D"/><text x="107.6" y="121.1" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$10</text><circle cx="218.7" cy="128.4" r="4.5" fill="#D7263D"/><text x="218.7" y="118.4" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$11</text><circle cx="329.9" cy="109.3" r="4.5" fill="#D7263D"/><text x="329.9" y="99.3" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$15</text><circle cx="441.0" cy="53.0" r="4.5" fill="#D7263D"/><text x="441.0" y="43.0" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$28</text><circle cx="663.3" cy="48.0" r="4.5" fill="#D7263D"/><text x="663.3" y="38.0" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$29</text><circle cx="774.4" cy="69.6" r="4.5" fill="#D7263D"/><text x="774.4" y="59.6" font-size="13" font-weight="700" text-anchor="middle" fill="#0B0B0B">$24</text></svg></div>
+<div class="tiles"><div class="tile hl-up"><b>$21.01</b><span>Costo por lead (7 días)</span></div><div class="tile "><b>$5.75</b><span>Semana pasada (24–30 nov)</span></div><div class="tile hl-up"><b>+265%</b><span>Cambio</span></div><div class="tile "><b>3</b><span>Leads de Meta · antes 12</span></div><div class="tile "><b>$63</b><span>Gastado</span></div><div class="tile "><b>3.55%</b><span>CTR · antes 3.74%</span></div><div class="tile "><b>$20.34</b><span>CPM · antes $19.72</span></div></div><p class="vx">Pasó de 12 leads (a $5.75) a 3 leads (a $21) con el mismo gasto. Lleva 3 días sin traer leads.</p></article><p class="note">Las citas, ventas y leads perdidos de cada conjunto se agregan del Panel de Anuncios.</p></div></section>
+<section><div class="wrap"><p class="note">Datos de Meta (leads del formulario) del 1 al 7 de diciembre de 2026, comparados con el 24–30 de noviembre. El 7 de diciembre es parcial. Costo por lead = gasto ÷ leads de Meta.</p></div></section>
+</main>
+<footer><div class="wrap"><div class="sign"><span class="logo" role="img" aria-label="Gighopp"></span><span class="track-label tagline">Agencia de marketing · Creatividad e ingeniería</span></div><span class="track-label">Uso interno · Windows Pros</span></div></footer>
+</body></html>
