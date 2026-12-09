@@ -58,6 +58,9 @@
     { k: ['salon', 'cabello', 'pelo', 'keratina', 'corte', 'tinte', 'balayage', 'unas', 'peluqueria', 'belleza', 'maquillaje', 'cejas', 'pestanas'], n: 'Salón y belleza',
       ang: [['Amor propio', 'Volver a reconocerte en el espejo.'], ['Transformación', 'Entrar de una forma, salir de otra.'], ['Tiempo para ti', 'Una hora que es solo tuya.'], ['Mirada ajena', 'Que te pregunten qué te hiciste.']],
       tags: ['belleza', 'salón', 'espejo', 'autoestima', 'imagen', 'primera impresión', 'cuidado personal', 'autocuidado'], cat: ['Belleza', 'Amor propio'] },
+    { k: ['postoperatorio', 'postoperatorios', 'postop', 'postquirurgico', 'lipo', 'liposuccion', 'lipoescultura', 'bbl', 'abdominoplastia', 'cirugia', 'drenaje', 'linfatico', 'fibrosis', 'operada', 'operacion', 'lipolaser'], n: 'Postoperatorio', p: 2,
+      ang: [['Proteger la inversión', 'Pagaste la cirugía; el resultado se termina de decidir en la recuperación.'], ['El resultado soñado', 'Que el cuerpo se vea como te lo prometiste en el quirófano.'], ['Miedo a la fibrosis', 'Bultos, endurecimiento, irregularidades que nadie quiere ver.'], ['Recuperarte antes', 'Menos inflamación, menos dolor, volver a tu vida.'], ['Manos que saben', 'No cualquiera sabe qué tocar después de una cirugía.'], ['Acompañamiento', 'No estás sola en la parte más incómoda del proceso.']],
+      tags: ['postoperatorio', 'recuperación', 'cirugía', 'cuerpo', 'paciencia', 'proceso', 'dolor', 'resultado', 'inversión', 'fibrosis', 'cuidado', 'confianza', 'constancia', 'autocuidado', 'calidad'], cat: ['Amor propio', 'Prevención', 'Belleza', 'Coraje'] },
     { k: ['spa', 'estetica', 'masaje', 'facial', 'lipo', 'postoperatorio', 'botox', 'medspa', 'piel', 'antiedad', 'laser', 'depilacion'], n: 'Spa y estética',
       ang: [['Autocuidado', 'Cuidarte también es cuidar a los tuyos.'], ['Renovación', 'Sentirte nueva.'], ['Juventud', 'El tiempo, de tu lado.'], ['Confianza', 'Manos que saben lo que hacen.']],
       tags: ['spa', 'estética', 'autocuidado', 'belleza', 'juventud', 'antiedad', 'piel', 'cuidado personal', 'autoestima'], cat: ['Belleza', 'Amor propio', 'Tiempo'] },
@@ -102,7 +105,7 @@
 
   // Qué herramientas recomendar según el uso
   const KIT = {
-    anuncio: ['pas-problema-agitacion-solucion', 'correctio-no-es-x-es-y', 'antitesis', 'si-entonces-calificador', 'anadiplosis-cadena', 'razon-del-porque', 'concesion', 'el-detalle-especifico', 'las-4u-del-titular', 'pregunta-retorica'],
+    anuncio: ['pas-problema-agitacion-solucion', 'bab-antes-despues-puente', 'anafora', 'correctio-no-es-x-es-y', 'antitesis', 'si-entonces-calificador', 'anadiplosis-cadena', 'razon-del-porque', 'concesion', 'el-detalle-especifico', 'las-4u-del-titular', 'pregunta-retorica'],
     relato: ['la-espina-narrativa', 'in-medias-res', 'estructura-circular', 'el-giro-final', 'la-escopeta-de-chejov', 'polisindeton', 'gradacion-climax', 'aposiopesis-frase-interrumpida'],
     carta: ['carta-de-amor-en-4-tiempos', 'anafora', 'apostrofe', 'aposiopesis-frase-interrumpida', 'gradacion-climax', 'metafora', 'litote'],
     discurso: ['anafora', 'tricolon-regla-de-tres', 'quiasmo-ab-ba', 'antitesis', 'epifora', 'hipofora-pregunta-y-respuesta', 'paradoja'],
@@ -128,13 +131,16 @@
       tokens.push(w);
     }
     const qn = norm(q);
+    const cand = tokens.concat(tokens.slice(0, -1).map((t, i) => t + tokens[i + 1]));
+    const near = (k, t) => t === k || (k.length >= 5 && t.startsWith(k) && t.length - k.length <= 3) || (t.length >= 5 && k.startsWith(t) && k.length - t.length <= 3);
     for (const ni of NICHOS) {
-      if (ni.k.some(k => tokens.includes(k) || (k.includes(' ') && qn.includes(k)) || tokens.some(t => t.length > 3 && (k.startsWith(t) || t.startsWith(k))))) {
+      if (ni.k.some(k => (k.includes(' ') && qn.includes(k)) || cand.some(t => near(k, t)))) {
         nichos.push(ni);
         ni.tags.forEach(t => expand.tags.add(norm(t)));
         ni.cat.forEach(c => expand.cat.add(c));
       }
     }
+    nichos.sort((a, b) => (b.p || 0) - (a.p || 0));
     return { tokens, expand, uso, nichos };
   }
 
@@ -291,7 +297,7 @@
     const byId = Object.fromEntries(all().map(e => [e.id, e]));
     const nichoNames = P.nichos.map(n => n.n);
     // 1. ángulos
-    const angles = P.nichos.flatMap(n => n.ang);
+    const angles = P.nichos.flatMap((n, i) => i === 0 ? n.ang : n.ang.slice(0, 2));
     // 2. herramientas: las del uso, ordenadas para que primero salgan las que tienen ejemplo del nicho
     let tools = (KIT[uso] || []).map(id => byId[id]).filter(Boolean);
     tools.sort((a, b) => hasNicho(b, nichoNames) - hasNicho(a, nichoNames));
@@ -302,6 +308,7 @@
       .sort((a, b) => b[1] - a[1]).slice(0, 9).map(x => x[0]);
 
     const nodes = [];
+    if (nichoNames.length) nodes.push(el('p', { class: 'how' }, 'Leí tu tema como: ', el('b', {}, nichoNames.join(' + '))));
     nodes.push(el('h3', { class: 'sec' }, el('span', {}, '1'), 'Ángulos emocionales'));
     if (angles.length) nodes.push(el('div', { class: 'angles' }, angles.map(([t, d]) => el('div', { class: 'angle' }, el('b', {}, t), el('span', {}, d)))));
     else nodes.push(el('p', { class: 'how' }, 'No tengo un mapa de ángulos para ese tema todavía. Te muestro estructuras y frases por palabra clave; si quieres, pídele a Claude que agregue el nicho.'));

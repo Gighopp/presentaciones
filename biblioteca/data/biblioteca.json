@@ -913,7 +913,10 @@
     "trabajo bien hecho",
     "contratista",
     "garantía",
-    "oficio"
+    "oficio",
+    "proceso",
+    "recuperación",
+    "paciencia"
    ],
    "usos": [
     "anuncio",
@@ -1951,7 +1954,9 @@
     "humedad",
     "techo",
     "constancia",
-    "daño lento"
+    "daño lento",
+    "proceso",
+    "sesiones"
    ],
    "usos": [
     "anuncio",
@@ -1959,6 +1964,186 @@
     "discurso"
    ],
    "nota": "Doble lectura: la constancia vence, y una gotera pequeña destruye. Oro para anuncios de techos e impermeabilización.",
+   "origen": "semilla"
+  },
+  {
+   "id": "ten-paciencia-y-resiste-este-dolor-algun-dia-te-",
+   "tipo": "frase",
+   "texto": "Ten paciencia y resiste: este dolor algún día te será útil.",
+   "original": "Perfer et obdura; dolor hic tibi proderit olim.",
+   "autor": "Ovidio",
+   "obra": "Amores III.11",
+   "anio": "-16",
+   "cat": [
+    "Coraje",
+    "Esperanza"
+   ],
+   "tags": [
+    "recuperación",
+    "dolor",
+    "paciencia",
+    "proceso",
+    "postoperatorio",
+    "resultado"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "carta"
+   ],
+   "figura": "Sentencia",
+   "nota": "Para recuperación y procesos: la incomodidad de hoy es el resultado de mañana. Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "parte-de-la-curacion-esta-en-querer-curarse",
+   "tipo": "frase",
+   "texto": "Parte de la curación está en querer curarse.",
+   "original": "Pars sanitatis velle sanari fuit.",
+   "autor": "Séneca",
+   "obra": "Fedra",
+   "anio": "50",
+   "cat": [
+    "Coraje",
+    "Amor propio"
+   ],
+   "tags": [
+    "recuperación",
+    "sanar",
+    "decisión",
+    "postoperatorio",
+    "salud",
+    "cuidado"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Puente al CTA en recuperación: el primer paso es decidir cuidarte. Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "la-paciencia-es-amarga-pero-su-fruto-es-dulce",
+   "tipo": "frase",
+   "texto": "La paciencia es amarga, pero su fruto es dulce.",
+   "autor": "Jean-Jacques Rousseau",
+   "obra": "Emilio",
+   "anio": "1762",
+   "cat": [
+    "Esperanza",
+    "Éxito y esfuerzo"
+   ],
+   "tags": [
+    "paciencia",
+    "proceso",
+    "recuperación",
+    "resultado",
+    "postoperatorio",
+    "tratamiento"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "carta"
+   ],
+   "figura": "Antítesis",
+   "nota": "Amarga/dulce: el proceso vs. el resultado. Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "adopta-el-ritmo-de-la-naturaleza-su-secreto-es-l",
+   "tipo": "frase",
+   "texto": "Adopta el ritmo de la naturaleza: su secreto es la paciencia.",
+   "autor": "Ralph Waldo Emerson",
+   "anio": "1870",
+   "cat": [
+    "Esperanza",
+    "Tiempo"
+   ],
+   "tags": [
+    "paciencia",
+    "proceso",
+    "cuerpo",
+    "recuperación",
+    "natural"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "o-ignorais-que-vuestro-cuerpo-es-templo",
+   "tipo": "frase",
+   "texto": "¿O ignoráis que vuestro cuerpo es templo?",
+   "autor": "1 Corintios 6:19",
+   "obra": "Biblia, Reina-Valera 1909 (fragmento)",
+   "anio": "1909",
+   "cat": [
+    "Amor propio",
+    "Belleza"
+   ],
+   "tags": [
+    "cuerpo",
+    "cuidado",
+    "autocuidado",
+    "postoperatorio",
+    "respeto",
+    "salud"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "discurso"
+   ],
+   "figura": "Pregunta retórica",
+   "nota": "El cuerpo como algo sagrado que se cuida. Funciona en público latino creyente.",
+   "origen": "semilla"
+  },
+  {
+   "id": "la-prisa-es-mala-consejera",
+   "tipo": "refran",
+   "texto": "La prisa es mala consejera.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Prevención",
+    "Tiempo"
+   ],
+   "tags": [
+    "recuperación",
+    "paciencia",
+    "proceso",
+    "postoperatorio",
+    "decisión"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Para recuperación: apurarse (o saltarse sesiones) arruina el resultado.",
+   "origen": "semilla"
+  },
+  {
+   "id": "no-hay-atajo-sin-trabajo",
+   "tipo": "refran",
+   "texto": "No hay atajo sin trabajo.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Éxito y esfuerzo"
+   ],
+   "tags": [
+    "proceso",
+    "constancia",
+    "resultado",
+    "recuperación",
+    "esfuerzo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
    "origen": "semilla"
   },
   {
@@ -2701,6 +2886,10 @@
      "texto": "Un techo para las tormentas de junio. Un techo para el granizo de marzo. Un techo para que tus hijos duerman sin oír la gotera."
     },
     {
+     "nicho": "Postoperatorio",
+     "texto": "Para tu abdomen, que todavía está inflamado. Para tu espalda, que no te deja dormir de lado. Para el resultado que pagaste y que quieres ver completo."
+    },
+    {
      "nicho": "Spa",
      "texto": "Para ti, que cuidas a todos. Para ti, que nunca tienes una hora libre. Para ti, que mereces una tarde sin pensar en nadie más."
     },
@@ -2769,6 +2958,10 @@
    "figura": "Anadiplosis (cadena)",
    "plantilla": "___ trae [A]. [A] trae [B]. [B] trae [C].",
    "ejemplos": [
+    {
+     "nicho": "Postoperatorio",
+     "texto": "Sin drenaje, el líquido se queda. El líquido que se queda endurece. Y lo que endurece puede convertirse en fibrosis."
+    },
     {
      "nicho": "Techos",
      "texto": "Una gotera trae humedad. La humedad trae moho. El moho trae una factura de 15 mil dólares."
@@ -2843,6 +3036,10 @@
    "figura": "Antítesis",
    "plantilla": "[Opción A] se paga [una vez]. [Opción B] se paga [cada vez que ___].",
    "ejemplos": [
+    {
+     "nicho": "Postoperatorio",
+     "texto": "La cirugía dura tres horas. El resultado se decide en las seis semanas siguientes."
+    },
     {
      "nicho": "Techos",
      "texto": "Un techo nuevo se paga una vez. Un techo viejo se paga cada vez que llueve."
@@ -3058,6 +3255,10 @@
    "plantilla": "¿Por qué ___? Porque ___.",
    "ejemplos": [
     {
+     "nicho": "Postoperatorio",
+     "texto": "¿Cuándo empiezo los masajes? Cuando tu cirujano lo autorice, que suele ser en los primeros días. ¿Cuántas sesiones? Depende de tu cirugía; en la valoración te lo decimos."
+    },
+    {
      "nicho": "Ofertas",
      "texto": "¿Por qué la inspección es gratis? Porque 7 de cada 10 techos que revisamos no necesitan cambio, y preferimos que nos recuerdes por eso."
     },
@@ -3096,6 +3297,10 @@
     {
      "nicho": "Techos",
      "texto": "No es un techo. Es lo único que hay entre tu familia y la tormenta."
+    },
+    {
+     "nicho": "Postoperatorio",
+     "texto": "No es un masaje. Es lo que separa el cuerpo que te prometieron del que vas a ver en el espejo."
     },
     {
      "nicho": "Salón",
@@ -3439,6 +3644,10 @@
    "plantilla": "Sí, podrías ___. Pero ___.",
    "ejemplos": [
     {
+     "nicho": "Postoperatorio",
+     "texto": "Sí, el cuerpo se recupera solo con el tiempo. Pero no siempre se recupera como tú lo soñaste."
+    },
+    {
      "nicho": "Techos",
      "texto": "Sí, podrías esperar al próximo verano. Pero la tormenta no va a esperar a que estés listo."
     },
@@ -3538,6 +3747,10 @@
    "plantilla": "Problema: ¿Tienes ___?\nAgitación: Eso significa ___ y, si no lo resuelves, ___.\nSolución: Con ___ lo resuelves en ___. Llena el formulario de abajo.",
    "ejemplos": [
     {
+     "nicho": "Postoperatorio",
+     "texto": "¿Te operaste hace poco?\n\nLa inflamación, el dolor y esas zonas duras no son solo incomodidad: si el líquido no drena bien, puede quedar fibrosis y el resultado no se ve como esperabas.\n\nNuestros masajes postoperatorios ayudan a drenar y a que el cuerpo se recupere como debe. Escríbenos por WhatsApp abajo."
+    },
+    {
      "nicho": "Techos",
      "texto": "¿Tu techo tiene más de 15 años?\n\nCada aguacero le quita un poco más. Primero es una mancha, luego una gotera, y cuando lo notas ya hay moho en el ático.\n\nTe lo revisamos gratis esta semana. Llena el formulario de abajo."
     }
@@ -3588,6 +3801,10 @@
    ],
    "plantilla": "Antes: Hoy ___.\nDespués: Imagina ___.\nPuente: ___ es lo que te lleva de un lado a otro.",
    "ejemplos": [
+    {
+     "nicho": "Postoperatorio",
+     "texto": "Hoy te miras al espejo y ves inflamación, moretones y zonas duras.\n\nImagina verte en unas semanas con la figura por la que te operaste.\n\nEl masaje postoperatorio es el puente. Escríbenos abajo."
+    },
     {
      "nicho": "Salón",
      "texto": "Hoy te recoges el pelo porque no sabes qué hacer con él.\n\nImagina salir de casa sin pensarlo dos veces, con el pelo liso y brillante por meses.\n\nNuestra keratina es el puente. Agenda abajo."
@@ -3857,6 +4074,10 @@
    ],
    "plantilla": "Hacemos ___ porque ___.",
    "ejemplos": [
+    {
+     "nicho": "Postoperatorio",
+     "texto": "Hacemos la primera valoración sin costo porque cada cirugía es distinta y no queremos venderte sesiones que no necesitas."
+    },
     {
      "nicho": "Techos",
      "texto": "Damos la inspección gratis porque en invierno tenemos cuadrillas libres y preferimos tenerlas trabajando."
