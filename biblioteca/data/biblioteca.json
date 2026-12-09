@@ -27,6 +27,3957 @@
  ],
  "entradas": [
   {
+   "tipo": "frase",
+   "texto": "Las personas que te rodean construirán o destruirán tus sueños.",
+   "autor": "Will Smith",
+   "cat": [
+    "Inspiración",
+    "Verdad"
+   ],
+   "tags": [
+    "entorno",
+    "sueños",
+    "amistades",
+    "emprender"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Antítesis",
+   "id": "luis-las-personas-que-te-rodean-construiran-o-destruiran-tus-",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "De la vida no quiero mucho. Quiero apenas saber que intenté todo lo que quise, tuve todo lo que pude, amé lo que valía la pena y perdí apenas lo que nunca fue mío.",
+   "autor": "Atribuida a Pablo Neruda",
+   "cat": [
+    "Inspiración",
+    "Esperanza"
+   ],
+   "tags": [
+    "gratitud",
+    "vida",
+    "plenitud",
+    "desapego"
+   ],
+   "usos": [
+    "reel",
+    "discurso",
+    "carta"
+   ],
+   "figura": "Enumeración + paralelismo",
+   "nota": "Circula como de Neruda pero no aparece en su obra; autor real desconocido.",
+   "id": "luis-de-la-vida-no-quiero-mucho-quiero-apenas-saber-que-inten",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Allá el tiempo es muy largo. Nadie lleva la cuenta de las horas ni a nadie le preocupa cómo van amontonándose los años. Los días comienzan y se acaban. Luego viene la noche. Solamente el día y la noche hasta el día de la muerte, que para ellos es una esperanza.",
+   "autor": "Juan Rulfo",
+   "obra": "Luvina (El llano en llamas)",
+   "cat": [
+    "Drama",
+    "Tiempo"
+   ],
+   "tags": [
+    "pueblo",
+    "tiempo",
+    "desolación",
+    "muerte",
+    "atmósfera"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "figura": "Asíndeton + frases cortas",
+   "nota": "Modelo de atmósfera: frases cortas y planas que hacen sentir el tiempo detenido.",
+   "id": "luis-alla-el-tiempo-es-muy-largo-nadie-lleva-la-cuenta-de-las",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Cuando le regalan un reloj a un hombre, no le están regalando un reloj a un hombre: realmente le están regalando un hombre a un reloj.",
+   "autor": "A partir de Julio Cortázar",
+   "obra": "Historias de cronopios y de famas",
+   "cat": [
+    "Tiempo",
+    "Humor e ironía"
+   ],
+   "tags": [
+    "reloj",
+    "regalo",
+    "tiempo",
+    "esclavitud"
+   ],
+   "usos": [
+    "reel",
+    "discurso",
+    "relato"
+   ],
+   "figura": "Quiasmo",
+   "nota": "Versión libre del \"Preámbulo a las instrucciones para dar cuerda al reloj\". Quiasmo perfecto: reloj/hombre → hombre/reloj.",
+   "id": "luis-cuando-le-regalan-un-reloj-a-un-hombre-no-le-estan-regal",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Si yo estoy cuidando esta mesa, no puedo irme al África… o me tengo que volver antes.",
+   "autor": "Luis (propia)",
+   "cat": [
+    "Libertad",
+    "Humor e ironía"
+   ],
+   "tags": [
+    "apego",
+    "libertad",
+    "posesiones",
+    "viajar"
+   ],
+   "usos": [
+    "reel",
+    "relato"
+   ],
+   "id": "luis-si-yo-estoy-cuidando-esta-mesa-no-puedo-irme-al-africa-o",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Hay que tener menos para tenerse más.",
+   "cat": [
+    "Libertad",
+    "Amor propio"
+   ],
+   "tags": [
+    "minimalismo",
+    "desapego",
+    "uno mismo"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "figura": "Políptoton (tener / tenerse)",
+   "id": "luis-hay-que-tener-menos-para-tenerse-mas",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Nos excita lo diferente.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "novedad",
+    "diferenciación",
+    "atención",
+    "marketing"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Principio de atención: lo distinto detiene el scroll.",
+   "id": "luis-nos-excita-lo-diferente",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Solamente hay dos clases de hombres: los que trabajan y los que no trabajan.",
+   "autor": "Juan Domingo Perón",
+   "cat": [
+    "Éxito y esfuerzo"
+   ],
+   "tags": [
+    "trabajo",
+    "esfuerzo",
+    "división"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Antítesis",
+   "id": "luis-solamente-hay-dos-clases-de-hombres-los-que-trabajan-y-l",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "El mejor nunca gana, porque el número uno no compite.",
+   "cat": [
+    "Éxito y esfuerzo",
+    "Persuasión"
+   ],
+   "tags": [
+    "competencia",
+    "liderazgo",
+    "posicionamiento",
+    "marca"
+   ],
+   "usos": [
+    "reel",
+    "discurso",
+    "anuncio"
+   ],
+   "figura": "Paradoja",
+   "nota": "Para posicionamiento: no te compares, crea tu propia categoría.",
+   "id": "luis-el-mejor-nunca-gana-porque-el-numero-uno-no-compite",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Primero mueren por ti, luego quieren morir contigo y al final te dejan muriendo solo.",
+   "autor": "Atribuida a Mario Benedetti",
+   "cat": [
+    "Desamor",
+    "Drama"
+   ],
+   "tags": [
+    "traición",
+    "ruptura",
+    "abandono"
+   ],
+   "usos": [
+    "relato",
+    "reel"
+   ],
+   "figura": "Gradación",
+   "nota": "Atribución dudosa: circula en redes con este autor pero no está confirmada en su obra. Ojo en reels: \"morir\" puede bajar el alcance.",
+   "id": "luis-primero-mueren-por-ti-luego-quieren-morir-contigo-y-al-f",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Si conozco el camino, ¿por qué voy a ir por el costado? Si la libertad me gusta, ¿por qué voy a vivir como esclavo?",
+   "cat": [
+    "Libertad",
+    "Coraje"
+   ],
+   "tags": [
+    "libertad",
+    "decisión",
+    "camino"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Pregunta retórica + paralelismo",
+   "id": "luis-si-conozco-el-camino-por-que-voy-a-ir-por-el-costado-si-",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "La muerte está siguiéndome desde que nací, pero le va a costar mucho interrumpir mi vivir.",
+   "autor": "Atribuida a Facundo Cabral",
+   "cat": [
+    "Coraje",
+    "Inspiración"
+   ],
+   "tags": [
+    "vida",
+    "muerte",
+    "actitud",
+    "vitalidad"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Personificación",
+   "id": "luis-la-muerte-esta-siguiendome-desde-que-naci-pero-le-va-a-c",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Me gusta la gente simple, aunque yo soy complicado.",
+   "autor": "Atribuida a Facundo Cabral",
+   "cat": [
+    "Humor e ironía",
+    "Verdad"
+   ],
+   "tags": [
+    "sencillez",
+    "autoironía",
+    "personalidad"
+   ],
+   "usos": [
+    "reel",
+    "relato"
+   ],
+   "figura": "Antítesis",
+   "id": "luis-me-gusta-la-gente-simple-aunque-yo-soy-complicado",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Yo no camino derecho, yo camino torcido: el que camina derecho solo conoce un camino.",
+   "autor": "Atribuida a Facundo Cabral",
+   "cat": [
+    "Libertad",
+    "Inspiración"
+   ],
+   "tags": [
+    "originalidad",
+    "diferencia",
+    "explorar",
+    "creatividad"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Paradoja",
+   "id": "luis-yo-no-camino-derecho-yo-camino-torcido-el-que-camina-der",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Yo no soy lo que parezco, soy lo que mi alma sueña.",
+   "cat": [
+    "Amor propio",
+    "Inspiración"
+   ],
+   "tags": [
+    "identidad",
+    "sueños",
+    "apariencia"
+   ],
+   "usos": [
+    "reel",
+    "carta"
+   ],
+   "figura": "Correctio (no soy X, soy Y)",
+   "id": "luis-yo-no-soy-lo-que-parezco-soy-lo-que-mi-alma-suena",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "El que acepta un halago no debe perder la cabeza: recuerda que si el hombre acaricia el caballo es para montarlo.",
+   "cat": [
+    "Verdad",
+    "Humor e ironía"
+   ],
+   "tags": [
+    "halago",
+    "adulación",
+    "manipulación",
+    "prudencia"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Analogía",
+   "id": "luis-el-que-acepta-un-halago-no-debe-perder-la-cabeza-recuerd",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "1 + 1 son dos, y así empezó toda esta cuestión de la humanidad.",
+   "cat": [
+    "Humor e ironía",
+    "Amor"
+   ],
+   "tags": [
+    "pareja",
+    "humanidad",
+    "origen"
+   ],
+   "usos": [
+    "reel"
+   ],
+   "id": "luis-1-1-son-dos-y-asi-empezo-toda-esta-cuestion-de-la-humani",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Dos hermosos amores, tres grandes negocios, un whisky bien caro y ya sois exitoso.",
+   "cat": [
+    "Humor e ironía",
+    "Éxito y esfuerzo"
+   ],
+   "tags": [
+    "éxito",
+    "lujo",
+    "ironía"
+   ],
+   "usos": [
+    "reel"
+   ],
+   "figura": "Enumeración irónica",
+   "id": "luis-dos-hermosos-amores-tres-grandes-negocios-un-whisky-bien",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Comí miserias en bandeja de plata.",
+   "cat": [
+    "Drama",
+    "Humor e ironía"
+   ],
+   "tags": [
+    "apariencias",
+    "lujo",
+    "vacío",
+    "riqueza"
+   ],
+   "usos": [
+    "relato",
+    "reel"
+   ],
+   "figura": "Oxímoron",
+   "nota": "Contraste de lujo y pobreza en una sola imagen.",
+   "id": "luis-comi-miserias-en-bandeja-de-plata",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Cuida el presente, porque en él vivirás el resto de tu vida.",
+   "autor": "Facundo Cabral",
+   "cat": [
+    "Tiempo",
+    "Inspiración"
+   ],
+   "tags": [
+    "presente",
+    "hoy",
+    "urgencia",
+    "cuidado"
+   ],
+   "usos": [
+    "reel",
+    "anuncio",
+    "discurso"
+   ],
+   "figura": "Paradoja",
+   "nota": "Sirve para prevención y autocuidado: \"cuida hoy tu techo/tu piel, ahí vas a vivir\".",
+   "id": "luis-cuida-el-presente-porque-en-el-viviras-el-resto-de-tu-vi",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "El Caribe es un anticipo del paraíso.",
+   "cat": [
+    "Placer",
+    "Belleza"
+   ],
+   "tags": [
+    "caribe",
+    "viaje",
+    "paraíso",
+    "playa"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Metáfora",
+   "id": "luis-el-caribe-es-un-anticipo-del-paraiso",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Un grupo de intelectuales se acerca a Borges: \"Maestro, somos colegas suyos\". \"¡Qué interesante! ¿Y qué escriben?\". \"Canciones de protesta\". \"Ah, cuánto los envidio: yo, cuando estoy enojado, no se me ocurre nada\".",
+   "autor": "Anécdota de Borges (contada por Facundo Cabral)",
+   "cat": [
+    "Humor e ironía",
+    "Escritura"
+   ],
+   "tags": [
+    "borges",
+    "anécdota",
+    "ironía",
+    "escritores"
+   ],
+   "usos": [
+    "reel",
+    "relato",
+    "discurso"
+   ],
+   "figura": "Remate irónico",
+   "id": "luis-un-grupo-de-intelectuales-se-acerca-a-borges-maestro-som",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Le gritan por la calle a Borges: \"¡Maestro, usted es inmortal!\". Y Borges responde: \"No sea pesimista, hombre\".",
+   "autor": "Anécdota de Borges (contada por Facundo Cabral)",
+   "cat": [
+    "Humor e ironía",
+    "Tiempo"
+   ],
+   "tags": [
+    "borges",
+    "inmortalidad",
+    "humor",
+    "anécdota"
+   ],
+   "usos": [
+    "reel",
+    "relato",
+    "discurso"
+   ],
+   "figura": "Inversión de expectativa",
+   "nota": "Lo que se espera como elogio se lee como condena. Gran modelo de giro corto.",
+   "id": "luis-le-gritan-por-la-calle-a-borges-maestro-usted-es-inmorta",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Cada día que pasaba era un día que perdía. La vida es una fiesta si uno hace lo que ama.",
+   "autor": "Atribuida a Facundo Cabral",
+   "cat": [
+    "Inspiración",
+    "Tiempo"
+   ],
+   "tags": [
+    "vocación",
+    "pasión",
+    "trabajo",
+    "fiesta"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "id": "luis-cada-dia-que-pasaba-era-un-dia-que-perdia-la-vida-es-una",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Querida, yo no me voy: tú eres la que se queda.",
+   "cat": [
+    "Desamor",
+    "Humor e ironía"
+   ],
+   "tags": [
+    "despedida",
+    "ruptura",
+    "perspectiva"
+   ],
+   "usos": [
+    "relato",
+    "reel",
+    "carta"
+   ],
+   "figura": "Inversión de perspectiva",
+   "id": "luis-querida-yo-no-me-voy-tu-eres-la-que-se-queda",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "La vida es armonía, promedio de los extremos.",
+   "cat": [
+    "Verdad"
+   ],
+   "tags": [
+    "equilibrio",
+    "armonía",
+    "extremos"
+   ],
+   "usos": [
+    "reel"
+   ],
+   "id": "luis-la-vida-es-armonia-promedio-de-los-extremos",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Me gusta el fervor del mexicano y el vino de los chilenos.",
+   "cat": [
+    "Placer"
+   ],
+   "tags": [
+    "latinoamérica",
+    "viaje",
+    "cultura"
+   ],
+   "usos": [
+    "reel"
+   ],
+   "id": "luis-me-gusta-el-fervor-del-mexicano-y-el-vino-de-los-chileno",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Yo no soy el que se mueve: es el mundo el que da vueltas.",
+   "cat": [
+    "Cambio",
+    "Humor e ironía"
+   ],
+   "tags": [
+    "perspectiva",
+    "movimiento",
+    "mundo"
+   ],
+   "usos": [
+    "reel"
+   ],
+   "figura": "Inversión",
+   "id": "luis-yo-no-soy-el-que-se-mueve-es-el-mundo-el-que-da-vueltas",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "El amor no es una distracción.",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "prioridad",
+    "amor"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "id": "luis-el-amor-no-es-una-distraccion",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Algún día alguien te va a abrazar con tanta fuerza que todas las partes rotas de tu cuerpo se van a volver a juntar.",
+   "cat": [
+    "Amor",
+    "Esperanza"
+   ],
+   "tags": [
+    "abrazo",
+    "sanar",
+    "heridas",
+    "esperanza"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "figura": "Hipérbole",
+   "nota": "Frase anónima muy compartida en redes.",
+   "id": "luis-algun-dia-alguien-te-va-a-abrazar-con-tanta-fuerza-que-t",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "El alma libre es rara, pero la identificas fácilmente cuando la ves.",
+   "autor": "Charles Bukowski",
+   "cat": [
+    "Libertad"
+   ],
+   "tags": [
+    "alma libre",
+    "autenticidad",
+    "personalidad"
+   ],
+   "usos": [
+    "reel",
+    "carta"
+   ],
+   "id": "luis-el-alma-libre-es-rara-pero-la-identificas-facilmente-cua",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "La grandeza del hombre está en que sabe que muere, pero sin embargo sigue viviendo.",
+   "cat": [
+    "Coraje",
+    "Inspiración"
+   ],
+   "tags": [
+    "finitud",
+    "vida",
+    "grandeza"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "id": "luis-la-grandeza-del-hombre-esta-en-que-sabe-que-muere-pero-s",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Cada hombre es lo que hace con lo que hicieron de él.",
+   "autor": "Jean-Paul Sartre",
+   "cat": [
+    "Coraje",
+    "Verdad"
+   ],
+   "tags": [
+    "responsabilidad",
+    "pasado",
+    "identidad",
+    "superación"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Políptoton (hace / hicieron)",
+   "id": "luis-cada-hombre-es-lo-que-hace-con-lo-que-hicieron-de-el",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "El trabajo físico, aunque agotador, permite que nuestra mente divague y observe a las personas. Nos da espacio mental para pensar en nuestras ideas, en silencio, mientras realizamos nuestras tareas.",
+   "autor": "Atribuida a Cleantes",
+   "cat": [
+    "Éxito y esfuerzo",
+    "Escritura"
+   ],
+   "tags": [
+    "trabajo",
+    "mente",
+    "ideas",
+    "silencio",
+    "creatividad"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "nota": "Cleantes de Aso, estoico que trabajaba de aguador de noche. La redacción es moderna.",
+   "id": "luis-el-trabajo-fisico-aunque-agotador-permite-que-nuestra-me",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "No sé si realizaré progresos; pero prefiero la falta de éxito a la falta de fe.",
+   "autor": "Séneca",
+   "obra": "Cartas a Lucilio",
+   "cat": [
+    "Coraje",
+    "Esperanza"
+   ],
+   "tags": [
+    "fe",
+    "intentar",
+    "fracaso",
+    "perseverancia"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Antítesis",
+   "id": "luis-no-se-si-realizare-progresos-pero-prefiero-la-falta-de-e",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "La madre naturaleza te da beneficios y el padre tiempo te los quita.",
+   "cat": [
+    "Tiempo",
+    "Belleza"
+   ],
+   "tags": [
+    "edad",
+    "juventud",
+    "antiedad",
+    "estética",
+    "tiempo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Personificación + antítesis",
+   "nota": "Para estética y antiedad: el tiempo como el que \"quita\".",
+   "id": "luis-la-madre-naturaleza-te-da-beneficios-y-el-padre-tiempo-t",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Hic et nunc: aquí y ahora.",
+   "autor": "Expresión latina",
+   "original": "Hic et nunc.",
+   "cat": [
+    "Tiempo"
+   ],
+   "tags": [
+    "presente",
+    "urgencia",
+    "ahora",
+    "latín"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "discurso"
+   ],
+   "id": "luis-hic-et-nunc-aqui-y-ahora",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Solo tendrás siempre las riquezas que hayas regalado.",
+   "autor": "Marcial",
+   "obra": "Epigramas V.42",
+   "original": "Quas dederis solas semper habebis opes.",
+   "cat": [
+    "Dinero y valor",
+    "Amor"
+   ],
+   "tags": [
+    "generosidad",
+    "dar",
+    "riqueza",
+    "legado"
+   ],
+   "usos": [
+    "reel",
+    "discurso",
+    "carta"
+   ],
+   "figura": "Paradoja",
+   "nota": "Se suele atribuir a Marco Aurelio, pero es de Marcial. Tu versión: \"La única riqueza que conservarás para siempre es la que has obsequiado\".",
+   "id": "luis-solo-tendras-siempre-las-riquezas-que-hayas-regalado",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Descansa al final, no en el medio.",
+   "cat": [
+    "Éxito y esfuerzo"
+   ],
+   "tags": [
+    "disciplina",
+    "constancia",
+    "terminar",
+    "esfuerzo"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "nota": "Cierre motivacional y puente a \"termina tu tratamiento / tus sesiones\".",
+   "id": "luis-descansa-al-final-no-en-el-medio",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Para tener una compañía se necesita mucha resistencia al dolor, manejo de la angustia, perseverancia y trabajo duro y organizado. Siempre estamos mirando hacia el abismo: si no hago esto bien, mi compañía se acaba.",
+   "cat": [
+    "Éxito y esfuerzo",
+    "Coraje"
+   ],
+   "tags": [
+    "emprender",
+    "empresa",
+    "dolor",
+    "angustia",
+    "perseverancia",
+    "negocio"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Enumeración",
+   "id": "luis-para-tener-una-compania-se-necesita-mucha-resistencia-al",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "¿Cómo determinas lo que es el bien y el mal?",
+   "cat": [
+    "Verdad",
+    "Drama"
+   ],
+   "tags": [
+    "moral",
+    "ética",
+    "pregunta"
+   ],
+   "usos": [
+    "relato",
+    "discurso"
+   ],
+   "figura": "Pregunta retórica",
+   "id": "luis-como-determinas-lo-que-es-el-bien-y-el-mal",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "refran",
+   "texto": "La piel del leopardo es bonita, pero su corazón es malo.",
+   "autor": "Proverbio",
+   "cat": [
+    "Verdad"
+   ],
+   "tags": [
+    "apariencias",
+    "engaño",
+    "belleza"
+   ],
+   "usos": [
+    "relato",
+    "reel"
+   ],
+   "figura": "Antítesis",
+   "id": "luis-la-piel-del-leopardo-es-bonita-pero-su-corazon-es-malo",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "No porque se haya terminado quiere decir que no ocurrió. Que no haya sido hermoso. Incluso con el dolor.",
+   "cat": [
+    "Nostalgia",
+    "Desamor"
+   ],
+   "tags": [
+    "ruptura",
+    "final",
+    "recuerdo",
+    "gratitud"
+   ],
+   "usos": [
+    "carta",
+    "relato",
+    "reel"
+   ],
+   "figura": "Anáfora suave + elipsis",
+   "id": "luis-no-porque-se-haya-terminado-quiere-decir-que-no-ocurrio-",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Yo existo en dos lugares: aquí y donde tú estés.",
+   "autor": "Margaret Atwood",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "distancia",
+    "presencia",
+    "pareja",
+    "romance"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "figura": "Paradoja",
+   "id": "luis-yo-existo-en-dos-lugares-aqui-y-donde-tu-estes",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "No hagas una crítica si no tienes algo que aportar.",
+   "autor": "Facundo Cabral",
+   "cat": [
+    "Verdad"
+   ],
+   "tags": [
+    "crítica",
+    "aportar",
+    "feedback"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "id": "luis-no-hagas-una-critica-si-no-tienes-algo-que-aportar",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "El amor es infinito hasta que se acaba.",
+   "autor": "Atribuida a Eduardo Galeano",
+   "cat": [
+    "Desamor",
+    "Humor e ironía"
+   ],
+   "tags": [
+    "amor",
+    "final",
+    "ironía"
+   ],
+   "usos": [
+    "reel",
+    "carta"
+   ],
+   "figura": "Paradoja",
+   "nota": "Recuerda al soneto de Vinicius de Moraes: \"que no sea inmortal, puesto que es llama, pero que sea infinito mientras dure\". Atribución a Galeano no confirmada.",
+   "id": "luis-el-amor-es-infinito-hasta-que-se-acaba",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "—¿De dónde eres? —De ningún lado…",
+   "autor": "Atribuida a Facundo Cabral",
+   "cat": [
+    "Libertad",
+    "Nostalgia"
+   ],
+   "tags": [
+    "migrante",
+    "identidad",
+    "raíces",
+    "viajero"
+   ],
+   "usos": [
+    "reel",
+    "relato"
+   ],
+   "nota": "Eco de \"No soy de aquí ni soy de allá\".",
+   "id": "luis-de-donde-eres-de-ningun-lado",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "El héroe se construye con las batallas.",
+   "cat": [
+    "Coraje",
+    "Éxito y esfuerzo"
+   ],
+   "tags": [
+    "héroe",
+    "batallas",
+    "adversidad",
+    "carácter"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Metáfora",
+   "id": "luis-el-heroe-se-construye-con-las-batallas",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "El \"pero\" es el borrador universal.",
+   "cat": [
+    "Escritura",
+    "Persuasión"
+   ],
+   "tags": [
+    "pero",
+    "objeción",
+    "lenguaje",
+    "comunicación"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Metáfora",
+   "nota": "Todo lo que va antes del \"pero\" se borra. En copy y ventas: pon lo malo antes del \"pero\" y lo bueno después.",
+   "id": "luis-el-pero-es-el-borrador-universal",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Es necesario analizar la necesidad de vivir como se piensa, para no terminar pensando como se vive.",
+   "autor": "Pepe Mujica",
+   "cat": [
+    "Verdad",
+    "Inspiración"
+   ],
+   "tags": [
+    "coherencia",
+    "valores",
+    "vida"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Quiasmo",
+   "id": "luis-es-necesario-analizar-la-necesidad-de-vivir-como-se-pien",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Como no estás experimentado en las cosas del mundo, todas las cosas que tienen algo de dificultad te parecen imposibles. Confía en el tiempo, que suele dar dulces salidas a muchas amargas dificultades.",
+   "autor": "Miguel de Cervantes",
+   "obra": "Don Quijote de la Mancha",
+   "cat": [
+    "Esperanza",
+    "Tiempo"
+   ],
+   "tags": [
+    "paciencia",
+    "dificultad",
+    "tiempo",
+    "consejo",
+    "recuperación"
+   ],
+   "usos": [
+    "reel",
+    "discurso",
+    "carta"
+   ],
+   "figura": "Antítesis (dulces salidas / amargas dificultades)",
+   "id": "luis-como-no-estas-experimentado-en-las-cosas-del-mundo-todas",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Hay quienes buscan la felicidad, y hay quienes la crean.",
+   "autor": "José Andrea",
+   "cat": [
+    "Inspiración"
+   ],
+   "tags": [
+    "felicidad",
+    "crear",
+    "actitud"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Antítesis",
+   "id": "luis-hay-quienes-buscan-la-felicidad-y-hay-quienes-la-crean",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "El erudito tiene todas las respuestas, pero no le sirven, porque la vida es dinámica.",
+   "autor": "Atribuida a Facundo Cabral",
+   "cat": [
+    "Verdad"
+   ],
+   "tags": [
+    "conocimiento",
+    "práctica",
+    "cambio"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "id": "luis-el-erudito-tiene-todas-las-respuestas-pero-no-le-sirven-",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Todo sale bien al final. Si no sale bien, es porque todavía no es el final.",
+   "cat": [
+    "Esperanza"
+   ],
+   "tags": [
+    "esperanza",
+    "final",
+    "paciencia"
+   ],
+   "usos": [
+    "reel",
+    "discurso",
+    "carta"
+   ],
+   "figura": "Paradoja",
+   "nota": "Se atribuye a Fernando Sabino y a John Lennon; origen incierto.",
+   "id": "luis-todo-sale-bien-al-final-si-no-sale-bien-es-porque-todavi",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Las parejas ni se buscan ni se encuentran: se construyen con el tiempo y en el tiempo.",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "pareja",
+    "construir",
+    "tiempo",
+    "matrimonio"
+   ],
+   "usos": [
+    "carta",
+    "reel",
+    "discurso"
+   ],
+   "figura": "Correctio + políptoton",
+   "id": "luis-las-parejas-ni-se-buscan-ni-se-encuentran-se-construyen-",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Dada la inmensidad del tiempo y la inmensidad del universo, es un placer inmenso para mí compartir un planeta y una era contigo.",
+   "autor": "Carl Sagan",
+   "obra": "Cosmos (dedicatoria a Ann Druyan)",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "universo",
+    "pareja",
+    "dedicatoria",
+    "aniversario"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "figura": "Anáfora (inmensidad / inmenso)",
+   "id": "luis-dada-la-inmensidad-del-tiempo-y-la-inmensidad-del-univer",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Un amigo es uno mismo con otro cuero.",
+   "autor": "Panski",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "amistad",
+    "amigo"
+   ],
+   "usos": [
+    "reel",
+    "carta"
+   ],
+   "figura": "Metáfora",
+   "id": "luis-un-amigo-es-uno-mismo-con-otro-cuero",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "En arduas circunstancias es difícil decir algo que no sobre.",
+   "autor": "Mario Benedetti",
+   "cat": [
+    "Escritura"
+   ],
+   "tags": [
+    "palabras",
+    "silencio",
+    "duelo",
+    "condolencias"
+   ],
+   "usos": [
+    "carta",
+    "discurso"
+   ],
+   "nota": "Útil para abrir un mensaje de condolencias.",
+   "id": "luis-en-arduas-circunstancias-es-dificil-decir-algo-que-no-so",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Cuando ya no podemos cambiar una situación, tenemos el desafío de cambiarnos a nosotros mismos.",
+   "autor": "Viktor Frankl",
+   "obra": "El hombre en busca de sentido",
+   "cat": [
+    "Cambio",
+    "Coraje"
+   ],
+   "tags": [
+    "cambio",
+    "resiliencia",
+    "actitud",
+    "adversidad"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Políptoton (cambiar / cambiarnos)",
+   "id": "luis-cuando-ya-no-podemos-cambiar-una-situacion-tenemos-el-de",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Todos los animales sobre la tierra duermen; los hombres no duermen.",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "insomnio",
+    "ansiedad",
+    "humano"
+   ],
+   "usos": [
+    "relato",
+    "reel"
+   ],
+   "id": "luis-todos-los-animales-sobre-la-tierra-duermen-los-hombres-n",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Ser bueno no sirve para mucho, pero sirve para no arrepentirse con uno mismo.",
+   "autor": "Pepe Mujica",
+   "cat": [
+    "Verdad"
+   ],
+   "tags": [
+    "bondad",
+    "conciencia",
+    "valores"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Concesión",
+   "id": "luis-ser-bueno-no-sirve-para-mucho-pero-sirve-para-no-arrepen",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Qué buen insomnio si me desvelo sobre tu cuerpo.",
+   "autor": "Atribuida a Mario Benedetti",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "romance",
+    "deseo",
+    "mirada",
+    "tiempo"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "nota": "Circula en listas de Benedetti; confirmar autor.",
+   "id": "luis-que-buen-insomnio-si-me-desvelo-sobre-tu-cuerpo",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Si el corazón se aburre de querer, ¿para qué sirve?",
+   "autor": "Atribuida a Mario Benedetti",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "romance",
+    "deseo",
+    "mirada",
+    "tiempo"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "nota": "Circula en listas de Benedetti; confirmar autor.",
+   "id": "luis-si-el-corazon-se-aburre-de-querer-para-que-sirve",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "No sé tu nombre, solo sé la mirada con que me lo dices.",
+   "autor": "Atribuida a Mario Benedetti",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "romance",
+    "deseo",
+    "mirada",
+    "tiempo"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "nota": "Circula en listas de Benedetti; confirmar autor.",
+   "id": "luis-no-se-tu-nombre-solo-se-la-mirada-con-que-me-lo-dices",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Cinco minutos bastan para soñar toda una vida: así de relativo es el tiempo.",
+   "autor": "Atribuida a Mario Benedetti",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "romance",
+    "deseo",
+    "mirada",
+    "tiempo"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "nota": "Circula en listas de Benedetti; confirmar autor.",
+   "id": "luis-cinco-minutos-bastan-para-sonar-toda-una-vida-asi-de-rel",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Yo no sé si Dios existe, pero si existe, sé que no le va a molestar mi duda.",
+   "autor": "Atribuida a Mario Benedetti",
+   "cat": [
+    "Verdad"
+   ],
+   "tags": [
+    "fe",
+    "duda",
+    "Dios"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "nota": "Circula en listas de Benedetti; confirmar autor.",
+   "id": "luis-yo-no-se-si-dios-existe-pero-si-existe-se-que-no-le-va-a",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Olvidar no es algo que se quiere, es algo que sucede.",
+   "cat": [
+    "Desamor",
+    "Nostalgia"
+   ],
+   "tags": [
+    "olvido",
+    "ruptura",
+    "tiempo"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "figura": "Correctio",
+   "id": "luis-olvidar-no-es-algo-que-se-quiere-es-algo-que-sucede",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Tus ojos me parecen brasas tras un cristal.",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "ojos",
+    "mirada",
+    "pasión",
+    "romance"
+   ],
+   "usos": [
+    "carta"
+   ],
+   "figura": "Metáfora",
+   "id": "luis-tus-ojos-me-parecen-brasas-tras-un-cristal",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Que la belleza te cubra y Dios te guarde.",
+   "autor": "Rubén Darío",
+   "cat": [
+    "Belleza",
+    "Amor"
+   ],
+   "tags": [
+    "belleza",
+    "bendición",
+    "despedida",
+    "salón"
+   ],
+   "usos": [
+    "carta",
+    "anuncio"
+   ],
+   "nota": "Cierre bonito para un mensaje o para un salón de belleza.",
+   "id": "luis-que-la-belleza-te-cubra-y-dios-te-guarde",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "He visto vivir a un hombre con el puñal al costado, sin decir jamás el nombre de aquella que lo mató.",
+   "autor": "José Martí",
+   "obra": "Versos sencillos",
+   "cat": [
+    "Desamor",
+    "Drama"
+   ],
+   "tags": [
+    "dolor",
+    "silencio",
+    "amor",
+    "herida"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Metáfora",
+   "nota": "Ojo en reels: \"mató\" puede bajar el alcance.",
+   "id": "luis-he-visto-vivir-a-un-hombre-con-el-punal-al-costado-sin-d",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Tu boca es donde germina mi delirio.",
+   "autor": "Txus",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "boca",
+    "deseo",
+    "pasión"
+   ],
+   "usos": [
+    "carta"
+   ],
+   "figura": "Metáfora",
+   "id": "luis-tu-boca-es-donde-germina-mi-delirio",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Me haré a la idea de que te soñé. Porque la verdad es que te conozco de vista desde hace mucho tiempo, pero me gustas más cuando te sueño.",
+   "autor": "Juan Rulfo",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "sueño",
+    "deseo",
+    "romance"
+   ],
+   "usos": [
+    "carta",
+    "relato"
+   ],
+   "id": "luis-me-hare-a-la-idea-de-que-te-sone-porque-la-verdad-es-que",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Felipa dice que los grillos hacen ruido siempre, sin pararse ni a respirar, para que no se oigan los gritos de las ánimas que están penando en el purgatorio.",
+   "autor": "Juan Rulfo",
+   "obra": "Pedro Páramo",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "atmósfera",
+    "misterio",
+    "pueblo",
+    "muertos"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "figura": "Explicación mítica",
+   "nota": "Modelo de cómo una creencia popular crea atmósfera.",
+   "id": "luis-felipa-dice-que-los-grillos-hacen-ruido-siempre-sin-para",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Lo quiero por ti; pero lo odio por todo lo demás, hasta por haber nacido en él.",
+   "autor": "Juan Rulfo",
+   "obra": "Pedro Páramo",
+   "cat": [
+    "Drama",
+    "Amor"
+   ],
+   "tags": [
+    "contradicción",
+    "pueblo",
+    "amor y odio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Antítesis",
+   "id": "luis-lo-quiero-por-ti-pero-lo-odio-por-todo-lo-demas-hasta-po",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Hacía tantos años que no alzaba la cara, que me olvidé del cielo.",
+   "autor": "Juan Rulfo",
+   "obra": "Pedro Páramo",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "tristeza",
+    "sumisión",
+    "cielo"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "figura": "Hipérbole",
+   "id": "luis-hacia-tantos-anos-que-no-alzaba-la-cara-que-me-olvide-de",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Me crucifican y yo debo ser la cruz y los clavos.",
+   "autor": "Jorge Luis Borges",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "sufrimiento",
+    "culpa",
+    "autodestrucción"
+   ],
+   "usos": [
+    "relato",
+    "reel"
+   ],
+   "figura": "Paradoja",
+   "id": "luis-me-crucifican-y-yo-debo-ser-la-cruz-y-los-clavos",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Ningún humano es inmortal, y si alguien lo fuera, sería el ser más desgraciado del mundo.",
+   "autor": "Joan Machirant",
+   "cat": [
+    "Tiempo",
+    "Verdad"
+   ],
+   "tags": [
+    "inmortalidad",
+    "finitud"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "id": "luis-ningun-humano-es-inmortal-y-si-alguien-lo-fuera-seria-el",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Soy tan distraído que iba para allá y en el camino me acordé de que me había quedado en casa.",
+   "autor": "Macedonio Fernández",
+   "cat": [
+    "Humor e ironía"
+   ],
+   "tags": [
+    "distracción",
+    "absurdo",
+    "humor"
+   ],
+   "usos": [
+    "reel",
+    "relato"
+   ],
+   "figura": "Absurdo",
+   "id": "luis-soy-tan-distraido-que-iba-para-alla-y-en-el-camino-me-ac",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "El amor se pierde cuando creemos haberlo encontrado.",
+   "autor": "Atribuida a Fiódor Dostoievski",
+   "cat": [
+    "Amor",
+    "Desamor"
+   ],
+   "tags": [
+    "certeza",
+    "rutina",
+    "amor"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "figura": "Paradoja",
+   "nota": "Atribución dudosa: circula en redes con este autor pero no está confirmada en su obra.",
+   "id": "luis-el-amor-se-pierde-cuando-creemos-haberlo-encontrado",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Las mujeres tienen un instinto infalible para saber cuándo un hombre se ha enamorado de ellas perdidamente, especialmente si el varón en cuestión es tonto de capirote y menor de edad.",
+   "autor": "Carlos Ruiz Zafón",
+   "obra": "La sombra del viento",
+   "cat": [
+    "Amor",
+    "Humor e ironía"
+   ],
+   "tags": [
+    "enamoramiento",
+    "juventud",
+    "autoironía"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Autoironía",
+   "nota": "Primera línea del pasaje de Clara Barceló; tu nota tiene el párrafo completo.",
+   "id": "luis-las-mujeres-tienen-un-instinto-infalible-para-saber-cuan",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Aprecio a ciertas personas a las que a veces uno, aunque no lo creas, les coge afecto sin saber por qué.",
+   "autor": "Fiódor Dostoievski",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "afecto",
+    "amistad",
+    "misterio"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "id": "luis-aprecio-a-ciertas-personas-a-las-que-a-veces-uno-aunque-",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Allá de donde venimos, te entretenías mirando el nacimiento de las cosas: nubes y pájaros, el musgo. Aquí, en cambio, no sentirás sino… Y es que este es un pueblo desdichado; untado todo de desdicha.",
+   "autor": "Juan Rulfo",
+   "obra": "Luvina (El llano en llamas)",
+   "cat": [
+    "Nostalgia",
+    "Drama"
+   ],
+   "tags": [
+    "pueblo",
+    "migración",
+    "desdicha",
+    "contraste"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "figura": "Antítesis + aposiopesis",
+   "id": "luis-alla-de-donde-venimos-te-entretenias-mirando-el-nacimien",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "La familia es el lugar donde se aprende el amor, la solidaridad, el respeto y la tolerancia. Es el lugar donde se forja el carácter de las personas.",
+   "autor": "Anónimo (circula como de Borges)",
+   "cat": [
+    "Hogar y familia"
+   ],
+   "tags": [
+    "familia",
+    "valores",
+    "hogar",
+    "carácter"
+   ],
+   "usos": [
+    "anuncio",
+    "discurso",
+    "reel"
+   ],
+   "figura": "Anáfora",
+   "nota": "No es de Borges; no aparece en su obra. Útil igual para anuncios de familia y hogar.",
+   "id": "luis-la-familia-es-el-lugar-donde-se-aprende-el-amor-la-solid",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "La amistad es un amor que nos acompaña en el camino de la vida, que nos da la mano cuando tropezamos, que nos da consuelo cuando lloramos y que nos hace sonreír cuando estamos tristes.",
+   "autor": "Anónimo (circula como de Gabriela Mistral)",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "amistad",
+    "compañía",
+    "consuelo"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "figura": "Anáfora (que nos…)",
+   "nota": "Atribución dudosa: circula en redes con este autor pero no está confirmada en su obra.",
+   "id": "luis-la-amistad-es-un-amor-que-nos-acompana-en-el-camino-de-l",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Nunca serás rico si decides estudiar una carrera universitaria: ni con las ciencias ni con las letras se gana mucho dinero.",
+   "cat": [
+    "Dinero y valor",
+    "Humor e ironía"
+   ],
+   "tags": [
+    "dinero",
+    "estudios",
+    "emprender"
+   ],
+   "usos": [
+    "reel"
+   ],
+   "id": "luis-nunca-seras-rico-si-decides-estudiar-una-carrera-univers",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "El hombre nunca es más feliz que cuando está buscando la verdad, aunque al final la verdad sea dolorosa.",
+   "autor": "Atribuida a Arthur Schopenhauer",
+   "cat": [
+    "Verdad"
+   ],
+   "tags": [
+    "verdad",
+    "búsqueda",
+    "felicidad"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "id": "luis-el-hombre-nunca-es-mas-feliz-que-cuando-esta-buscando-la",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "No dejes que se te apague el corazón.",
+   "cat": [
+    "Esperanza",
+    "Amor"
+   ],
+   "tags": [
+    "corazón",
+    "ánimo",
+    "pasión"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "id": "luis-no-dejes-que-se-te-apague-el-corazon",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Te debo las mejores y quizá las peores horas de mi vida, y eso es un vínculo que no puede romperse.",
+   "autor": "Jorge Luis Borges",
+   "cat": [
+    "Amor",
+    "Nostalgia"
+   ],
+   "tags": [
+    "vínculo",
+    "gratitud",
+    "ex",
+    "carta"
+   ],
+   "usos": [
+    "carta"
+   ],
+   "figura": "Antítesis",
+   "id": "luis-te-debo-las-mejores-y-quiza-las-peores-horas-de-mi-vida-",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "En el amor, el que piensa pierde.",
+   "autor": "Atribuida a Hamlet",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "impulso",
+    "pasión",
+    "razón"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "nota": "No aparece así en Hamlet; origen incierto.",
+   "id": "luis-en-el-amor-el-que-piensa-pierde",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Tengo la boca llena de ti, de tu boca. Tus labios apretados, duros como si mordieran oprimidos mis labios.",
+   "autor": "Juan Rulfo",
+   "obra": "Pedro Páramo",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "beso",
+    "deseo",
+    "boca"
+   ],
+   "usos": [
+    "carta",
+    "relato"
+   ],
+   "figura": "Anadiplosis (de ti, de tu boca)",
+   "id": "luis-tengo-la-boca-llena-de-ti-de-tu-boca-tus-labios-apretado",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "refran",
+   "texto": "Quien no ha visto Sevilla no ha visto maravilla.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Belleza",
+    "Placer"
+   ],
+   "tags": [
+    "sevilla",
+    "viaje",
+    "belleza",
+    "ciudad"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Rima",
+   "nota": "Tu versión: \"Sevilla, ciudad hermosa de España. Es digno de lástima aquel que no la ha visitado nunca.\"",
+   "id": "luis-quien-no-ha-visto-sevilla-no-ha-visto-maravilla",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Era una mujer que no tenía defectos, lo que es peor que tenerlos todos.",
+   "cat": [
+    "Humor e ironía",
+    "Drama"
+   ],
+   "tags": [
+    "retrato",
+    "mujer",
+    "personaje",
+    "descripción"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Paradoja",
+   "nota": "Retrato de personaje (novela por identificar). Útil para describir personajes en relatos.",
+   "id": "luis-era-una-mujer-que-no-tenia-defectos-lo-que-es-peor-que-t",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Era tan superior a todas las tentaciones pérfidas del infierno, que el ángel de la guarda, aburrido, abandonó su alma, porque era inútil su custodia.",
+   "cat": [
+    "Humor e ironía",
+    "Drama"
+   ],
+   "tags": [
+    "retrato",
+    "mujer",
+    "personaje",
+    "descripción"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Hipérbole humorística",
+   "nota": "Retrato de personaje (novela por identificar). Útil para describir personajes en relatos.",
+   "id": "luis-era-tan-superior-a-todas-las-tentaciones-perfidas-del-in",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Francisca, descendiente de Eva en línea recta.",
+   "cat": [
+    "Humor e ironía",
+    "Drama"
+   ],
+   "tags": [
+    "retrato",
+    "mujer",
+    "personaje",
+    "descripción"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Ironía",
+   "nota": "Retrato de personaje (novela por identificar). Útil para describir personajes en relatos.",
+   "id": "luis-francisca-descendiente-de-eva-en-linea-recta",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Llamarte hermosa es leve justicia.",
+   "cat": [
+    "Belleza",
+    "Humor e ironía"
+   ],
+   "tags": [
+    "retrato",
+    "mujer",
+    "personaje",
+    "descripción"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Lítote",
+   "nota": "Retrato de personaje (novela por identificar). Útil para describir personajes en relatos.",
+   "id": "luis-llamarte-hermosa-es-leve-justicia",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Se hallaba dotada de un rostro encantador y de una gracia femenina superior a todas las expresiones posibles.",
+   "cat": [
+    "Belleza",
+    "Humor e ironía"
+   ],
+   "tags": [
+    "retrato",
+    "mujer",
+    "personaje",
+    "descripción"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Hipérbole",
+   "nota": "Retrato de personaje (novela por identificar). Útil para describir personajes en relatos.",
+   "id": "luis-se-hallaba-dotada-de-un-rostro-encantador-y-de-una-graci",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Cualquier máscara con la que intentara cubrir sus sentimientos era igual de inútil para disimular la misma hipocresía.",
+   "cat": [
+    "Humor e ironía",
+    "Drama"
+   ],
+   "tags": [
+    "retrato",
+    "mujer",
+    "personaje",
+    "descripción"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Metáfora",
+   "nota": "Retrato de personaje (novela por identificar). Útil para describir personajes en relatos.",
+   "id": "luis-cualquier-mascara-con-la-que-intentara-cubrir-sus-sentim",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Enseguida vinieron los suspiros, que se ocultaban muy mal cuando se quería ahogarlos; después las miradas al descuido; llegó al fin ese tiempo en que, al verse, los amantes que todavía no lo son se sonrojan, aunque aún no puedan considerarse culpables. Temblaban cuando se encontraban frente a frente y se entristecían al momento de las despedidas.",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "enamoramiento",
+    "miradas",
+    "suspiros",
+    "romance"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Gradación",
+   "nota": "Gradación perfecta del enamoramiento: suspiros → miradas → rubor → temblor.",
+   "id": "luis-enseguida-vinieron-los-suspiros-que-se-ocultaban-muy-mal",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Se me escapa el alma cuando te veo, y no quiero hacer ya ningún esfuerzo para evitarlo.",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "alma",
+    "mirada",
+    "rendirse",
+    "romance"
+   ],
+   "usos": [
+    "carta"
+   ],
+   "figura": "Hipérbole",
+   "id": "luis-se-me-escapa-el-alma-cuando-te-veo-y-no-quiero-hacer-ya-",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "No hay para el hombre preocupación más angustiosa que la de encontrar a alguien a quien entregar, cuanto antes, el don de la libertad con que nace este ser desdichado.",
+   "autor": "Fiódor Dostoievski",
+   "obra": "Los hermanos Karamázov (El Gran Inquisidor)",
+   "cat": [
+    "Libertad",
+    "Drama"
+   ],
+   "tags": [
+    "libertad",
+    "miedo",
+    "responsabilidad",
+    "poder"
+   ],
+   "usos": [
+    "discurso",
+    "relato"
+   ],
+   "figura": "Paradoja",
+   "id": "luis-no-hay-para-el-hombre-preocupacion-mas-angustiosa-que-la",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "La paciencia es la condición de la confianza.",
+   "cat": [
+    "Verdad",
+    "Amor"
+   ],
+   "tags": [
+    "paciencia",
+    "confianza",
+    "relaciones",
+    "clientes"
+   ],
+   "usos": [
+    "reel",
+    "discurso",
+    "anuncio"
+   ],
+   "id": "luis-la-paciencia-es-la-condicion-de-la-confianza",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Sobrevivir en las relaciones humanas solo puede provenir de no necesitar al otro de ninguna forma, y dejárselo percibir.",
+   "autor": "Arthur Schopenhauer",
+   "cat": [
+    "Verdad"
+   ],
+   "tags": [
+    "independencia",
+    "relaciones",
+    "poder"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "id": "luis-sobrevivir-en-las-relaciones-humanas-solo-puede-provenir",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "De lo que se lee, tres cuartas partes se olvida.",
+   "autor": "Arthur Schopenhauer",
+   "cat": [
+    "Escritura"
+   ],
+   "tags": [
+    "lectura",
+    "memoria",
+    "olvido",
+    "aprender"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "nota": "Justamente por eso existe esta biblioteca.",
+   "id": "luis-de-lo-que-se-lee-tres-cuartas-partes-se-olvida",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "El mundo es el infierno, y los seres humanos son, por un lado, las almas torturadas y, por otro, los diablos.",
+   "autor": "Arthur Schopenhauer",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "pesimismo",
+    "humanidad",
+    "infierno"
+   ],
+   "usos": [
+    "relato",
+    "discurso"
+   ],
+   "figura": "Antítesis",
+   "id": "luis-el-mundo-es-el-infierno-y-los-seres-humanos-son-por-un-l",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "El diccionario tiene buenas definiciones para las cosas concretas, no así para la poesía o el cuento.",
+   "cat": [
+    "Escritura"
+   ],
+   "tags": [
+    "poesía",
+    "lenguaje",
+    "definición"
+   ],
+   "usos": [
+    "discurso"
+   ],
+   "id": "luis-el-diccionario-tiene-buenas-definiciones-para-las-cosas-",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Tienes que construir aquello que te va a destruir.",
+   "cat": [
+    "Cambio",
+    "Éxito y esfuerzo"
+   ],
+   "tags": [
+    "innovación",
+    "disrupción",
+    "negocio",
+    "reinventarse"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Paradoja",
+   "nota": "Si no te reinventas tú, otro lo hará.",
+   "id": "luis-tienes-que-construir-aquello-que-te-va-a-destruir",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "refran",
+   "texto": "Una persona que tiene salud tiene mil deseos. Una persona que no tiene salud tiene solo uno.",
+   "autor": "Proverbio",
+   "cat": [
+    "Prevención",
+    "Verdad"
+   ],
+   "tags": [
+    "salud",
+    "prioridad",
+    "prevención",
+    "bienestar"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "discurso"
+   ],
+   "figura": "Antítesis",
+   "nota": "Fuerte para salud, clínicas, seguros y prevención.",
+   "id": "luis-una-persona-que-tiene-salud-tiene-mil-deseos-una-persona",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Si lo único que tienes es un martillo, todo parece un clavo.",
+   "autor": "Abraham Maslow",
+   "cat": [
+    "Verdad",
+    "Persuasión"
+   ],
+   "tags": [
+    "herramientas",
+    "sesgo",
+    "perspectiva",
+    "soluciones"
+   ],
+   "usos": [
+    "reel",
+    "discurso",
+    "anuncio"
+   ],
+   "figura": "Metáfora",
+   "nota": "Para vender un enfoque integral: no todo problema se arregla con la misma herramienta.",
+   "id": "luis-si-lo-unico-que-tienes-es-un-martillo-todo-parece-un-cla",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Hemos sido derrotados por aquellos que creíamos buenos. Nuestras derrotas nunca vinieron de los enemigos.",
+   "autor": "Atribuida a Fiódor Dostoievski",
+   "cat": [
+    "Drama",
+    "Desamor"
+   ],
+   "tags": [
+    "traición",
+    "confianza",
+    "derrota"
+   ],
+   "usos": [
+    "relato",
+    "reel"
+   ],
+   "figura": "Antítesis",
+   "nota": "Atribución dudosa: circula en redes con este autor pero no está confirmada en su obra.",
+   "id": "luis-hemos-sido-derrotados-por-aquellos-que-creiamos-buenos-n",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "El eterno error que cometen las personas es imaginar que su felicidad depende del cumplimiento de sus deseos.",
+   "autor": "Atribuida a León Tolstói",
+   "cat": [
+    "Verdad"
+   ],
+   "tags": [
+    "felicidad",
+    "deseos",
+    "satisfacción"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "id": "luis-el-eterno-error-que-cometen-las-personas-es-imaginar-que",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Las personas unidas por una tragedia común sienten una especie de alivio cuando se unen.",
+   "autor": "Atribuida a Antón Chéjov",
+   "cat": [
+    "Drama",
+    "Esperanza"
+   ],
+   "tags": [
+    "comunidad",
+    "tragedia",
+    "unión"
+   ],
+   "usos": [
+    "relato",
+    "discurso"
+   ],
+   "id": "luis-las-personas-unidas-por-una-tragedia-comun-sienten-una-e",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "La gente nunca está satisfecha con el presente, y aquellos que tienen pocas esperanzas para el futuro decoran el pasado irrevocable con todos los colores de la imaginación.",
+   "autor": "Atribuida a Aleksandr Pushkin",
+   "cat": [
+    "Nostalgia",
+    "Tiempo"
+   ],
+   "tags": [
+    "pasado",
+    "nostalgia",
+    "presente",
+    "futuro"
+   ],
+   "usos": [
+    "relato",
+    "discurso"
+   ],
+   "figura": "Metáfora",
+   "id": "luis-la-gente-nunca-esta-satisfecha-con-el-presente-y-aquello",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Somos adictos a lo que nos destruye.",
+   "autor": "Atribuida a Fiódor Dostoievski",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "adicción",
+    "autodestrucción",
+    "deseo"
+   ],
+   "usos": [
+    "relato",
+    "reel"
+   ],
+   "nota": "Atribución dudosa: circula en redes con este autor pero no está confirmada en su obra.",
+   "id": "luis-somos-adictos-a-lo-que-nos-destruye",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Algunas cosas se benefician de los sobresaltos: prosperan y crecen cuando se exponen a la volatilidad, el desorden y los factores estresantes.",
+   "autor": "Nassim Nicholas Taleb",
+   "obra": "Antifrágil",
+   "cat": [
+    "Cambio",
+    "Coraje"
+   ],
+   "tags": [
+    "antifrágil",
+    "crisis",
+    "crecimiento",
+    "riesgo",
+    "trading",
+    "negocio"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "nota": "Resumen de la idea central de Antifrágil.",
+   "id": "luis-algunas-cosas-se-benefician-de-los-sobresaltos-prosperan",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "El comienzo de todas las cosas es pequeño.",
+   "autor": "Cicerón",
+   "obra": "De finibus V",
+   "original": "Omnium rerum principia parva sunt.",
+   "cat": [
+    "Inspiración"
+   ],
+   "tags": [
+    "empezar",
+    "primer paso",
+    "pequeño",
+    "emprender"
+   ],
+   "usos": [
+    "reel",
+    "anuncio",
+    "discurso"
+   ],
+   "id": "luis-el-comienzo-de-todas-las-cosas-es-pequeno",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Si no puedo ser tu amor, tampoco puedo ser tu amigo.",
+   "cat": [
+    "Desamor"
+   ],
+   "tags": [
+    "friendzone",
+    "ruptura",
+    "límites"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "id": "luis-si-no-puedo-ser-tu-amor-tampoco-puedo-ser-tu-amigo",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Somos representantes de sueños y de ilusiones. Seamos dignos en la victoria y en la derrota.",
+   "cat": [
+    "Coraje",
+    "Inspiración"
+   ],
+   "tags": [
+    "deporte",
+    "dignidad",
+    "equipo",
+    "sueños"
+   ],
+   "usos": [
+    "discurso"
+   ],
+   "id": "luis-somos-representantes-de-suenos-y-de-ilusiones-seamos-dig",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Las enfermedades mortales tienen un olor propio, pero ninguno tan específico como la vejez.",
+   "autor": "Gabriel García Márquez",
+   "obra": "El amor en los tiempos del cólera",
+   "cat": [
+    "Drama",
+    "Tiempo"
+   ],
+   "tags": [
+    "vejez",
+    "olor",
+    "detalle sensorial"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "nota": "Modelo de detalle sensorial concreto.",
+   "id": "luis-las-enfermedades-mortales-tienen-un-olor-propio-pero-nin",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "—La ilusión no se come —dijo ella. —No se come, pero alimenta —replicó el coronel.",
+   "autor": "Gabriel García Márquez",
+   "obra": "El coronel no tiene quien le escriba",
+   "cat": [
+    "Esperanza"
+   ],
+   "tags": [
+    "ilusión",
+    "esperanza",
+    "diálogo",
+    "pobreza"
+   ],
+   "usos": [
+    "relato",
+    "discurso",
+    "reel"
+   ],
+   "figura": "Retruécano (comer / alimentar)",
+   "nota": "Diálogo de réplica perfecta: toma la palabra del otro y la da vuelta.",
+   "id": "luis-la-ilusion-no-se-come-dijo-ella-no-se-come-pero-alimenta",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Nosotros ponemos el hambre para que coman los otros.",
+   "autor": "Gabriel García Márquez",
+   "obra": "El coronel no tiene quien le escriba",
+   "cat": [
+    "Drama",
+    "Verdad"
+   ],
+   "tags": [
+    "injusticia",
+    "pobreza",
+    "trabajo"
+   ],
+   "usos": [
+    "relato",
+    "discurso"
+   ],
+   "figura": "Antítesis",
+   "id": "luis-nosotros-ponemos-el-hambre-para-que-coman-los-otros",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Lo acompañó con devoción y una ternura sumisa que se parecían demasiado al amor.",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "narración",
+    "estilo",
+    "prosa"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "nota": "Línea narrativa de tus notas de lectura (posiblemente García Márquez; por identificar).",
+   "id": "luis-lo-acompano-con-devocion-y-una-ternura-sumisa-que-se-par",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Donde eran de dominio público hasta los secretos de Estado.",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "narración",
+    "estilo",
+    "prosa"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "nota": "Línea narrativa de tus notas de lectura (posiblemente García Márquez; por identificar).",
+   "id": "luis-donde-eran-de-dominio-publico-hasta-los-secretos-de-esta",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Más de una vez conoció la explosión instantánea de la felicidad.",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "narración",
+    "estilo",
+    "prosa"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "nota": "Línea narrativa de tus notas de lectura (posiblemente García Márquez; por identificar).",
+   "id": "luis-mas-de-una-vez-conocio-la-explosion-instantanea-de-la-fe",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Intentó ayudarlo, pero al ir a buscarlo ya no era de este mundo.",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "narración",
+    "estilo",
+    "prosa"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "nota": "Línea narrativa de tus notas de lectura (posiblemente García Márquez; por identificar).",
+   "id": "luis-intento-ayudarlo-pero-al-ir-a-buscarlo-ya-no-era-de-este",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Los seres humanos no nacen para siempre el día en que sus madres los alumbran, sino que la vida los obliga a parirse a sí mismos una y otra vez.",
+   "autor": "Gabriel García Márquez",
+   "obra": "El amor en los tiempos del cólera",
+   "cat": [
+    "Cambio",
+    "Inspiración"
+   ],
+   "tags": [
+    "renacer",
+    "transformación",
+    "reinventarse",
+    "maternidad"
+   ],
+   "usos": [
+    "reel",
+    "discurso",
+    "anuncio"
+   ],
+   "figura": "Metáfora",
+   "nota": "Muy fuerte para transformación (estética, coaching, nuevo comienzo).",
+   "id": "luis-los-seres-humanos-no-nacen-para-siempre-el-dia-en-que-su",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Solo porque alguien no te ame como tú quieres, no significa que no te ame con todo su ser.",
+   "autor": "Atribuida a Gabriel García Márquez",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "amor",
+    "expectativas",
+    "pareja"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "nota": "Viene de la falsa \"carta de despedida\" de García Márquez; no es suya.",
+   "id": "luis-solo-porque-alguien-no-te-ame-como-tu-quieres-no-signifi",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "La sabiduría nos llega cuando ya no nos sirve de nada.",
+   "autor": "Gabriel García Márquez",
+   "cat": [
+    "Tiempo",
+    "Verdad"
+   ],
+   "tags": [
+    "sabiduría",
+    "experiencia",
+    "edad"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Ironía",
+   "id": "luis-la-sabiduria-nos-llega-cuando-ya-no-nos-sirve-de-nada",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "A donde vamos nosotros, estamos siempre arriba. Yo no soy perdedor, soy ganador.",
+   "autor": "Carlos Bilardo",
+   "cat": [
+    "Éxito y esfuerzo",
+    "Coraje"
+   ],
+   "tags": [
+    "mentalidad ganadora",
+    "fútbol",
+    "competencia"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Correctio",
+   "id": "luis-a-donde-vamos-nosotros-estamos-siempre-arriba-yo-no-soy-",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Un hombre tiene que volverse una idea.",
+   "cat": [
+    "Inspiración",
+    "Persuasión"
+   ],
+   "tags": [
+    "marca personal",
+    "legado",
+    "idea"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "nota": "Base de marca personal: que tu nombre signifique algo.",
+   "id": "luis-un-hombre-tiene-que-volverse-una-idea",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Para alcanzar lo imposible, hay que intentar lo absurdo.",
+   "autor": "Miguel de Unamuno",
+   "obra": "Del sentimiento trágico de la vida",
+   "original": "In order to attain the impossible, one must attempt the absurd.",
+   "cat": [
+    "Coraje",
+    "Inspiración"
+   ],
+   "tags": [
+    "imposible",
+    "absurdo",
+    "intentar",
+    "emprender"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Paradoja",
+   "id": "luis-para-alcanzar-lo-imposible-hay-que-intentar-lo-absurdo",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Vivo el drama de esperarte hoy, mañana y siempre.",
+   "cat": [
+    "Amor",
+    "Drama"
+   ],
+   "tags": [
+    "espera",
+    "amor",
+    "siempre"
+   ],
+   "usos": [
+    "carta"
+   ],
+   "figura": "Tricolon",
+   "id": "luis-vivo-el-drama-de-esperarte-hoy-manana-y-siempre",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "He cometido el peor de los pecados que un hombre puede cometer. No he sido feliz.",
+   "autor": "Jorge Luis Borges",
+   "obra": "El remordimiento",
+   "cat": [
+    "Drama",
+    "Verdad"
+   ],
+   "tags": [
+    "felicidad",
+    "remordimiento",
+    "vida"
+   ],
+   "usos": [
+    "reel",
+    "discurso",
+    "relato"
+   ],
+   "figura": "Hipérbole + remate corto",
+   "id": "luis-he-cometido-el-peor-de-los-pecados-que-un-hombre-puede-c",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Nadie tiene la vida comprada. Cualquiera podría morir mañana. Cada día es igual de importante que el anterior; el valor de un día no está determinado por las cosas que hagas.",
+   "cat": [
+    "Tiempo"
+   ],
+   "tags": [
+    "hoy",
+    "finitud",
+    "valor",
+    "presente",
+    "seguro de vida"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "nota": "Ojo en reels: \"morir\" puede bajar el alcance.",
+   "id": "luis-nadie-tiene-la-vida-comprada-cualquiera-podria-morir-man",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Mi imaginación decide si le caigo bien o mal a la gente. Con tal de que no me lastimen, no me preocupo por los demás, y los demás no se preocupan por mí.",
+   "cat": [
+    "Libertad",
+    "Amor propio"
+   ],
+   "tags": [
+    "opinión ajena",
+    "independencia",
+    "paz"
+   ],
+   "usos": [
+    "reel"
+   ],
+   "id": "luis-mi-imaginacion-decide-si-le-caigo-bien-o-mal-a-la-gente-",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "¿Sabes por qué los cerezos florecen en primavera? Después de perder sus flores, empiezan a brotar nuevos capullos, pero solo florecen cuando el clima es cálido. Todos esperan el momento adecuado para florecer.",
+   "cat": [
+    "Esperanza",
+    "Tiempo"
+   ],
+   "tags": [
+    "paciencia",
+    "momento",
+    "florecer",
+    "proceso",
+    "recuperación"
+   ],
+   "usos": [
+    "reel",
+    "discurso",
+    "anuncio"
+   ],
+   "figura": "Alegoría",
+   "nota": "Para paciencia y procesos (recuperación, tratamientos, emprender).",
+   "id": "luis-sabes-por-que-los-cerezos-florecen-en-primavera-despues-",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Me gustan las mujeres que no han sido talladas por la experiencia.",
+   "autor": "Atribuida a Charles Bukowski",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "preferencias",
+    "relaciones"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "nota": "Atribución dudosa: circula en redes con este autor pero no está confirmada en su obra. Tu nota tiene el texto completo.",
+   "id": "luis-me-gustan-las-mujeres-que-no-han-sido-talladas-por-la-ex",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Quiero intentarte hasta que me salgas bien; y no sé si llamarte coincidencia, casualidad o destino, lo que sé es que quiero seguir topándome contigo en el camino.",
+   "obra": "#memorias",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "destino",
+    "coincidencia",
+    "romance",
+    "declaración"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "figura": "Metáfora (intentarte)",
+   "nota": "Texto anónimo de redes (\"Freud decía que las coincidencias no existen…\").",
+   "id": "luis-quiero-intentarte-hasta-que-me-salgas-bien-y-no-se-si-ll",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Por desgracia, la verdad no es casi nunca ingeniosa.",
+   "autor": "Fiódor Dostoievski",
+   "obra": "Los hermanos Karamázov",
+   "cat": [
+    "Verdad",
+    "Escritura"
+   ],
+   "tags": [
+    "verdad",
+    "ingenio",
+    "copy"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "nota": "Por eso Ogilvy pedía \"decir la verdad, pero hacerla fascinante\".",
+   "id": "luis-por-desgracia-la-verdad-no-es-casi-nunca-ingeniosa",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Un beso en los labios y una puñalada al corazón.",
+   "cat": [
+    "Desamor",
+    "Drama"
+   ],
+   "tags": [
+    "traición",
+    "beso",
+    "dolor"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Antítesis",
+   "id": "luis-un-beso-en-los-labios-y-una-punalada-al-corazon",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Donde no hay amor, pon amor, y sacarás amor.",
+   "autor": "San Juan de la Cruz",
+   "obra": "Carta a la M. María de la Encarnación",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "amor",
+    "dar",
+    "servicio",
+    "generosidad"
+   ],
+   "usos": [
+    "carta",
+    "discurso",
+    "reel"
+   ],
+   "figura": "Epífora (amor… amor… amor)",
+   "nota": "Tu versión dice \"encontrarás amor\"; el original dice \"sacarás amor\".",
+   "id": "luis-donde-no-hay-amor-pon-amor-y-sacaras-amor",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "La fe es nuestro sentimiento más profundo y certero hacia algo que no podemos ver.",
+   "cat": [
+    "Esperanza"
+   ],
+   "tags": [
+    "fe",
+    "creer",
+    "invisible"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "id": "luis-la-fe-es-nuestro-sentimiento-mas-profundo-y-certero-haci",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "La mentira es el origen de todas las cosas.",
+   "cat": [
+    "Drama",
+    "Verdad"
+   ],
+   "tags": [
+    "mentira",
+    "origen",
+    "ficción"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "id": "luis-la-mentira-es-el-origen-de-todas-las-cosas",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "El dolor es inevitable, pero el sufrimiento es opcional.",
+   "autor": "Atribuida a Haruki Murakami",
+   "cat": [
+    "Coraje",
+    "Verdad"
+   ],
+   "tags": [
+    "dolor",
+    "actitud",
+    "resiliencia",
+    "recuperación"
+   ],
+   "usos": [
+    "reel",
+    "discurso",
+    "anuncio"
+   ],
+   "figura": "Antítesis",
+   "nota": "Murakami la cita en \"De qué hablo cuando hablo de correr\" como dicho de un corredor; el origen es un proverbio budista.",
+   "id": "luis-el-dolor-es-inevitable-pero-el-sufrimiento-es-opcional",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "La vida sin sufrimiento no tiene sentido.",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "sufrimiento",
+    "sentido"
+   ],
+   "usos": [
+    "relato",
+    "discurso"
+   ],
+   "id": "luis-la-vida-sin-sufrimiento-no-tiene-sentido",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "La fe mueve montañas, pero el conocimiento las atraviesa.",
+   "cat": [
+    "Persuasión",
+    "Éxito y esfuerzo"
+   ],
+   "tags": [
+    "conocimiento",
+    "fe",
+    "educación",
+    "método"
+   ],
+   "usos": [
+    "reel",
+    "discurso",
+    "anuncio"
+   ],
+   "figura": "Antítesis",
+   "nota": "Sirve para vender método, formación o sistemas.",
+   "id": "luis-la-fe-mueve-montanas-pero-el-conocimiento-las-atraviesa",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "No se puede amar a la humanidad en general; solo se puede amar a las personas.",
+   "autor": "A partir de Fiódor Dostoievski",
+   "obra": "Los hermanos Karamázov",
+   "cat": [
+    "Amor",
+    "Verdad"
+   ],
+   "tags": [
+    "empatía",
+    "personas",
+    "servicio",
+    "cliente"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Antítesis",
+   "id": "luis-no-se-puede-amar-a-la-humanidad-en-general-solo-se-puede",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Te gusto porque he roto tu soledad. Me necesitas para aprender a bailar, para aprender a reír, para aprender a vivir.",
+   "autor": "Hermann Hesse",
+   "obra": "El lobo estepario",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "soledad",
+    "vivir",
+    "bailar",
+    "rescate"
+   ],
+   "usos": [
+    "carta",
+    "relato",
+    "reel"
+   ],
+   "figura": "Anáfora (para aprender a…)",
+   "nota": "Fragmento corto de Armanda; tu nota tiene el pasaje completo.",
+   "id": "luis-te-gusto-porque-he-roto-tu-soledad-me-necesitas-para-apr",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Nunca digas que amas a alguien si nunca has visto su ira, sus malos hábitos, sus creencias absurdas y sus contradicciones. Todo el mundo puede amar la puesta de sol; solo unos pocos pueden amar el caos.",
+   "autor": "Atribuida a Mario Vargas Llosa",
+   "cat": [
+    "Amor",
+    "Verdad"
+   ],
+   "tags": [
+    "amor real",
+    "defectos",
+    "pareja"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "figura": "Antítesis",
+   "nota": "Atribución dudosa: circula en redes con este autor pero no está confirmada en su obra.",
+   "id": "luis-nunca-digas-que-amas-a-alguien-si-nunca-has-visto-su-ira",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Qué más da si el amor se gasta o se acaba, si al final es lo único que importa.",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "amor",
+    "final",
+    "valor"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "id": "luis-que-mas-da-si-el-amor-se-gasta-o-se-acaba-si-al-final-es",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Mis ojos están llenos de ganas de verte.",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "distancia",
+    "extrañar",
+    "mirada"
+   ],
+   "usos": [
+    "carta"
+   ],
+   "figura": "Metáfora",
+   "id": "luis-mis-ojos-estan-llenos-de-ganas-de-verte",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "No pases por la vida pisando de puntillas: pisa a fondo y pon el corazón en todo lo que hagas.",
+   "cat": [
+    "Inspiración",
+    "Coraje"
+   ],
+   "tags": [
+    "pasión",
+    "intensidad",
+    "actitud"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Metáfora",
+   "id": "luis-no-pases-por-la-vida-pisando-de-puntillas-pisa-a-fondo-y",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Cuando ya no te quieran, lo sabrás, aunque no te lo digan. Porque la indiferencia jamás pasa desapercibida.",
+   "autor": "Atribuida a Julio Cortázar",
+   "cat": [
+    "Desamor"
+   ],
+   "tags": [
+    "indiferencia",
+    "ruptura",
+    "intuición"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "nota": "Atribución dudosa: circula en redes con este autor pero no está confirmada en su obra.",
+   "id": "luis-cuando-ya-no-te-quieran-lo-sabras-aunque-no-te-lo-digan-",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Antes soñaba contigo, ahora duermo a tu lado.",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "sueño cumplido",
+    "pareja",
+    "aniversario"
+   ],
+   "usos": [
+    "carta",
+    "reel",
+    "anuncio"
+   ],
+   "figura": "Antítesis temporal",
+   "nota": "Estructura \"antes/ahora\" muy usable: \"Antes soñaba con esa casa, ahora duermo en ella\".",
+   "id": "luis-antes-sonaba-contigo-ahora-duermo-a-tu-lado",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Parece que la vida me debía algo y me pagó con tu sonrisa.",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "sonrisa",
+    "gratitud",
+    "pareja"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "figura": "Metáfora",
+   "id": "luis-parece-que-la-vida-me-debia-algo-y-me-pago-con-tu-sonris",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "No diré: no lloréis, pues no todas las lágrimas son amargas.",
+   "autor": "J. R. R. Tolkien",
+   "obra": "El retorno del rey",
+   "cat": [
+    "Nostalgia",
+    "Esperanza"
+   ],
+   "tags": [
+    "despedida",
+    "lágrimas",
+    "duelo"
+   ],
+   "usos": [
+    "carta",
+    "discurso",
+    "relato"
+   ],
+   "figura": "Lítote",
+   "id": "luis-no-dire-no-lloreis-pues-no-todas-las-lagrimas-son-amarga",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Me puse las manos en bocina, como Tarzán en la selva, y grité de una acera a la otra: \"Maeeeestro\". Fue la única vez que lo vi.",
+   "autor": "Gabriel García Márquez",
+   "obra": "Mi Hemingway personal",
+   "cat": [
+    "Nostalgia",
+    "Escritura"
+   ],
+   "tags": [
+    "anécdota",
+    "hemingway",
+    "admiración",
+    "encuentro"
+   ],
+   "usos": [
+    "relato",
+    "discurso"
+   ],
+   "figura": "Remate corto",
+   "nota": "Fragmento; tu nota tiene la anécdota completa.",
+   "id": "luis-me-puse-las-manos-en-bocina-como-tarzan-en-la-selva-y-gr",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Decir \"te amo\" es innecesario hasta que se vuelve insuficiente.",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "te amo",
+    "palabras",
+    "pareja"
+   ],
+   "usos": [
+    "carta",
+    "reel"
+   ],
+   "figura": "Paradoja",
+   "id": "luis-decir-te-amo-es-innecesario-hasta-que-se-vuelve-insufici",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Nunca estaremos mejor que hoy.",
+   "cat": [
+    "Tiempo"
+   ],
+   "tags": [
+    "hoy",
+    "presente",
+    "urgencia"
+   ],
+   "usos": [
+    "reel",
+    "anuncio",
+    "carta"
+   ],
+   "nota": "Para urgencia suave: \"el mejor momento es hoy\".",
+   "id": "luis-nunca-estaremos-mejor-que-hoy",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Debemos leer a Dostoievski cuando nos encontremos en un mal momento, cuando sintamos que la vida es una herida infinita, abierta y abrasadora.",
+   "autor": "Hermann Hesse",
+   "obra": "Ensayo sobre Dostoievski",
+   "cat": [
+    "Escritura",
+    "Drama"
+   ],
+   "tags": [
+    "lectura",
+    "dolor",
+    "dostoievski"
+   ],
+   "usos": [
+    "discurso"
+   ],
+   "figura": "Metáfora",
+   "nota": "Fragmento; tu nota tiene el pasaje completo.",
+   "id": "luis-debemos-leer-a-dostoievski-cuando-nos-encontremos-en-un-",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Sábete, Sancho, que todas estas borrascas que nos suceden son señales de que presto ha de serenar el tiempo y han de sucedernos bien las cosas; porque no es posible que el mal ni el bien sean durables, y de aquí se sigue que, habiendo durado mucho el mal, el bien ya está cerca.",
+   "autor": "Miguel de Cervantes",
+   "obra": "Don Quijote de la Mancha",
+   "cat": [
+    "Esperanza",
+    "Coraje"
+   ],
+   "tags": [
+    "tormenta",
+    "esperanza",
+    "crisis",
+    "paciencia",
+    "recuperación"
+   ],
+   "usos": [
+    "reel",
+    "discurso",
+    "carta",
+    "anuncio"
+   ],
+   "figura": "Antítesis",
+   "nota": "La última parte sola funciona como frase: \"Habiendo durado mucho el mal, el bien ya está cerca\".",
+   "id": "luis-sabete-sancho-que-todas-estas-borrascas-que-nos-suceden-",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Mi padre, oriundo de los Andes, ha dejado en mí una herencia que se refleja en mi semblante.",
+   "cat": [
+    "Hogar y familia"
+   ],
+   "tags": [
+    "padre",
+    "herencia",
+    "raíces",
+    "identidad"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "id": "luis-mi-padre-oriundo-de-los-andes-ha-dejado-en-mi-una-herenc",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Nada puede durar tanto.",
+   "cat": [
+    "Tiempo",
+    "Esperanza"
+   ],
+   "tags": [
+    "final",
+    "paciencia",
+    "crisis"
+   ],
+   "usos": [
+    "reel",
+    "relato"
+   ],
+   "id": "luis-nada-puede-durar-tanto",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Soy algo que no estorba a nadie. Ni siquiera le robé el espacio a la tierra.",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "invisibilidad",
+    "humildad",
+    "soledad"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "id": "luis-soy-algo-que-no-estorba-a-nadie-ni-siquiera-le-robe-el-e",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Ya nada puede hacerme ni más feliz ni más desgraciada.",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "resignación",
+    "personaje"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "figura": "Antítesis",
+   "id": "luis-ya-nada-puede-hacerme-ni-mas-feliz-ni-mas-desgraciada",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Una belleza que supo poseer sin esconder.",
+   "autor": "Godemás",
+   "cat": [
+    "Belleza"
+   ],
+   "tags": [
+    "belleza",
+    "seguridad",
+    "elegancia"
+   ],
+   "usos": [
+    "relato",
+    "anuncio"
+   ],
+   "id": "luis-una-belleza-que-supo-poseer-sin-esconder",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Un dios es más fuerte que un hombre, tanto en fuerza como en sabiduría y en lo demás.",
+   "cat": [
+    "Verdad"
+   ],
+   "tags": [
+    "dioses",
+    "poder",
+    "mitología"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "id": "luis-un-dios-es-mas-fuerte-que-un-hombre-tanto-en-fuerza-como",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Él hizo cosas terribles, ella las sufrió. Es justo, por tanto, que ella sea compadecida y él detestado.",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "justicia",
+    "víctima",
+    "personajes"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "figura": "Paralelismo + antítesis",
+   "id": "luis-el-hizo-cosas-terribles-ella-las-sufrio-es-justo-por-tan",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "El esclavo es esclavo porque no arriesga la vida.",
+   "autor": "G. W. F. Hegel",
+   "obra": "Fenomenología del espíritu (dialéctica del amo y el esclavo)",
+   "cat": [
+    "Coraje",
+    "Libertad"
+   ],
+   "tags": [
+    "riesgo",
+    "libertad",
+    "emprender"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "id": "luis-el-esclavo-es-esclavo-porque-no-arriesga-la-vida",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "No se puede ser bueno a medias.",
+   "autor": "León Tolstói",
+   "cat": [
+    "Verdad"
+   ],
+   "tags": [
+    "bondad",
+    "coherencia",
+    "compromiso"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "id": "luis-no-se-puede-ser-bueno-a-medias",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Durante su primera pasión, la mujer ama a su amante; en todas las demás, ama el amor.",
+   "autor": "Lord Byron",
+   "obra": "Don Juan",
+   "original": "In her first passion woman loves her lover, / In all the others all she loves is love.",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "pasión",
+    "primer amor",
+    "mujer"
+   ],
+   "usos": [
+    "carta",
+    "relato"
+   ],
+   "figura": "Antítesis",
+   "id": "luis-durante-su-primera-pasion-la-mujer-ama-a-su-amante-en-to",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "El cielo da a sus favoritos una muerte temprana.",
+   "autor": "Lord Byron",
+   "obra": "La peregrinación de Childe Harold",
+   "cat": [
+    "Drama",
+    "Tiempo"
+   ],
+   "tags": [
+    "muerte",
+    "juventud",
+    "destino"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "nota": "Byron retoma un verso de Menandro: \"Muere joven el amado de los dioses\".",
+   "id": "luis-el-cielo-da-a-sus-favoritos-una-muerte-temprana",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Todo lo que ha nacido, nació para morir.",
+   "autor": "Lord Byron",
+   "obra": "Don Juan",
+   "cat": [
+    "Tiempo",
+    "Drama"
+   ],
+   "tags": [
+    "finitud",
+    "vida",
+    "muerte"
+   ],
+   "usos": [
+    "relato",
+    "discurso"
+   ],
+   "figura": "Políptoton",
+   "id": "luis-todo-lo-que-ha-nacido-nacio-para-morir",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Uno no se muere cuando debe, sino cuando quiere.",
+   "autor": "Gabriel García Márquez",
+   "obra": "Cien años de soledad",
+   "cat": [
+    "Drama",
+    "Tiempo"
+   ],
+   "tags": [
+    "muerte",
+    "voluntad",
+    "destino"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "figura": "Correctio",
+   "nota": "Tu nota dice \"cuando se puede\".",
+   "id": "luis-uno-no-se-muere-cuando-debe-sino-cuando-quiere",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Fue ella la última persona en quien él pensó antes de morir.",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "narración",
+    "estilo",
+    "prosa",
+    "imagen"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "nota": "Línea narrativa de tus notas de lectura (autor por identificar).",
+   "id": "luis-fue-ella-la-ultima-persona-en-quien-el-penso-antes-de-mo",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Esa noche le dio gracias a Dios por haber nacido.",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "narración",
+    "estilo",
+    "prosa",
+    "imagen"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "nota": "Línea narrativa de tus notas de lectura (autor por identificar).",
+   "id": "luis-esa-noche-le-dio-gracias-a-dios-por-haber-nacido",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Pensando cuánto quería en verdad a las personas que más había odiado.",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "narración",
+    "estilo",
+    "prosa",
+    "imagen"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "nota": "Línea narrativa de tus notas de lectura (autor por identificar).",
+   "id": "luis-pensando-cuanto-queria-en-verdad-a-las-personas-que-mas-",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "El susto asomándose por el ojo.",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "narración",
+    "estilo",
+    "prosa",
+    "imagen"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "nota": "Línea narrativa de tus notas de lectura (autor por identificar).",
+   "id": "luis-el-susto-asomandose-por-el-ojo",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Algo se había desgraciado en su estructura material de hombre firme.",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "narración",
+    "estilo",
+    "prosa",
+    "imagen"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "nota": "Línea narrativa de tus notas de lectura (autor por identificar).",
+   "id": "luis-algo-se-habia-desgraciado-en-su-estructura-material-de-h",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Señora: su niño tiene una enfermedad grave: está muerto.",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "narración",
+    "estilo",
+    "prosa",
+    "imagen"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "nota": "Línea narrativa de tus notas de lectura (autor por identificar).",
+   "id": "luis-senora-su-nino-tiene-una-enfermedad-grave-esta-muerto",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Como si todos los pulmones de la tierra hubieran dejado de respirar para no interrumpir la liviana quietud del aire.",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "narración",
+    "estilo",
+    "prosa",
+    "imagen"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "figura": "Hipérbole",
+   "nota": "Línea narrativa de tus notas de lectura (autor por identificar).",
+   "id": "luis-como-si-todos-los-pulmones-de-la-tierra-hubieran-dejado-",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Solo a la guerra y al combate es preciso llegar tarde.",
+   "autor": "Atribuida a Platón",
+   "cat": [
+    "Humor e ironía",
+    "Verdad"
+   ],
+   "tags": [
+    "puntualidad",
+    "guerra",
+    "ironía"
+   ],
+   "usos": [
+    "reel"
+   ],
+   "id": "luis-solo-a-la-guerra-y-al-combate-es-preciso-llegar-tarde",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
    "id": "olabuenaga-poder-curativo-vestido-nuevo",
    "texto": "Un psicoanalista nunca entenderá el poder curativo de un vestido nuevo.",
    "cat": [
