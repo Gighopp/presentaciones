@@ -27,6 +27,795 @@
  ],
  "entradas": [
   {
+   "id": "agua-agua-agua-por-todas-partes-y-ni-una-gota-que-beber",
+   "tipo": "frase",
+   "texto": "Agua, agua por todas partes, y ni una gota que beber.",
+   "autor": "Samuel Taylor Coleridge",
+   "obra": "La balada del viejo marinero",
+   "anio": "1798",
+   "original": "Water, water, every where, nor any drop to drink.",
+   "cat": [
+    "Verdad",
+    "Drama"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "sed",
+    "paradoja",
+    "llave",
+    "abundancia"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "discurso"
+   ],
+   "figura": "Paradoja",
+   "nota": "El gancho perfecto para filtros: tienes agua en cada llave de la casa y aun así compras garrafones. \"Agua por todas partes… y ni una gota que te atrevas a tomar.\" Traducción de Gighopp.",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-cuando-el-pozo-se-seca-conocemos-el-valor-del-agua",
+   "tipo": "frase",
+   "texto": "Cuando el pozo se seca, conocemos el valor del agua.",
+   "autor": "Benjamin Franklin",
+   "obra": "Poor Richard’s Almanack",
+   "anio": "1746",
+   "original": "When the well's dry, we know the worth of water.",
+   "cat": [
+    "Dinero y valor",
+    "Prevención"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "valor",
+    "escasez",
+    "prevención"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "discurso"
+   ],
+   "figura": "Sentencia",
+   "nota": "Para hablar de lo que no valoramos hasta que falta. Traducción de Gighopp.",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-lo-mejor-es-el-agua",
+   "tipo": "frase",
+   "texto": "Lo mejor es el agua.",
+   "autor": "Píndaro",
+   "obra": "Olímpicas I",
+   "anio": "-476",
+   "original": "Ariston men hydor.",
+   "cat": [
+    "Verdad",
+    "Belleza"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "salud",
+    "pureza",
+    "lo esencial"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "discurso"
+   ],
+   "figura": "Sentencia",
+   "nota": "Tres palabras que abren un poema de hace 2.500 años. Titular limpio y elegante.",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-la-bondad-suprema-es-como-el-agua-beneficia-a-todas-las-",
+   "tipo": "frase",
+   "texto": "La bondad suprema es como el agua: beneficia a todas las cosas y no compite con ninguna.",
+   "autor": "Lao Tsé",
+   "obra": "Tao Te Ching 8",
+   "anio": "-400",
+   "cat": [
+    "Verdad",
+    "Inspiración"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "bondad",
+    "pureza",
+    "filosofía"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Símil",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-nada-en-el-mundo-es-mas-blando-y-debil-que-el-agua-y-sin",
+   "tipo": "frase",
+   "texto": "Nada en el mundo es más blando y débil que el agua, y sin embargo nada la supera para vencer lo duro y lo fuerte.",
+   "autor": "Lao Tsé",
+   "obra": "Tao Te Ching 78",
+   "anio": "-400",
+   "cat": [
+    "Verdad",
+    "Coraje"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "agua dura",
+    "sarro",
+    "fuerza",
+    "constancia"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Paradoja",
+   "nota": "Doble lectura para filtros: el agua parece inofensiva, pero con los años vence tuberías, calentadores y grifos (el sarro).",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-cualquiera-que-bebiere-de-esta-agua-volvera-a-tener-sed-",
+   "tipo": "frase",
+   "texto": "Cualquiera que bebiere de esta agua volverá a tener sed; mas el que bebiere del agua que yo le daré, para siempre no tendrá sed.",
+   "autor": "Juan 4:13-14",
+   "obra": "Biblia, Reina-Valera 1909",
+   "anio": "1909",
+   "cat": [
+    "Esperanza"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "sed",
+    "fe",
+    "solución definitiva",
+    "garrafones"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "discurso"
+   ],
+   "figura": "Antítesis",
+   "nota": "Estructura de solución definitiva vs. parche: \"El garrafón se acaba. Tu filtro no.\"",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-como-el-agua-fria-al-alma-sedienta-asi-son-las-buenas-nu",
+   "tipo": "frase",
+   "texto": "Como el agua fría al alma sedienta, así son las buenas nuevas de lejanas tierras.",
+   "autor": "Proverbios 25:25",
+   "obra": "Biblia, Reina-Valera 1909",
+   "anio": "1909",
+   "cat": [
+    "Esperanza",
+    "Nostalgia"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "sed",
+    "noticias",
+    "migrante",
+    "alivio"
+   ],
+   "usos": [
+    "carta",
+    "reel",
+    "discurso"
+   ],
+   "figura": "Símil",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-a-todos-los-sedientos-venid-a-las-aguas",
+   "tipo": "frase",
+   "texto": "A todos los sedientos: venid a las aguas.",
+   "autor": "Isaías 55:1",
+   "obra": "Biblia, Reina-Valera 1909",
+   "anio": "1909",
+   "cat": [
+    "Esperanza"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "sed",
+    "invitación",
+    "cta"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "discurso"
+   ],
+   "figura": "Apóstrofe",
+   "nota": "Una invitación de 2.700 años que suena a CTA.",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-el-agua-es-el-principio-de-todas-las-cosas",
+   "tipo": "frase",
+   "texto": "El agua es el principio de todas las cosas.",
+   "autor": "Tales de Mileto",
+   "obra": "según Aristóteles, Metafísica",
+   "anio": "-585",
+   "cat": [
+    "Verdad"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "origen",
+    "vida",
+    "filosofía"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Sentencia",
+   "nota": "La primera frase de la filosofía occidental es sobre el agua.",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-del-agua-mansa-libreme-dios-que-de-la-brava-me-libro-yo",
+   "tipo": "refran",
+   "texto": "Del agua mansa líbreme Dios, que de la brava me libro yo.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Verdad",
+    "Prevención"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "refrán",
+    "latino",
+    "apariencia",
+    "oculto"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato"
+   ],
+   "nota": "Lo que no se ve es lo peligroso. Para filtros: el agua de tu llave se ve clara; lo que trae disuelto no se ve.",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-agua-que-no-has-de-beber-dejala-correr",
+   "tipo": "refran",
+   "texto": "Agua que no has de beber, déjala correr.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Verdad",
+    "Prevención"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "refrán",
+    "latino",
+    "apariencia",
+    "oculto"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato"
+   ],
+   "nota": "Para invertirlo: \"¿Agua que no te atreves a beber? Mejor fíltrala.\"",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-nunca-digas-de-esta-agua-no-bebere",
+   "tipo": "refran",
+   "texto": "Nunca digas de esta agua no beberé.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Verdad",
+    "Prevención"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "refrán",
+    "latino",
+    "apariencia",
+    "oculto"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato"
+   ],
+   "nota": "Gancho para el escéptico que dice \"yo nunca tomaría de la llave\".",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-claro-como-el-agua",
+   "tipo": "refran",
+   "texto": "Claro como el agua.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Verdad",
+    "Prevención"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "refrán",
+    "latino",
+    "apariencia",
+    "oculto"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato"
+   ],
+   "nota": "Para jugar con la duda: \"Clara sí. ¿Pero limpia?\"",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-como-agua-para-chocolate",
+   "tipo": "refran",
+   "texto": "Como agua para chocolate.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Verdad",
+    "Prevención"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "refrán",
+    "latino",
+    "apariencia",
+    "oculto"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato"
+   ],
+   "nota": "Agua a punto de hervir: emoción a flor de piel. Útil en tono latino y cercano.",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-en-tu-pais-la-hervias-aqui-la-compras-en-garrafones-cuan",
+   "tipo": "frase",
+   "texto": "En tu país la hervías. Aquí la compras en garrafones. ¿Cuándo vas a tomarla de tu propia llave?",
+   "autor": "Gighopp (copy)",
+   "cat": [
+    "Nostalgia",
+    "Hogar y familia"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "migrante",
+    "latino",
+    "garrafones",
+    "costumbre"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Gradación + pregunta retórica",
+   "nota": "Insight latino: la desconfianza al agua de la llave viene de casa. Nombrarla genera identificación inmediata.",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-clara-no-es-lo-mismo-que-limpia",
+   "tipo": "frase",
+   "texto": "Clara no es lo mismo que limpia.",
+   "autor": "Gighopp (copy)",
+   "cat": [
+    "Verdad",
+    "Prevención"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "apariencia",
+    "oculto",
+    "confianza"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Correctio",
+   "nota": "Rompe la creencia \"si se ve bien, está bien\". Línea corta para titular o portada.",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-tu-tetera-ya-te-lo-dijo-esa-costra-blanca-la-deja-el-agu",
+   "tipo": "frase",
+   "texto": "Tu tetera ya te lo dijo. Esa costra blanca la deja el agua que sale de tu llave.",
+   "autor": "Gighopp (copy)",
+   "cat": [
+    "Verdad",
+    "Prevención"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "sarro",
+    "agua dura",
+    "tetera",
+    "prueba visual"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Prueba en casa",
+   "nota": "Convierte algo que el cliente ve todos los días en evidencia. Mejor que cualquier dato técnico.",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-cargas-el-garrafon-lo-subes-al-carro-lo-bajas-lo-subes-a",
+   "tipo": "frase",
+   "texto": "Cargas el garrafón, lo subes al carro, lo bajas, lo subes a la cocina… y la semana que viene, otra vez.",
+   "autor": "Gighopp (copy)",
+   "cat": [
+    "Hogar y familia",
+    "Tiempo"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "garrafones",
+    "rutina",
+    "cansancio",
+    "costo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Acumulación",
+   "nota": "La acumulación hace sentir el peso de la rutina. Para cerrar: \"¿Y si el agua llegara sola a tu vaso?\"",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-le-das-a-tu-hijo-agua-de-botella-para-tomar-y-lo-banas-c",
+   "tipo": "frase",
+   "texto": "Le das a tu hijo agua de botella para tomar… y lo bañas con la de la llave.",
+   "autor": "Gighopp (copy)",
+   "cat": [
+    "Hogar y familia",
+    "Verdad"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "hijos",
+    "ducha",
+    "contradicción",
+    "familia"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Antítesis",
+   "nota": "Señala una contradicción que muchos padres no han notado. No prometer efectos en la salud: plantear la pregunta.",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-el-cloro-lo-sientes-antes-de-tomar-el-primer-sorbo",
+   "tipo": "frase",
+   "texto": "El cloro lo sientes antes de tomar el primer sorbo.",
+   "autor": "Gighopp (copy)",
+   "cat": [
+    "Verdad"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "cloro",
+    "olor",
+    "sabor",
+    "sentidos"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Detalle sensorial",
+   "nota": "Empezar por el olfato: el cliente ya lo conoce.",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-pagas-el-agua-dos-veces-en-la-factura-de-la-ciudad-y-en-",
+   "tipo": "frase",
+   "texto": "Pagas el agua dos veces: en la factura de la ciudad y en el pasillo del supermercado.",
+   "autor": "Gighopp (copy)",
+   "cat": [
+    "Dinero y valor"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "costo",
+    "garrafones",
+    "botellas",
+    "ahorro"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Paradoja",
+   "nota": "Reencuadre de precio: el filtro no es un gasto nuevo, es dejar de pagar doble.",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-las-manchas-en-tus-vasos-no-son-culpa-del-lavaplatos",
+   "tipo": "frase",
+   "texto": "Las manchas en tus vasos no son culpa del lavaplatos.",
+   "autor": "Gighopp (copy)",
+   "cat": [
+    "Verdad"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "sarro",
+    "manchas",
+    "vasos",
+    "agua dura"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Enemigo común",
+   "nota": "Saca la culpa del cliente y la pone en el agua.",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-no-es-el-champu-es-el-agua-con-que-te-lo-enjuagas",
+   "tipo": "frase",
+   "texto": "No es el champú. Es el agua con que te lo enjuagas.",
+   "autor": "Gighopp (copy)",
+   "cat": [
+    "Belleza",
+    "Verdad"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "cabello",
+    "piel",
+    "ducha",
+    "agua dura",
+    "salón"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Correctio",
+   "nota": "Para público de belleza: el agua de la ducha como causa que nadie revisa. Sin prometer resultados médicos.",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-ese-calentador-no-se-dano-de-viejo-se-dano-de-sarro",
+   "tipo": "frase",
+   "texto": "Ese calentador no se dañó de viejo. Se dañó de sarro.",
+   "autor": "Gighopp (copy)",
+   "cat": [
+    "Prevención",
+    "Dinero y valor"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "calentador",
+    "electrodomésticos",
+    "sarro",
+    "mantenimiento"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Correctio",
+   "nota": "Agua dura y electrodomésticos: argumento de dinero, no de miedo.",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-un-vaso-de-agua-de-tu-llave-sin-pensarlo-dos-veces-eso-e",
+   "tipo": "frase",
+   "texto": "Un vaso de agua de tu llave sin pensarlo dos veces. Eso es lo que vendemos.",
+   "autor": "Gighopp (copy)",
+   "cat": [
+    "Hogar y familia",
+    "Esperanza"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "confianza",
+    "tranquilidad"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Redefinición del producto",
+   "nota": "El producto no es el filtro: es dejar de dudar.",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-tu-cafetera-tu-tetera-y-tu-ducha-ya-saben-como-es-tu-agu",
+   "tipo": "frase",
+   "texto": "Tu cafetera, tu tetera y tu ducha ya saben cómo es tu agua. Tú eres el último en enterarte.",
+   "autor": "Gighopp (copy)",
+   "cat": [
+    "Humor e ironía",
+    "Verdad"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "sarro",
+    "electrodomésticos",
+    "ironía"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Enumeración + remate",
+   "nota": "Personifica los aparatos de la casa como testigos.",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-antes-te-preguntabas-si-se-podia-tomar-ahora-ni-lo-piens",
+   "tipo": "frase",
+   "texto": "Antes te preguntabas si se podía tomar. Ahora ni lo piensas.",
+   "autor": "Gighopp (copy)",
+   "cat": [
+    "Esperanza",
+    "Hogar y familia"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "antes y después",
+    "confianza"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Antítesis temporal",
+   "nota": "Estructura antes/después en dos líneas.",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-el-agua-que-tomas-hoy-es-la-que-vas-a-tomar-los-proximos",
+   "tipo": "frase",
+   "texto": "El agua que tomas hoy es la que vas a tomar los próximos veinte años.",
+   "autor": "Gighopp (copy)",
+   "cat": [
+    "Tiempo",
+    "Prevención"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "largo plazo",
+    "familia",
+    "decisión"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Proyección en el tiempo",
+   "nota": "Saca la decisión del día a día y la pone en perspectiva.",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "agua-no-vendemos-agua-vendemos-el-gusto-de-servirle-un-vaso-a",
+   "tipo": "frase",
+   "texto": "No vendemos agua. Vendemos el gusto de servirle un vaso a tus hijos sin revisar la etiqueta.",
+   "autor": "Gighopp (copy)",
+   "cat": [
+    "Hogar y familia"
+   ],
+   "tags": [
+    "agua",
+    "filtros de agua",
+    "filtro",
+    "familia",
+    "hijos",
+    "confianza"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Correctio",
+   "nota": "Variante de \"no es X, es Y\" centrada en la escena familiar.",
+   "origen": "semilla",
+   "agregado": "2026-12-09"
+  },
+  {
    "id": "epiteto-adjetivo-antepuesto",
    "tipo": "figura",
    "titulo": "Epíteto (adjetivo antes del sustantivo)",
@@ -8138,6 +8927,10 @@
    "plantilla": "[Palabra] ___. [Palabra] ___. [Palabra] ___.",
    "ejemplos": [
     {
+     "nicho": "Filtros de agua",
+     "texto": "Sin garrafones que cargar. Sin olor a cloro en el vaso. Sin costra en la tetera. Sin pensarlo dos veces."
+    },
+    {
      "nicho": "Techos",
      "texto": "Un techo para las tormentas de junio. Un techo para el granizo de marzo. Un techo para que tus hijos duerman sin oír la gotera."
     },
@@ -8214,6 +9007,10 @@
    "figura": "Anadiplosis (cadena)",
    "plantilla": "___ trae [A]. [A] trae [B]. [B] trae [C].",
    "ejemplos": [
+    {
+     "nicho": "Filtros de agua",
+     "texto": "El agua dura deja sarro. El sarro tapa la regadera. Y la regadera tapada te hace creer que es la presión."
+    },
     {
      "nicho": "Postoperatorio",
      "texto": "Sin drenaje, el líquido se queda. El líquido que se queda endurece. Y lo que endurece puede convertirse en fibrosis."
@@ -8292,6 +9089,10 @@
    "figura": "Antítesis",
    "plantilla": "[Opción A] se paga [una vez]. [Opción B] se paga [cada vez que ___].",
    "ejemplos": [
+    {
+     "nicho": "Filtros de agua",
+     "texto": "El garrafón se acaba cada semana. El filtro, no."
+    },
     {
      "nicho": "Postoperatorio",
      "texto": "La cirugía dura tres horas. El resultado se decide en las seis semanas siguientes."
@@ -8476,6 +9277,10 @@
    "plantilla": "¿Cuántas [veces/meses] más vas a ___?",
    "ejemplos": [
     {
+     "nicho": "Filtros de agua",
+     "texto": "¿Cuántos garrafones más vas a subir por esas escaleras?"
+    },
+    {
      "nicho": "Techos",
      "texto": "¿Cuántas veces más vas a poner un balde debajo de esa gotera?"
     },
@@ -8510,6 +9315,10 @@
    "figura": "Hipófora (pregunta y respuesta)",
    "plantilla": "¿Por qué ___? Porque ___.",
    "ejemplos": [
+    {
+     "nicho": "Filtros de agua",
+     "texto": "¿Por qué la prueba de agua es gratis? Porque cada casa tiene un agua distinta y no queremos venderte un equipo que no necesitas."
+    },
     {
      "nicho": "Postoperatorio",
      "texto": "¿Cuándo empiezo los masajes? Cuando tu cirujano lo autorice, que suele ser en los primeros días. ¿Cuántas sesiones? Depende de tu cirugía; en la valoración te lo decimos."
@@ -8550,6 +9359,10 @@
    "figura": "Correctio (no es X, es Y)",
    "plantilla": "No es [producto]. Es [lo que realmente significa].",
    "ejemplos": [
+    {
+     "nicho": "Filtros de agua",
+     "texto": "No es un filtro. Es poder servirle un vaso de la llave a tus hijos sin pensarlo."
+    },
     {
      "nicho": "Techos",
      "texto": "No es un techo. Es lo único que hay entre tu familia y la tormenta."
@@ -8797,6 +9610,10 @@
    "plantilla": "Mientras más ___, más ___.",
    "ejemplos": [
     {
+     "nicho": "Filtros de agua",
+     "texto": "Pagas el agua dos veces: en la factura y en el supermercado."
+    },
+    {
      "nicho": "Techos",
      "texto": "Mientras más esperas para no gastar, más caro te sale."
     },
@@ -9002,6 +9819,10 @@
    ],
    "plantilla": "Problema: ¿Tienes ___?\nAgitación: Eso significa ___ y, si no lo resuelves, ___.\nSolución: Con ___ lo resuelves en ___. Llena el formulario de abajo.",
    "ejemplos": [
+    {
+     "nicho": "Filtros de agua",
+     "texto": "¿Compras garrafones cada semana?\n\nLos cargas, los subes, los pagas… y aun así la tetera tiene costra blanca y la ducha huele a cloro.\n\nCon un filtro en casa, el agua sale lista de tu llave. Llena el formulario abajo para tu prueba de agua gratis."
+    },
     {
      "nicho": "Postoperatorio",
      "texto": "¿Te operaste hace poco?\n\nLa inflamación, el dolor y esas zonas duras no son solo incomodidad: si el líquido no drena bien, puede quedar fibrosis y el resultado no se ve como esperabas.\n\nNuestros masajes postoperatorios ayudan a drenar y a que el cuerpo se recupere como debe. Escríbenos por WhatsApp abajo."
@@ -9209,6 +10030,10 @@
    "plantilla": "A [situación concreta], lo [más notable] es [detalle sorprendente].",
    "ejemplos": [
     {
+     "nicho": "Filtros de agua",
+     "texto": "Pasa el dedo por la regadera. Esa capa blanca es lo que el agua dura deja en tu casa todos los días."
+    },
+    {
      "nicho": "Ventanas",
      "texto": "Con estas ventanas cerradas, lo más ruidoso de tu sala es el reloj de la pared."
     },
@@ -9299,6 +10124,10 @@
    ],
    "plantilla": "Si vives en ___ y tu ___ tiene ___, esto es para ti.",
    "ejemplos": [
+    {
+     "nicho": "Filtros de agua",
+     "texto": "Si en tu casa compran garrafones y la tetera tiene costra blanca, esto es para ti."
+    },
     {
      "nicho": "Techos",
      "texto": "Si vives en Katy y tu techo tiene más de 15 años, esto es para ti."
