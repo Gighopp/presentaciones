@@ -144,6 +144,31 @@ h1,h2,h3{font-family:var(--f-display);font-weight:400;text-transform:uppercase;m
 .toast.show{transform:translate(-50%,0);opacity:1;visibility:visible}
 footer{border-top:3px solid var(--ink);margin-top:30px;padding:22px 0 40px;color:var(--muted);font-size:14px}
 footer .logo{width:96px;color:var(--ink);vertical-align:middle}
+
+/* Cómo decirlo */
+.emo-head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;border-bottom:3px solid var(--ink);padding-bottom:14px;margin:8px 0 18px}
+.emo-head h2{font-size:clamp(46px,8vw,96px);line-height:.88}
+.emo-head p{margin:6px 0 0;max-width:60ch;color:var(--ink-2);font-size:17px}
+.emo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.emo-box{background:#fff;border:2px solid var(--ink);border-radius:6px;padding:16px 18px}
+.emo-box.dark{background:var(--ink);color:var(--cream)}
+.emo-box.dark h3{color:var(--orange)}
+.emo-box.warm{background:var(--cream-2)}
+.emo-box h3{font-size:24px;margin-bottom:8px}
+.emo-box ul{margin:0;padding:0;list-style:none;display:grid;gap:7px}
+.emo-box li{display:flex;gap:8px;align-items:flex-start;justify-content:space-between;padding-bottom:7px;border-bottom:1px solid var(--rule)}
+.emo-box.dark li{border-color:#3a352c}
+.emo-box li:last-child{border-bottom:0;padding-bottom:0}
+.emo-box li button{flex:none;border:0;background:transparent;cursor:pointer;font-size:12px;opacity:.55;padding:2px 4px;color:inherit}
+.emo-box li button:hover{opacity:1}
+.lit{display:grid;gap:12px;margin-top:16px}
+.lit .card{margin:0}
+.tip{background:var(--orange);border:2px solid var(--ink);border-radius:6px;padding:14px 16px;margin-top:16px}
+.tip b{font-family:var(--f-display);font-weight:400;text-transform:uppercase;font-size:20px;display:block;margin-bottom:4px}
+.gram{background:var(--paper);border:2px dashed var(--ink);border-radius:6px;padding:14px 16px;margin-top:16px}
+.gram b{font-family:var(--f-display);font-weight:400;text-transform:uppercase;font-size:20px;display:block;margin-bottom:4px}
+.banner{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--ink);color:var(--cream);border-radius:6px;padding:14px 18px;margin:0 0 18px}
+.banner b{color:var(--orange);font-family:var(--f-display);font-weight:400;text-transform:uppercase;font-size:22px}
 [hidden]{display:none!important}
 
 @media (max-width:760px){
@@ -177,6 +202,7 @@ footer .logo{width:96px;color:var(--ink);vertical-align:middle}
     </form>
     <div class="tabs" role="tablist">
       <button class="tab" role="tab" data-view="explorar" aria-selected="true">Explorar</button>
+      <button class="tab" role="tab" data-view="decir" aria-selected="false">Cómo decirlo</button>
       <button class="tab" role="tab" data-view="taller" aria-selected="false">Taller<span class="long"> de escritura</span></button>
       <button class="tab" role="tab" data-view="mias" aria-selected="false">Mis frases <span class="n" id="nMias">0</span></button>
       <button class="tab" role="tab" data-view="favs" aria-selected="false">Favoritas <span class="n" id="nFavs">0</span></button>
@@ -248,6 +274,18 @@ footer .logo{width:96px;color:var(--ink);vertical-align:middle}
     </div>
     <div class="result-head"><h2>Mis frases</h2><p id="miasCount"></p></div>
     <div class="grid" id="gridMias"></div>
+  </section>
+
+  <!-- CÓMO DECIRLO -->
+  <section id="v-decir" hidden>
+    <div class="panel">
+      <h2>¿Qué quieres decir?</h2>
+      <p class="sub">Escribe una emoción o un ambiente ("estoy nervioso", "la casa fría", "lluvia") y mira cómo se siente en el cuerpo, qué detalles lo muestran, metáforas, frases listas y cómo lo escribieron los grandes autores.</p>
+      <div class="field"><input id="dq" type="search" autocomplete="off" placeholder="Ej.: estoy nervioso, casa fría, celos…" aria-label="Buscar emoción o ambiente"></div>
+      <div class="frow" id="dEmo" style="flex-wrap:wrap"><span class="lbl">Emociones</span></div>
+      <div class="frow" id="dAmb" style="flex-wrap:wrap"><span class="lbl">Ambientes</span></div>
+    </div>
+    <div id="dOut"></div>
   </section>
 
   <!-- FAVORITAS -->

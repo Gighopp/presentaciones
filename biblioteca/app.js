@@ -272,6 +272,9 @@
     $('#rCount').replaceChildren(list.length + ' resultado' + (list.length === 1 ? '' : 's') + hint,
       (S.autor || S.q) ? el('span', {}, ' · ', el('button', { class: 'linkbtn', type: 'button', onclick: clearSearch }, 'Limpiar')) : '');
     const grid = $('#grid');
+    const em = S.q.trim() ? findEmo(S.q) : null;
+    const ban = $('#emoBanner'); if (ban) ban.remove();
+    if (em) grid.before(el('div', { class: 'banner', id: 'emoBanner' }, el('span', {}, 'Cómo decir ', el('b', {}, em.nombre), ': cuerpo, gestos, metáforas y ejemplos de autores'), el('button', { class: 'btn alt', type: 'button', onclick: () => openEmo(em.id) }, 'Ver')));
     if (!list.length) {
       grid.replaceChildren(el('div', { class: 'empty' }, el('h3', {}, 'Nada todavía'),
         el('p', {}, 'No hay frases para esa búsqueda. Prueba con una emoción (miedo, amor, nostalgia) o abre el Taller de escritura para armar un kit sobre ese tema.'),
@@ -374,6 +377,51 @@
     return 'Paquete para la Biblioteca de Escritura de Gighopp (' + pack.length + ' frases). Clasifícalas (temas, etiquetas, figura, usos, nota de uso) y súbelas a la biblioteca:\n\n' + JSON.stringify(pack, null, 1);
   }
 
+  // ---------- cómo decirlo ----------
+  let EMO = [], dSel = null;
+  function findEmo(q) {
+    const qn = norm(q).trim(); if (!qn) return null;
+    const words = qn.split(/[^a-z0-9ñ]+/).filter(w => w && !STOP.has(w) && !['estoy', 'esta', 'siento', 'tengo', 'muy', 'mucho', 'como', 'decir'].includes(w));
+    let best = null, bs = 0;
+    for (const e of EMO) {
+      let sc = 0;
+      for (const a of e.alias.map(norm)) {
+        if (a.includes(' ') ? qn.includes(a) : words.includes(a)) sc = Math.max(sc, a.length + 10);
+        else if (words.some(w => w.length > 4 && (a.startsWith(w) || w.startsWith(a)) && Math.abs(a.length - w.length) <= 3)) sc = Math.max(sc, a.length);
+      }
+      if (norm(e.nombre) === qn) sc += 50;
+      if (sc > bs) { bs = sc; best = e; }
+    }
+    return best;
+  }
+  function openEmo(id) { dSel = id; setView('decir'); }
+  function liCopy(t) { return el('li', {}, el('span', {}, t), el('button', { type: 'button', title: 'Copiar', onclick: () => copy(t) }, 'Copiar')); }
+  function box(title, items, cls) { return items && items.length ? el('div', { class: 'emo-box ' + (cls || '') }, el('h3', {}, title), el('ul', {}, items.map(liCopy))) : null; }
+  function renderDecir() {
+    const mk = (sel, tipo) => { const c = $(sel); c.replaceChildren(c.firstElementChild, ...EMO.filter(e => e.tipo === tipo).map(e => el('button', { class: 'chip', type: 'button', 'aria-pressed': dSel === e.id, onclick: () => { dSel = e.id; $('#dq').value = ''; renderDecir(); $('#dOut').scrollIntoView({ behavior: 'smooth' }); } }, e.nombre))); };
+    mk('#dEmo', 'emocion'); mk('#dAmb', 'ambiente');
+    const out = $('#dOut');
+    const e = EMO.find(x => x.id === dSel);
+    if (!e) { out.replaceChildren(); return; }
+    const amb = e.tipo === 'ambiente';
+    const rel = all().filter(x => (x.tipo === 'frase' || x.tipo === 'refran') && (x.tags || []).some(t => e.alias.map(norm).includes(norm(t)))).slice(0, 6);
+    out.replaceChildren(
+      el('div', { class: 'emo-head' }, el('div', {}, el('span', { class: 'track-label' }, amb ? 'Ambiente' : 'Emoción'), el('h2', {}, e.nombre), el('p', {}, e.intro)),
+        e.familia ? el('button', { class: 'btn ghost', type: 'button', onclick: () => { const f = EMO.find(x => x.nombre === e.familia); if (f) { dSel = f.id; renderDecir(); } } }, 'Emoción cercana: ' + e.familia) : null),
+      el('div', { class: 'emo-grid' },
+        box(amb ? 'Cómo se siente' : 'En el cuerpo', e.cuerpo),
+        box(amb ? 'Detalles que lo muestran' : 'Gestos que lo delatan', e.gestos),
+        box('Metáforas', e.metaforas, 'dark'),
+        box('Frases para decirlo', e.frases, 'warm')),
+      e.nota ? el('div', { class: 'gram' }, el('b', {}, 'Recurso de estilo'), e.nota) : null,
+      e.anuncio ? el('div', { class: 'tip' }, el('b', {}, 'En un anuncio'), e.anuncio) : null,
+      el('div', { class: 'result-head', style: 'margin-top:26px' }, el('h2', {}, 'Cómo lo escribieron'), el('p', {}, 'Muestra la emoción, no la nombres')),
+      el('div', { class: 'grid' }, e.literatura.map(l => card({ id: 'emo-' + e.id + '-' + norm(l.texto).slice(0, 20), tipo: 'frase', texto: l.texto, autor: l.autor, obra: l.obra, original: l.original, origen: l.autor && l.autor.startsWith('Luis') ? '' : '' }))),
+      rel.length ? el('div', { class: 'result-head', style: 'margin-top:10px' }, el('h2', {}, 'Más en la biblioteca'), el('p', {}, '')) : null,
+      rel.length ? el('div', { class: 'grid' }, rel.map(card)) : null
+    );
+  }
+
   // ---------- favs ----------
   function renderFavs() {
     const list = all().filter(e => favs.has(e.id));
@@ -389,7 +437,7 @@
   function setView(v) {
     S.view = v;
     document.querySelectorAll('.tab').forEach(t => t.setAttribute('aria-selected', t.dataset.view === v));
-    ['explorar', 'taller', 'mias', 'favs'].forEach(x => { $('#v-' + x).hidden = x !== v; });
+    ['explorar', 'decir', 'taller', 'mias', 'favs'].forEach(x => { $('#v-' + x).hidden = x !== v; });
     render();
     window.scrollTo({ top: Math.min(window.scrollY, $('.bar').offsetTop), behavior: 'smooth' });
   }
@@ -398,6 +446,7 @@
     if (S.view === 'explorar') renderExplorar();
     else if (S.view === 'mias') renderMias();
     else if (S.view === 'favs') renderFavs();
+    else if (S.view === 'decir') renderDecir();
     syncUrl();
   }
   function searchFor(t) { S.q = t; S.autor = null; S.limit = 36; $('#q').value = t; if (S.view !== 'explorar') setView('explorar'); else render(); }
@@ -433,6 +482,7 @@
       $('#grid').replaceChildren(card(pick)); $('#moreBtn').hidden = true;
     });
     document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => setView(t.dataset.view)));
+    $('#dq').addEventListener('input', e => { const f = findEmo(e.target.value); if (f && f.id !== dSel) { dSel = f.id; renderDecir(); } });
     $('#moreBtn').addEventListener('click', () => { S.limit += 36; render(); });
     $('#tallerForm').addEventListener('submit', e => { e.preventDefault(); buildKit(); });
     $('#addForm').addEventListener('submit', e => {
@@ -460,8 +510,8 @@
     });
   }
 
-  fetch('data/biblioteca.json', { cache: 'no-cache' }).then(r => r.json()).then(j => {
-    DATA = j.entradas; CATS = j.categorias;
+  Promise.all([fetch('data/biblioteca.json', { cache: 'no-cache' }).then(r => r.json()), fetch('data/emociones.json', { cache: 'no-cache' }).then(r => r.json()).catch(() => ({ emociones: [] }))]).then(([j, em]) => {
+    DATA = j.entradas; CATS = j.categorias; EMO = em.emociones || [];
     const qs = new URLSearchParams(location.search).get('q');
     if (qs) { S.q = qs; $('#q').value = qs; }
     stats(); renderTallerUso(); renderCatPick(); wire(); render();

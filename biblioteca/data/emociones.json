@@ -1,0 +1,1681 @@
+{
+ "version": 1,
+ "actualizado": "2026-12-09",
+ "emociones": [
+  {
+   "id": "nervios",
+   "nombre": "Nervios",
+   "alias": [
+    "nervioso",
+    "nerviosa",
+    "nervios",
+    "ansiedad",
+    "ansioso",
+    "ansiosa",
+    "angustia",
+    "inquieto",
+    "inquieta",
+    "estres",
+    "estresado",
+    "estresada",
+    "agobio",
+    "tension"
+   ],
+   "intro": "La anticipación de algo que todavía no pasa. El cuerpo se prepara para un peligro que solo existe en la cabeza.",
+   "cuerpo": [
+    "El estómago encogido, como si hubiera tragado una piedra.",
+    "Las manos frías y húmedas.",
+    "El corazón golpeando en la garganta.",
+    "La boca seca; tragar cuesta.",
+    "Una corriente eléctrica bajo la piel que no deja quedarse quieto.",
+    "Ganas de ir al baño cada cinco minutos."
+   ],
+   "gestos": [
+    "Mirar el teléfono sin ver nada.",
+    "Morderse el labio o las uñas.",
+    "Mover la pierna sin darse cuenta.",
+    "Ordenar lo que ya estaba ordenado.",
+    "Reírse a destiempo.",
+    "Repetir la misma pregunta dos veces."
+   ],
+   "metaforas": [
+    "Tenía un enjambre en el estómago.",
+    "Los minutos se le pegaban a la piel como chicle.",
+    "El reloj le latía dentro del pecho.",
+    "Caminaba sobre un hielo que solo él oía crujir."
+   ],
+   "frases": [
+    "No me caben los nervios en el cuerpo.",
+    "Tengo el corazón en la boca.",
+    "Estoy hecho un manojo de nervios.",
+    "Llevo toda la mañana con el alma en un hilo.",
+    "No sé qué hacer con mis manos."
+   ],
+   "literatura": [
+    {
+     "texto": "¡Es verdad! Nervioso, muy nervioso, terriblemente nervioso he sido y soy; pero ¿por qué diréis que estoy loco?",
+     "autor": "Edgar Allan Poe",
+     "obra": "El corazón delator (1843)",
+     "original": "True!—nervous—very, very dreadfully nervous I had been and am; but why will you say that I am mad?"
+    },
+    {
+     "texto": "La lengua se me quiebra, un fuego sutil me corre bajo la piel, mis ojos no ven nada, me zumban los oídos, me cubre el sudor y un temblor me sacude entera.",
+     "autor": "Safo",
+     "obra": "Fragmento 31 (s. VI a. C.)",
+     "original": ""
+    },
+    {
+     "texto": "¿Por qué cedo a esa sugestión cuya imagen horrible me eriza el cabello y hace que mi corazón, tan quieto, golpee contra mis costillas?",
+     "autor": "William Shakespeare",
+     "obra": "Macbeth, I.3 (1606)",
+     "original": "Why do I yield to that suggestion whose horrid image doth unfix my hair and make my seated heart knock at my ribs?"
+    },
+    {
+     "texto": "Mi pie derecho no se queda quieto.",
+     "autor": "Luis (propia)",
+     "obra": "Jefferson (relato)",
+     "original": ""
+    }
+   ],
+   "anuncio": "Nombrar los nervios del cliente antes de una decisión (primera cita, cirugía, primera compra grande) y bajarlos: \"Es normal estar nerviosa antes de tu primera sesión. Por eso te explicamos todo antes de empezar.\"",
+   "familia": "Miedo",
+   "tipo": "emocion"
+  },
+  {
+   "id": "miedo",
+   "nombre": "Miedo",
+   "alias": [
+    "miedo",
+    "terror",
+    "panico",
+    "susto",
+    "asustado",
+    "asustada",
+    "temor",
+    "pavor",
+    "aterrado",
+    "aterrada",
+    "horror"
+   ],
+   "intro": "La alarma ante un peligro presente. A diferencia de los nervios, el miedo tiene un objeto.",
+   "cuerpo": [
+    "La sangre que se va de la cara.",
+    "Las piernas que no responden.",
+    "Un frío que sube por la nuca.",
+    "El vello de los brazos erizado.",
+    "La respiración que se detiene para escuchar."
+   ],
+   "gestos": [
+    "Quedarse inmóvil.",
+    "Retroceder sin darse cuenta.",
+    "Agarrarse del brazo de alguien.",
+    "Hablar en susurros.",
+    "Mirar la puerta una y otra vez."
+   ],
+   "metaforas": [
+    "Se le heló la sangre.",
+    "El silencio tenía dientes.",
+    "Sintió la noche respirarle en la nuca.",
+    "El miedo le apagó la voz como quien sopla una vela."
+   ],
+   "frases": [
+    "Se me pusieron los pelos de punta.",
+    "Me quedé de piedra.",
+    "Se me fue el alma a los pies.",
+    "Tenía el corazón en un puño."
+   ],
+   "literatura": [
+    {
+     "texto": "El miedo que tienes te hace, Sancho, que ni veas ni oigas a derechas; porque uno de los efectos del miedo es turbar los sentidos y hacer que las cosas no parezcan lo que son.",
+     "autor": "Miguel de Cervantes",
+     "obra": "Don Quijote de la Mancha, I.18 (1605)",
+     "original": ""
+    },
+    {
+     "texto": "Podría contarte una historia cuya palabra más leve te desgarraría el alma, helaría tu sangre joven, haría que tus ojos, como estrellas, saltaran de sus órbitas, y que cada cabello se te erizara como las púas del puerco espín.",
+     "autor": "William Shakespeare",
+     "obra": "Hamlet, I.5 (1603)",
+     "original": "I could a tale unfold whose lightest word would harrow up thy soul, freeze thy young blood… and each particular hair to stand on end, like quills upon the fretful porpentine."
+    },
+    {
+     "texto": "La emoción más antigua y más fuerte de la humanidad es el miedo, y el miedo más antiguo y más fuerte es el miedo a lo desconocido.",
+     "autor": "H. P. Lovecraft",
+     "obra": "El horror sobrenatural en la literatura (1927)",
+     "original": ""
+    },
+    {
+     "texto": "Es la primera vez en mi vida que lo veo asustado.",
+     "autor": "Luis (propia)",
+     "obra": "Jefferson (relato)",
+     "original": ""
+    }
+   ],
+   "anuncio": "El miedo vende prevención (techos, seguros, salud), pero úsalo como diagnóstico, no como amenaza: nombra el miedo y entrega de inmediato la salida.",
+   "familia": "Nervios",
+   "tipo": "emocion"
+  },
+  {
+   "id": "tristeza",
+   "nombre": "Tristeza",
+   "alias": [
+    "triste",
+    "tristeza",
+    "deprimido",
+    "deprimida",
+    "melancolia",
+    "melancolico",
+    "pena",
+    "desanimo",
+    "desanimado",
+    "bajon",
+    "abatido"
+   ],
+   "intro": "Un peso que vuelve lento todo. No duele en un punto: lo apaga todo un poco.",
+   "cuerpo": [
+    "Un nudo en la garganta que no sube ni baja.",
+    "Los párpados pesados.",
+    "El pecho hundido, como si faltara aire.",
+    "Un cansancio que no se quita durmiendo."
+   ],
+   "gestos": [
+    "Mirar por la ventana sin mirar nada.",
+    "Dejar el plato a medias.",
+    "Responder con monosílabos.",
+    "Sonreír tarde, cuando ya nadie mira."
+   ],
+   "metaforas": [
+    "Llevaba la tristeza puesta como un abrigo mojado.",
+    "La casa tenía el silencio de los domingos por la tarde.",
+    "Se le había ido el color a las cosas.",
+    "Le llovía por dentro."
+   ],
+   "frases": [
+    "Tengo el alma por el piso.",
+    "Ando como apagado.",
+    "Hoy todo me pesa.",
+    "No me encuentro."
+   ],
+   "literatura": [
+    {
+     "texto": "¡Qué fatigoso, rancio, insípido e inútil me parece todo el uso de este mundo!",
+     "autor": "William Shakespeare",
+     "obra": "Hamlet, I.2 (1603)",
+     "original": "How weary, stale, flat and unprofitable seem to me all the uses of this world!"
+    },
+    {
+     "texto": "Dichoso el árbol, que es apenas sensitivo, y más la piedra dura porque esa ya no siente.",
+     "autor": "Rubén Darío",
+     "obra": "Lo fatal (1905)",
+     "original": ""
+    },
+    {
+     "texto": "Hay golpes en la vida, tan fuertes… ¡Yo no sé!",
+     "autor": "César Vallejo",
+     "obra": "Los heraldos negros (1918)",
+     "original": ""
+    },
+    {
+     "texto": "La vela no la enciendo. No quiero ver nada, ni siquiera mis manos.",
+     "autor": "Luis (propia)",
+     "obra": "Jefferson (relato)",
+     "original": ""
+    }
+   ],
+   "anuncio": "En anuncios, la tristeza funciona como el \"antes\" de una historia (BAB): describirla con un detalle concreto y saltar rápido a la salida.",
+   "familia": "Soledad",
+   "tipo": "emocion"
+  },
+  {
+   "id": "enamoramiento",
+   "nombre": "Enamoramiento",
+   "alias": [
+    "enamorado",
+    "enamorada",
+    "enamoramiento",
+    "me gusta",
+    "flechazo",
+    "amor",
+    "ilusionado",
+    "ilusionada",
+    "mariposas",
+    "crush"
+   ],
+   "intro": "La atención entera puesta en una persona. Todo lo demás se vuelve fondo.",
+   "cuerpo": [
+    "Mariposas en el estómago.",
+    "Calor en las mejillas cuando aparece.",
+    "El pulso que se acelera al oír su nombre.",
+    "Insomnio sin cansancio."
+   ],
+   "gestos": [
+    "Releer los mensajes.",
+    "Sonreír solo frente al teléfono.",
+    "Arreglarse más de la cuenta \"por si acaso\".",
+    "Buscar excusas para pasar cerca."
+   ],
+   "metaforas": [
+    "Su nombre se le quedaba en la boca como un caramelo.",
+    "Era como si alguien hubiera encendido la luz de un cuarto que no sabía que tenía.",
+    "El mundo se reducía al tamaño de su sonrisa."
+   ],
+   "frases": [
+    "Me tiene en las nubes.",
+    "No me la saco de la cabeza.",
+    "Me tiembla todo cuando la veo.",
+    "Ando como tonto."
+   ],
+   "literatura": [
+    {
+     "texto": "En vano he luchado. No sirve de nada. Mis sentimientos no se dejan reprimir. Permítame decirle cuán ardientemente la admiro y la amo.",
+     "autor": "Jane Austen",
+     "obra": "Orgullo y prejuicio (1813)",
+     "original": "In vain have I struggled. It will not do. My feelings will not be repressed. You must allow me to tell you how ardently I admire and love you."
+    },
+    {
+     "texto": "Me gustas cuando callas porque estás como ausente, y me oyes desde lejos, y mi voz no te toca.",
+     "autor": "Pablo Neruda",
+     "obra": "Poema 15 (1924)",
+     "original": ""
+    },
+    {
+     "texto": "Por una mirada, un mundo; por una sonrisa, un cielo; por un beso… ¡yo no sé qué te diera por un beso!",
+     "autor": "Gustavo Adolfo Bécquer",
+     "obra": "Rima XXIII (1871)",
+     "original": ""
+    }
+   ],
+   "anuncio": "Para belleza, eventos y regalos: el cliente quiere sentirse así o provocar eso en otra persona.",
+   "familia": "Deseo",
+   "tipo": "emocion"
+  },
+  {
+   "id": "deseo",
+   "nombre": "Deseo",
+   "alias": [
+    "deseo",
+    "ganas",
+    "antojo",
+    "pasion",
+    "atraccion",
+    "tentacion",
+    "anhelo"
+   ],
+   "intro": "La tensión hacia algo que todavía no se tiene. Más hambre que amor.",
+   "cuerpo": [
+    "La boca que se hace agua.",
+    "Un calor que sube desde el estómago.",
+    "La respiración más corta.",
+    "La piel atenta a cualquier roce."
+   ],
+   "gestos": [
+    "Mirar de reojo.",
+    "Acercarse sin motivo.",
+    "Morderse el labio.",
+    "Volver a pasar por la vitrina."
+   ],
+   "metaforas": [
+    "Lo miraba como se mira el agua en el desierto.",
+    "Las ganas le caminaban por la piel.",
+    "Era un antojo con nombre propio."
+   ],
+   "frases": [
+    "Me muero de ganas.",
+    "Se me hace agua la boca.",
+    "No puedo dejar de pensar en eso.",
+    "Lo quiero ya."
+   ],
+   "literatura": [
+    {
+     "texto": "¡Oh, si él me besara con besos de su boca! Porque mejores son tus amores que el vino.",
+     "autor": "Cantar de los Cantares 1:2",
+     "obra": "Biblia, Reina-Valera 1909",
+     "original": ""
+    },
+    {
+     "texto": "Puedo resistir todo, excepto la tentación.",
+     "autor": "Oscar Wilde",
+     "obra": "El abanico de Lady Windermere (1892)",
+     "original": "I can resist everything except temptation."
+    },
+    {
+     "texto": "Quería aprenderme su cuerpo de memoria.",
+     "autor": "Luis (propia)",
+     "obra": "Diez días en casa (relato)",
+     "original": ""
+    }
+   ],
+   "anuncio": "Restaurantes, belleza, autos: describe el antojo con los sentidos (olor, textura, sonido) antes de mostrar el producto.",
+   "familia": "Enamoramiento",
+   "tipo": "emocion"
+  },
+  {
+   "id": "celos",
+   "nombre": "Celos",
+   "alias": [
+    "celos",
+    "celoso",
+    "celosa",
+    "envidia",
+    "envidioso",
+    "rival",
+    "inseguridad"
+   ],
+   "intro": "El miedo a perder lo que se ama, mezclado con rabia hacia quien podría quitarlo.",
+   "cuerpo": [
+    "Un ardor en el pecho.",
+    "La mandíbula apretada.",
+    "El estómago revuelto al ver una foto.",
+    "Calor en la cara."
+   ],
+   "gestos": [
+    "Revisar el teléfono ajeno.",
+    "Preguntar \"¿y ese quién es?\" como si nada.",
+    "Fingir indiferencia demasiado alto.",
+    "Contar los minutos de una demora."
+   ],
+   "metaforas": [
+    "Un monstruo verde que se alimenta de lo que imagina.",
+    "Cada risa ajena le sonaba a burla.",
+    "Los celos le inventaban historias completas con dos detalles."
+   ],
+   "frases": [
+    "Me hierve la sangre.",
+    "Me come por dentro.",
+    "No lo soporto.",
+    "Me muero de celos."
+   ],
+   "literatura": [
+    {
+     "texto": "¡Oh, cuidado, señor, con los celos! Son el monstruo de ojos verdes que se burla de la carne que lo alimenta.",
+     "autor": "William Shakespeare",
+     "obra": "Otelo, III.3 (1604)",
+     "original": "O, beware, my lord, of jealousy; it is the green-eyed monster which doth mock the meat it feeds on."
+    },
+    {
+     "texto": "Duro como el sepulcro el celo; sus brasas, brasas de fuego.",
+     "autor": "Cantar de los Cantares 8:6",
+     "obra": "Biblia, Reina-Valera 1909",
+     "original": ""
+    }
+   ],
+   "anuncio": "Con humor, la envidia sana vende: \"Tus amigas te van a preguntar dónde te lo hiciste\".",
+   "familia": "Ira",
+   "tipo": "emocion"
+  },
+  {
+   "id": "ira",
+   "nombre": "Ira",
+   "alias": [
+    "ira",
+    "rabia",
+    "enojo",
+    "enojado",
+    "enojada",
+    "furia",
+    "furioso",
+    "furiosa",
+    "molesto",
+    "molesta",
+    "bravo",
+    "brava",
+    "arrecho",
+    "indignacion",
+    "odio"
+   ],
+   "intro": "La energía para defenderse. Sube rápido, nubla el juicio y deja después vergüenza.",
+   "cuerpo": [
+    "La sangre que sube a la cara.",
+    "Las sienes latiendo.",
+    "Los puños cerrados sin querer.",
+    "Un temblor en la voz."
+   ],
+   "gestos": [
+    "Hablar entre dientes.",
+    "Cerrar la puerta más fuerte de lo necesario.",
+    "Caminar de un lado a otro.",
+    "Reírse con los labios apretados."
+   ],
+   "metaforas": [
+    "Se le subió el volcán a la garganta.",
+    "Hervía como una olla con la tapa puesta.",
+    "Las palabras le salían con espinas."
+   ],
+   "frases": [
+    "Estoy que echo humo.",
+    "Se me sale la piedra.",
+    "Me hierve la sangre.",
+    "Estoy que no me calienta ni el sol."
+   ],
+   "literatura": [
+    {
+     "texto": "La ira es una locura breve.",
+     "autor": "Horacio",
+     "obra": "Epístolas I.2",
+     "original": "Ira furor brevis est."
+    },
+    {
+     "texto": "Venceréis, pero no convenceréis.",
+     "autor": "Miguel de Unamuno",
+     "obra": "Discurso de Salamanca (1936)",
+     "original": ""
+    }
+   ],
+   "anuncio": "La indignación del cliente es combustible: \"¿Te molesta pagar cada verano por el mismo arreglo?\" Nombra la rabia y ponte de su lado.",
+   "familia": "Frustración",
+   "tipo": "emocion"
+  },
+  {
+   "id": "alegria",
+   "nombre": "Alegría",
+   "alias": [
+    "alegria",
+    "alegre",
+    "feliz",
+    "felicidad",
+    "contento",
+    "contenta",
+    "euforia",
+    "emocionado",
+    "emocionada",
+    "dicha",
+    "gozo"
+   ],
+   "intro": "La energía que sobra. El cuerpo se aligera y quiere compartirlo.",
+   "cuerpo": [
+    "Ligereza en el pecho.",
+    "Ganas de saltar.",
+    "Una risa que se escapa sola.",
+    "Los ojos que brillan."
+   ],
+   "gestos": [
+    "Abrazar a quien esté cerca.",
+    "Cantar en el carro.",
+    "Contarlo a todo el mundo.",
+    "Bailar sin música."
+   ],
+   "metaforas": [
+    "Le cabía el sol en el pecho.",
+    "Caminaba dos centímetros por encima del piso.",
+    "La risa le salía a borbotones, como agua de una manguera."
+   ],
+   "frases": [
+    "No quepo de la felicidad.",
+    "Estoy que reviento de alegría.",
+    "Ando en las nubes.",
+    "Me siento como niño en Navidad."
+   ],
+   "literatura": [
+    {
+     "texto": "¡Estoy ligero como una pluma, feliz como un ángel, alegre como un colegial, mareado como un borracho!",
+     "autor": "Charles Dickens",
+     "obra": "Cuento de Navidad (1843)",
+     "original": "I am as light as a feather, I am as happy as an angel, I am as merry as a schoolboy. I am as giddy as a drunken man."
+    },
+    {
+     "texto": "Juventud, divino tesoro, ¡ya te vas para no volver!",
+     "autor": "Rubén Darío",
+     "obra": "Canción de otoño en primavera (1905)",
+     "original": ""
+    },
+    {
+     "texto": "Recibí la noticia con la misma alegría de un niño al que le dicen que mañana no hay clases.",
+     "autor": "Luis (propia)",
+     "obra": "The Big Easy (relato)",
+     "original": ""
+    }
+   ],
+   "anuncio": "El \"después\" de un anuncio: la clienta saliendo del salón, la familia en la casa fresca. Describe el cuerpo feliz, no el adjetivo.",
+   "familia": "Alivio",
+   "tipo": "emocion"
+  },
+  {
+   "id": "soledad",
+   "nombre": "Soledad",
+   "alias": [
+    "soledad",
+    "solo",
+    "sola",
+    "aislado",
+    "aislada",
+    "abandonado",
+    "abandonada",
+    "vacio",
+    "extranar",
+    "extrano"
+   ],
+   "intro": "La falta de alguien con quien compartir el mundo. Puede doler o puede ser refugio.",
+   "cuerpo": [
+    "Un hueco en el pecho.",
+    "El silencio que se oye.",
+    "Frío en las manos al llegar a casa."
+   ],
+   "gestos": [
+    "Dejar la televisión prendida para tener ruido.",
+    "Cocinar para uno.",
+    "Hablar solo.",
+    "Revisar si alguien escribió."
+   ],
+   "metaforas": [
+    "La casa le quedaba grande.",
+    "El silencio ocupaba la otra silla.",
+    "Era una isla con wifi."
+   ],
+   "frases": [
+    "Me siento solo aunque esté rodeado de gente.",
+    "No tengo con quién hablar.",
+    "La casa se siente vacía."
+   ],
+   "literatura": [
+    {
+     "texto": "¡Dios mío, qué solos se quedan los muertos!",
+     "autor": "Gustavo Adolfo Bécquer",
+     "obra": "Rima LXXIII (1871)",
+     "original": ""
+    },
+    {
+     "texto": "Nunca encontré un compañero tan buena compañía como la soledad.",
+     "autor": "Henry David Thoreau",
+     "obra": "Walden (1854)",
+     "original": "I never found the companion that was so companionable as solitude."
+    },
+    {
+     "texto": "Me estaba diciendo que se sentía solo y yo esperaba que se le pasara.",
+     "autor": "Luis (propia)",
+     "obra": "The Big Easy (relato)",
+     "original": ""
+    }
+   ],
+   "anuncio": "Para servicios de compañía, comunidad o autocuidado: la soledad como refugio (\"una hora solo para ti\") o como dolor que se acompaña.",
+   "familia": "Tristeza",
+   "tipo": "emocion"
+  },
+  {
+   "id": "nostalgia",
+   "nombre": "Nostalgia",
+   "alias": [
+    "nostalgia",
+    "añoranza",
+    "recuerdo",
+    "recuerdos",
+    "pasado",
+    "extranar",
+    "melancolia",
+    "saudade",
+    "infancia"
+   ],
+   "intro": "El dolor dulce de lo que fue. No se quiere volver: se quiere volver a sentirlo.",
+   "cuerpo": [
+    "Un nudo en la garganta con sonrisa.",
+    "Un olor que trae una tarde entera.",
+    "Ganas de llorar sin tristeza."
+   ],
+   "gestos": [
+    "Ver fotos viejas.",
+    "Poner la canción de esa época.",
+    "Cocinar la receta de la abuela.",
+    "Decir \"en mis tiempos\"."
+   ],
+   "metaforas": [
+    "El olor del café le devolvió la cocina de su madre.",
+    "Aquella calle seguía viva solo en su memoria.",
+    "Volvía a esos años como quien entra a un cuarto con la luz apagada."
+   ],
+   "frases": [
+    "Qué tiempos aquellos.",
+    "Daría lo que fuera por volver a esa tarde.",
+    "Esto me sabe a casa."
+   ],
+   "literatura": [
+    {
+     "texto": "Cómo, a nuestro parecer, cualquiera tiempo pasado fue mejor.",
+     "autor": "Jorge Manrique",
+     "obra": "Coplas por la muerte de su padre (1476)",
+     "original": ""
+    },
+    {
+     "texto": "Volverán las oscuras golondrinas… pero aquellas que aprendieron nuestros nombres, ésas… ¡no volverán!",
+     "autor": "Gustavo Adolfo Bécquer",
+     "obra": "Rima LIII (1871)",
+     "original": ""
+    }
+   ],
+   "anuncio": "Muy poderosa en público latino migrante: el sabor de casa (restaurantes), la familia lejos, las raíces.",
+   "familia": "Tristeza",
+   "tipo": "emocion"
+  },
+  {
+   "id": "cansancio",
+   "nombre": "Cansancio",
+   "alias": [
+    "cansado",
+    "cansada",
+    "cansancio",
+    "agotado",
+    "agotada",
+    "agotamiento",
+    "burnout",
+    "harto",
+    "harta",
+    "fatiga",
+    "exhausto",
+    "quemado"
+   ],
+   "intro": "El cuerpo o el alma sin reservas. Hasta lo que gusta pesa.",
+   "cuerpo": [
+    "Los ojos que arden.",
+    "La espalda hecha nudos.",
+    "Las piernas de plomo.",
+    "Bostezos que no terminan."
+   ],
+   "gestos": [
+    "Quedarse dormido en el sofá con la ropa puesta.",
+    "Dejar los mensajes en visto.",
+    "Cancelar planes con alivio.",
+    "Frotarse los ojos."
+   ],
+   "metaforas": [
+    "Tenía el cuerpo hecho de arena mojada.",
+    "El día le pasó por encima como un camión.",
+    "Le quedaba batería para lo justo."
+   ],
+   "frases": [
+    "No puedo más.",
+    "Estoy molido.",
+    "Estoy en las últimas.",
+    "Me pasó un tren por encima."
+   ],
+   "literatura": [
+    {
+     "texto": "Vanidad de vanidades, todo es vanidad. ¿Qué provecho tiene el hombre de todo su trabajo con que se afana debajo del sol?",
+     "autor": "Eclesiastés 1:2-3",
+     "obra": "Biblia, Reina-Valera 1909",
+     "original": ""
+    },
+    {
+     "texto": "¡Qué fatigoso, rancio, insípido e inútil me parece todo el uso de este mundo!",
+     "autor": "William Shakespeare",
+     "obra": "Hamlet, I.2 (1603)",
+     "original": ""
+    },
+    {
+     "texto": "Traía el sueño acumulado a sacos. Ya podía quedarme dormido hasta con alguien hablándome al oído.",
+     "autor": "Luis (propia)",
+     "obra": "Diez días en casa (relato)",
+     "original": ""
+    }
+   ],
+   "anuncio": "Spa, masajes, automatización y CRM: \"¿Llegas al viernes sin batería?\" El cansancio es el dolor; el servicio, el descanso.",
+   "familia": "Frustración",
+   "tipo": "emocion"
+  },
+  {
+   "id": "esperanza",
+   "nombre": "Esperanza",
+   "alias": [
+    "esperanza",
+    "ilusion",
+    "fe",
+    "optimismo",
+    "optimista",
+    "esperar",
+    "confiar"
+   ],
+   "intro": "La certeza pequeña de que algo bueno todavía puede pasar.",
+   "cuerpo": [
+    "Un calor tibio en el pecho.",
+    "Respirar hondo por primera vez en días.",
+    "Ganas de levantarse temprano."
+   ],
+   "gestos": [
+    "Mirar el horizonte.",
+    "Hacer planes en voz alta.",
+    "Guardar algo \"para cuando\"."
+   ],
+   "metaforas": [
+    "Una ventana abierta en un cuarto cerrado.",
+    "Una lucecita al fondo del pasillo.",
+    "Las primeras flores después del invierno."
+   ],
+   "frases": [
+    "Todavía estamos a tiempo.",
+    "Esto se va a componer.",
+    "Después de la tormenta sale el sol."
+   ],
+   "literatura": [
+    {
+     "texto": "La esperanza es esa cosa con plumas que se posa en el alma y canta la melodía sin palabras, y no se detiene nunca.",
+     "autor": "Emily Dickinson",
+     "obra": "\"Hope\" is the thing with feathers (1891)",
+     "original": "\"Hope\" is the thing with feathers – that perches in the soul – and sings the tune without the words – and never stops – at all –"
+    },
+    {
+     "texto": "Habiendo durado mucho el mal, el bien ya está cerca.",
+     "autor": "Miguel de Cervantes",
+     "obra": "Don Quijote de la Mancha (1605)",
+     "original": ""
+    },
+    {
+     "texto": "La palabra libre se queda en el aire entre los dos, y no me atrevo a tocarla.",
+     "autor": "Luis (propia)",
+     "obra": "Jefferson (relato)",
+     "original": ""
+    }
+   ],
+   "anuncio": "El cierre de casi todo anuncio: después de nombrar el problema, la esperanza concreta (\"en 3 semanas te vas a ver así\").",
+   "familia": "Alivio",
+   "tipo": "emocion"
+  },
+  {
+   "id": "verguenza",
+   "nombre": "Vergüenza",
+   "alias": [
+    "verguenza",
+    "pena",
+    "apenado",
+    "apenada",
+    "avergonzado",
+    "avergonzada",
+    "timido",
+    "timida",
+    "bochorno",
+    "complejo",
+    "inseguro",
+    "insegura"
+   ],
+   "intro": "Sentirse visto en lo que uno quería esconder.",
+   "cuerpo": [
+    "La cara que arde.",
+    "Ganas de que se abra el suelo.",
+    "Un calor que baja por el cuello.",
+    "La voz que se achica."
+   ],
+   "gestos": [
+    "Bajar la mirada.",
+    "Taparse la cara o la boca al reír.",
+    "Esconderse en fotos.",
+    "Usar ropa que tape."
+   ],
+   "metaforas": [
+    "Quería volverse invisible.",
+    "Se le encendió la cara como un semáforo.",
+    "Cada mirada le pesaba como una mano en el hombro."
+   ],
+   "frases": [
+    "Me muero de la pena.",
+    "Quería que me tragara la tierra.",
+    "Me dio un bochorno terrible.",
+    "Ya ni me tomo fotos."
+   ],
+   "literatura": [
+    {
+     "texto": "Y fueron abiertos los ojos de entrambos, y conocieron que estaban desnudos.",
+     "autor": "Génesis 3:7",
+     "obra": "Biblia, Reina-Valera 1909",
+     "original": ""
+    }
+   ],
+   "anuncio": "Estética, salón, odontología: la clienta que \"ya no se toma fotos\" o \"se tapa la sonrisa\". Nombrarla con delicadeza, nunca burlarse.",
+   "familia": "Culpa",
+   "tipo": "emocion"
+  },
+  {
+   "id": "culpa",
+   "nombre": "Culpa",
+   "alias": [
+    "culpa",
+    "culpable",
+    "arrepentido",
+    "arrepentida",
+    "remordimiento",
+    "arrepentimiento"
+   ],
+   "intro": "La vergüenza que mira hacia atrás: lo que hice o lo que no hice.",
+   "cuerpo": [
+    "Un peso en el estómago que no se va.",
+    "Insomnio que repite la escena.",
+    "No poder sostener la mirada."
+   ],
+   "gestos": [
+    "Pedir perdón de más.",
+    "Evitar a la persona.",
+    "Compensar con regalos.",
+    "Repasar lo que pudo ser distinto."
+   ],
+   "metaforas": [
+    "Llevaba la culpa como una piedra en el zapato.",
+    "La conciencia le hablaba de madrugada.",
+    "Ni todo el mar lavaría esa mancha."
+   ],
+   "frases": [
+    "No me lo perdono.",
+    "Me carcome la conciencia.",
+    "Debí hacerlo antes."
+   ],
+   "literatura": [
+    {
+     "texto": "¿Lavará todo el océano del gran Neptuno esta sangre de mi mano? No; más bien esta mano mía teñirá de rojo los mares infinitos.",
+     "autor": "William Shakespeare",
+     "obra": "Macbeth, II.2 (1606)",
+     "original": "Will all great Neptune's ocean wash this blood clean from my hand? No, this my hand will rather the multitudinous seas incarnadine."
+    },
+    {
+     "texto": "¡Fuera, mancha maldita! ¡Fuera, digo!",
+     "autor": "William Shakespeare",
+     "obra": "Macbeth, V.1 (1606)",
+     "original": "Out, damned spot! out, I say!"
+    },
+    {
+     "texto": "Lo del vuelo era verdad. Hasta me salió fácil escribirlo.",
+     "autor": "Luis (propia)",
+     "obra": "Diez días en casa (relato)",
+     "original": ""
+    }
+   ],
+   "anuncio": "Con tacto: la culpa de \"debí revisarlo antes\" (techos, salud, seguros). Quita la culpa al cliente: \"No es tu culpa, nadie te lo dijo\".",
+   "familia": "Vergüenza",
+   "tipo": "emocion"
+  },
+  {
+   "id": "duelo",
+   "nombre": "Duelo",
+   "alias": [
+    "duelo",
+    "perdida",
+    "luto",
+    "despedida",
+    "murio",
+    "fallecio",
+    "extrano",
+    "ausencia",
+    "condolencias",
+    "pesame"
+   ],
+   "intro": "El amor que se queda sin a quién dárselo.",
+   "cuerpo": [
+    "Un vacío físico en el pecho.",
+    "Olvidar comer.",
+    "Despertar y recordar de golpe.",
+    "El llanto que llega sin aviso."
+   ],
+   "gestos": [
+    "Guardar su ropa sin lavarla.",
+    "Marcar su número por costumbre.",
+    "Poner un plato de más.",
+    "Hablarle en voz baja."
+   ],
+   "metaforas": [
+    "La casa conservaba su forma, como un abrigo sin cuerpo.",
+    "El tiempo se partió en un antes y un después.",
+    "Su ausencia ocupaba más lugar que su presencia."
+   ],
+   "frases": [
+    "No hay palabras.",
+    "Lo llevo conmigo.",
+    "Se fue, pero no se ha ido.",
+    "Me hace falta todos los días."
+   ],
+   "literatura": [
+    {
+     "texto": "Es mejor haber amado y perdido que no haber amado nunca.",
+     "autor": "Alfred Tennyson",
+     "obra": "In Memoriam A. H. H. (1850)",
+     "original": "'Tis better to have loved and lost than never to have loved at all."
+    },
+    {
+     "texto": "Vuestra alegría es vuestra tristeza sin máscara.",
+     "autor": "Khalil Gibran",
+     "obra": "El profeta (1923)",
+     "original": "Your joy is your sorrow unmasked."
+    },
+    {
+     "texto": "No diré: no lloréis, pues no todas las lágrimas son amargas.",
+     "autor": "J. R. R. Tolkien",
+     "obra": "El retorno del rey",
+     "original": ""
+    },
+    {
+     "texto": "Volví a leer la conversación. Después busqué mis mensajes sin respuesta. Seguían allí. Ahora sabía que no iba a contestarlos.",
+     "autor": "Luis (propia)",
+     "obra": "The Big Easy (relato)",
+     "original": ""
+    }
+   ],
+   "anuncio": "Solo para seguros de vida y legado, con muchísimo respeto: hablar de cuidar a los que se quedan, nunca del miedo a morir.",
+   "familia": "Tristeza",
+   "tipo": "emocion"
+  },
+  {
+   "id": "orgullo",
+   "nombre": "Orgullo",
+   "alias": [
+    "orgullo",
+    "orgulloso",
+    "orgullosa",
+    "logro",
+    "satisfaccion",
+    "satisfecho",
+    "satisfecha",
+    "exito",
+    "triunfo"
+   ],
+   "intro": "La alegría de haberlo logrado uno mismo.",
+   "cuerpo": [
+    "El pecho que se infla.",
+    "La espalda derecha.",
+    "Una sonrisa que no se puede borrar."
+   ],
+   "gestos": [
+    "Mostrar el resultado a todos.",
+    "Tomarle foto.",
+    "Contar la historia desde el principio.",
+    "Pasar la mano por lo construido."
+   ],
+   "metaforas": [
+    "Caminaba como quien estrena zapatos.",
+    "Miraba su casa como un pintor mira su cuadro.",
+    "Le brillaba el nombre."
+   ],
+   "frases": [
+    "Me lo gané.",
+    "Lo hice yo.",
+    "Valió la pena cada esfuerzo.",
+    "No me lo cree nadie."
+   ],
+   "literatura": [
+    {
+     "texto": "Porque veo al final de mi rudo camino que yo fui el arquitecto de mi propio destino.",
+     "autor": "Amado Nervo",
+     "obra": "En paz (1915)",
+     "original": ""
+    },
+    {
+     "texto": "Llegué, vi, vencí.",
+     "autor": "Julio César",
+     "obra": "según Plutarco",
+     "original": "Veni, vidi, vici."
+    }
+   ],
+   "anuncio": "El \"después\" de remodelaciones, casas, autos y negocios: el orgullo de mostrarlo.",
+   "familia": "Alegría",
+   "tipo": "emocion"
+  },
+  {
+   "id": "asombro",
+   "nombre": "Asombro",
+   "alias": [
+    "asombro",
+    "sorpresa",
+    "sorprendido",
+    "sorprendida",
+    "impresionado",
+    "impresionada",
+    "maravilla",
+    "wow",
+    "boquiabierto",
+    "impacto"
+   ],
+   "intro": "Cuando la realidad supera lo que uno esperaba.",
+   "cuerpo": [
+    "Se corta la respiración.",
+    "Se abren los ojos.",
+    "Un escalofrío agradable."
+   ],
+   "gestos": [
+    "Quedarse con la boca abierta.",
+    "Llevarse la mano al pecho.",
+    "Decir \"no puede ser\" y acercarse."
+   ],
+   "metaforas": [
+    "Se quedó mirando como quien descubre un planeta.",
+    "Las palabras se le quedaron en el camino."
+   ],
+   "frases": [
+    "¡No lo puedo creer!",
+    "Me quedé sin palabras.",
+    "Me dejó loco.",
+    "Quedé con la boca abierta."
+   ],
+   "literatura": [
+    {
+     "texto": "Entonces me sentí como un observador de los cielos cuando un nuevo planeta entra nadando en su mirada.",
+     "autor": "John Keats",
+     "obra": "Al abrir por primera vez el Homero de Chapman (1816)",
+     "original": "Then felt I like some watcher of the skies when a new planet swims into his ken."
+    },
+    {
+     "texto": "Yo las miraba como si alguien hubiera soltado en el barrio a los animales de las películas americanas.",
+     "autor": "Luis (propia)",
+     "obra": "The Big Easy (relato)",
+     "original": ""
+    }
+   ],
+   "anuncio": "Ganchos de antes/después y revelaciones: muestra la reacción de quien ve el resultado.",
+   "familia": "Alegría",
+   "tipo": "emocion"
+  },
+  {
+   "id": "alivio",
+   "nombre": "Alivio",
+   "alias": [
+    "alivio",
+    "aliviado",
+    "aliviada",
+    "tranquilidad",
+    "tranquilo",
+    "tranquila",
+    "calma",
+    "paz",
+    "relajado",
+    "relajada",
+    "descanso"
+   ],
+   "intro": "El cuerpo cuando por fin suelta lo que venía cargando.",
+   "cuerpo": [
+    "Soltar el aire que no sabía que retenía.",
+    "Los hombros que bajan.",
+    "Las piernas flojas.",
+    "Ganas de dormir."
+   ],
+   "gestos": [
+    "Sentarse de golpe.",
+    "Reírse sin motivo.",
+    "Cerrar los ojos un segundo.",
+    "Llamar a alguien para contarlo."
+   ],
+   "metaforas": [
+    "Fue como quitarse una mochila de piedras.",
+    "Por fin dejó de llover dentro de la casa.",
+    "El silencio se volvió suave."
+   ],
+   "frases": [
+    "¡Por fin!",
+    "Me quitaron un peso de encima.",
+    "Ahora sí duermo tranquilo.",
+    "Volvió el alma al cuerpo."
+   ],
+   "literatura": [
+    {
+     "texto": "Nada te turbe, nada te espante, todo se pasa.",
+     "autor": "Santa Teresa de Jesús",
+     "obra": "Nada te turbe",
+     "original": ""
+    },
+    {
+     "texto": "Sábete, Sancho, que todas estas borrascas que nos suceden son señales de que presto ha de serenar el tiempo.",
+     "autor": "Miguel de Cervantes",
+     "obra": "Don Quijote de la Mancha (1605)",
+     "original": ""
+    },
+    {
+     "texto": "Las uñas se me aflojan en las palmas. Me doy cuenta de que estaba sin respirar.",
+     "autor": "Luis (propia)",
+     "obra": "Jefferson (relato)",
+     "original": ""
+    }
+   ],
+   "anuncio": "El beneficio emocional más fuerte de los servicios (techos, AC, seguros, contadores): \"Por fin duermes tranquilo cuando llueve\".",
+   "familia": "Esperanza",
+   "tipo": "emocion"
+  },
+  {
+   "id": "frustracion",
+   "nombre": "Frustración",
+   "alias": [
+    "frustracion",
+    "frustrado",
+    "frustrada",
+    "impotencia",
+    "estancado",
+    "estancada",
+    "atascado",
+    "bloqueado",
+    "desesperado",
+    "desesperacion"
+   ],
+   "intro": "Hacer todo y que no funcione. Rabia sin a quién dirigirla.",
+   "cuerpo": [
+    "Tensión en el cuello y la mandíbula.",
+    "Ganas de gritar en una almohada.",
+    "Calor en la cara."
+   ],
+   "gestos": [
+    "Resoplar.",
+    "Pasarse las manos por el pelo.",
+    "Volver a intentar lo mismo, más fuerte.",
+    "Tirar el lápiz."
+   ],
+   "metaforas": [
+    "Empujaba una puerta que decía \"jale\".",
+    "Corría en una caminadora: mucho esfuerzo, ningún avance.",
+    "Echaba agua en un balde roto."
+   ],
+   "frases": [
+    "Ya probé de todo.",
+    "No sé qué más hacer.",
+    "Siento que no avanzo.",
+    "Esto me tiene harto."
+   ],
+   "literatura": [
+    {
+     "texto": "La mayoría de los hombres lleva una vida de silenciosa desesperación.",
+     "autor": "Henry David Thoreau",
+     "obra": "Walden (1854)",
+     "original": "The mass of men lead lives of quiet desperation."
+    }
+   ],
+   "anuncio": "Marketing, dietas, tratamientos: \"¿Ya probaste de todo y nada funciona?\" El clásico gancho de frustración antes de presentar el método.",
+   "familia": "Ira",
+   "tipo": "emocion"
+  },
+  {
+   "id": "confianza",
+   "nombre": "Confianza",
+   "alias": [
+    "confianza",
+    "seguro",
+    "segura",
+    "seguridad",
+    "autoestima",
+    "empoderado",
+    "empoderada",
+    "valiente",
+    "valor",
+    "coraje",
+    "determinacion"
+   ],
+   "intro": "Sentirse capaz. La espalda derecha antes de la decisión.",
+   "cuerpo": [
+    "Respiración lenta y profunda.",
+    "Los pies firmes en el piso.",
+    "La mirada que no se esquiva."
+   ],
+   "gestos": [
+    "Mirar a los ojos.",
+    "Hablar despacio.",
+    "Dar la mano con firmeza.",
+    "Entrar a un lugar sin pedir permiso con la mirada."
+   ],
+   "metaforas": [
+    "Caminaba como si el piso le debiera algo.",
+    "Se puso la seguridad como un traje a la medida.",
+    "Ya no le tenía miedo al espejo."
+   ],
+   "frases": [
+    "Ahora sí me siento yo.",
+    "Me siento capaz de todo.",
+    "Nadie me para.",
+    "Voy con todo."
+   ],
+   "literatura": [
+    {
+     "texto": "La suerte está echada.",
+     "autor": "Julio César",
+     "obra": "según Suetonio (49 a. C.)",
+     "original": "Alea iacta est."
+    },
+    {
+     "texto": "No temas a la grandeza: algunos nacen grandes, otros alcanzan la grandeza y a otros la grandeza les cae encima.",
+     "autor": "William Shakespeare",
+     "obra": "Noche de reyes (1602)",
+     "original": ""
+    }
+   ],
+   "anuncio": "El resultado emocional de belleza y estética: \"No es el pelo, es cómo vas a entrar a la reunión\".",
+   "familia": "Orgullo",
+   "tipo": "emocion"
+  },
+  {
+   "id": "frio",
+   "nombre": "Frío",
+   "alias": [
+    "frio",
+    "fria",
+    "helado",
+    "helada",
+    "invierno",
+    "congelado",
+    "escarcha",
+    "casa fria",
+    "la fria casa",
+    "gelido"
+   ],
+   "intro": "El frío de afuera y el de adentro. En literatura casi nunca es solo temperatura: es soledad, abandono o distancia.",
+   "cuerpo": [
+    "Los dedos que no responden.",
+    "El aliento que se ve.",
+    "Un frío que se mete en los huesos.",
+    "Los pies que no se calientan ni con medias."
+   ],
+   "gestos": [
+    "Una taza que ya nadie calienta.",
+    "Cortinas cerradas a mediodía.",
+    "La chimenea apagada.",
+    "Una cobija doblada sobre una silla.",
+    "Ventanas empañadas."
+   ],
+   "metaforas": [
+    "Un frío con dientes.",
+    "La casa tenía el frío de las iglesias vacías.",
+    "El invierno se había quedado a vivir en la cocina.",
+    "Un silencio helado entre los dos."
+   ],
+   "frases": [
+    "Hace un frío que pela.",
+    "Estoy congelado.",
+    "Esta casa es una nevera.",
+    "Hace un frío de perros."
+   ],
+   "literatura": [
+    {
+     "texto": "¡Ah, qué frío tan amargo hacía! El búho, con todas sus plumas, tenía frío.",
+     "autor": "John Keats",
+     "obra": "La víspera de Santa Inés (1820)",
+     "original": "Ah, bitter chill it was! The owl, for all his feathers, was a-cold."
+    },
+    {
+     "texto": "El frío que llevaba dentro le helaba las viejas facciones, le afilaba la nariz puntiaguda, le arrugaba las mejillas y le entumecía el andar.",
+     "autor": "Charles Dickens",
+     "obra": "Cuento de Navidad (1843)",
+     "original": "The cold within him froze his old features, nipped his pointed nose, shrivelled his cheek, stiffened his gait."
+    },
+    {
+     "texto": "—Tu madre sigue en Monticello. Ya no es joven. Allá los inviernos son largos.",
+     "autor": "Luis (propia)",
+     "obra": "Jefferson (relato)",
+     "original": ""
+    }
+   ],
+   "anuncio": "Ventanas, aislamiento, calefacción: el frío como dolor físico (\"pies helados en tu propia sala\") o emocional (\"una casa que no se siente hogar\").",
+   "familia": "",
+   "tipo": "ambiente",
+   "nota": "\"La casa fría\" vs. \"la fría casa\". Después del sustantivo, el adjetivo informa y distingue: es esa casa, la que está fría (dato). Antes del sustantivo se vuelve epíteto: la frialdad pasa a ser su esencia, se siente como atmósfera o emoción, y la frase se vuelve más literaria y lenta. \"Entró a la casa fría\" cuenta un hecho; \"Entró a la fría casa\" cuenta un estado de ánimo. Úsalo en relatos y cartas; en anuncios, casi siempre después (\"tu casa fría\"), que suena natural."
+  },
+  {
+   "id": "calor",
+   "nombre": "Calor",
+   "alias": [
+    "calor",
+    "caliente",
+    "verano",
+    "bochorno",
+    "sofocante",
+    "sudor",
+    "ola de calor",
+    "agosto"
+   ],
+   "intro": "El calor que agota, que vuelve lento y que pone de mal humor.",
+   "cuerpo": [
+    "La ropa pegada a la espalda.",
+    "El aire espeso, como respirar sopa.",
+    "Gotas de sudor que bajan por la nuca.",
+    "El cansancio desde temprano."
+   ],
+   "gestos": [
+    "El ventilador que solo mueve aire caliente.",
+    "El volante que quema.",
+    "El hielo derretido en el vaso.",
+    "Las cortinas cerradas contra el sol.",
+    "Niños que no pueden dormir."
+   ],
+   "metaforas": [
+    "El sol pesaba como una mano en la cabeza.",
+    "La casa era un horno con muebles.",
+    "El aire no se movía, como si también tuviera calor."
+   ],
+   "frases": [
+    "Me estoy derritiendo.",
+    "Hace un calor infernal.",
+    "Esto es un horno.",
+    "No se aguanta."
+   ],
+   "literatura": [
+    {
+     "texto": "Con estos días calurosos, la sangre loca se agita.",
+     "autor": "William Shakespeare",
+     "obra": "Romeo y Julieta, III.1 (1597)",
+     "original": "For now, these hot days, is the mad blood stirring."
+    }
+   ],
+   "anuncio": "Aire acondicionado: describe la noche sin dormir y los niños sudando, no los grados.",
+   "familia": "",
+   "tipo": "ambiente"
+  },
+  {
+   "id": "lluvia",
+   "nombre": "Lluvia y tormenta",
+   "alias": [
+    "lluvia",
+    "llueve",
+    "tormenta",
+    "aguacero",
+    "huracan",
+    "temporal",
+    "gotera",
+    "goteras",
+    "granizo",
+    "inundacion",
+    "diluvio"
+   ],
+   "intro": "La lluvia como paisaje (melancolía) o como amenaza (tormenta). En techos y seguros es el antagonista.",
+   "cuerpo": [
+    "El olor a tierra mojada.",
+    "El golpeteo en el techo.",
+    "La humedad en los huesos.",
+    "Los truenos que se sienten en el pecho."
+   ],
+   "gestos": [
+    "El balde debajo de la gotera.",
+    "La mancha que crece en el techo de la sala.",
+    "Toallas en el piso.",
+    "Ramas golpeando la ventana.",
+    "El ruido de la gota cayendo cada tres segundos."
+   ],
+   "metaforas": [
+    "La lluvia tocaba el techo como quien pide entrar.",
+    "El cielo se vino abajo.",
+    "Cada gota era un reloj contando lo que costaría arreglarlo."
+   ],
+   "frases": [
+    "Está cayendo un palo de agua.",
+    "Llueve a cántaros.",
+    "Se cae el cielo.",
+    "Está diluviando."
+   ],
+   "literatura": [
+    {
+     "texto": "Llueve en mi corazón como llueve sobre la ciudad.",
+     "autor": "Paul Verlaine",
+     "obra": "Romanzas sin palabras (1874)",
+     "original": "Il pleure dans mon cœur comme il pleut sur la ville."
+    },
+    {
+     "texto": "En cada vida ha de caer algo de lluvia; algunos días han de ser oscuros y tristes.",
+     "autor": "Henry W. Longfellow",
+     "obra": "El día lluvioso (1842)",
+     "original": "Into each life some rain must fall, some days must be dark and dreary."
+    },
+    {
+     "texto": "Y descendió lluvia, y vinieron ríos, y soplaron vientos, y combatieron aquella casa; y no cayó.",
+     "autor": "Mateo 7:25",
+     "obra": "Biblia, Reina-Valera 1909",
+     "original": ""
+    }
+   ],
+   "anuncio": "Techos, ventanas, seguros: el sonido de la gota en el balde a las 3 de la mañana vale más que cualquier dato técnico.",
+   "familia": "",
+   "tipo": "ambiente"
+  },
+  {
+   "id": "silencio",
+   "nombre": "Silencio",
+   "alias": [
+    "silencio",
+    "callado",
+    "callada",
+    "quietud",
+    "mudo",
+    "muda",
+    "sin ruido",
+    "paz"
+   ],
+   "intro": "El silencio puede ser paz o puede ser ausencia. Depende de quién falta.",
+   "cuerpo": [
+    "Oír el propio pulso.",
+    "Un zumbido en los oídos.",
+    "La respiración que se vuelve ruidosa."
+   ],
+   "gestos": [
+    "El tic-tac del reloj.",
+    "La nevera que se prende.",
+    "Un perro lejano.",
+    "El teléfono que no suena."
+   ],
+   "metaforas": [
+    "Un silencio que se podía cortar con cuchillo.",
+    "La casa contenía la respiración.",
+    "El silencio se sentó a la mesa."
+   ],
+   "frases": [
+    "No se oye ni una mosca.",
+    "Un silencio de muerte.",
+    "Por fin, silencio."
+   ],
+   "literatura": [
+    {
+     "texto": "El silencio eterno de estos espacios infinitos me espanta.",
+     "autor": "Blaise Pascal",
+     "obra": "Pensamientos (1670)",
+     "original": "Le silence éternel de ces espaces infinis m'effraie."
+    },
+    {
+     "texto": "Del salón en el ángulo oscuro, de su dueño tal vez olvidada, silenciosa y cubierta de polvo, veíase el arpa.",
+     "autor": "Gustavo Adolfo Bécquer",
+     "obra": "Rima VII (1871)",
+     "original": ""
+    },
+    {
+     "texto": "Oigo la silla arrastrarse. Oigo el vino caer en la copa. Después, nada.",
+     "autor": "Luis (propia)",
+     "obra": "Jefferson (relato)",
+     "original": ""
+    }
+   ],
+   "anuncio": "Ventanas con aislamiento acústico (\"el silencio que compraste\") o spa (\"una hora de silencio\").",
+   "familia": "",
+   "tipo": "ambiente"
+  },
+  {
+   "id": "noche",
+   "nombre": "Noche",
+   "alias": [
+    "noche",
+    "madrugada",
+    "oscuridad",
+    "oscuro",
+    "insomnio",
+    "medianoche",
+    "3 am"
+   ],
+   "intro": "La hora en que los problemas pesan el doble.",
+   "cuerpo": [
+    "Los ojos abiertos en la oscuridad.",
+    "El cuerpo cansado y la mente despierta.",
+    "Cada ruido amplificado."
+   ],
+   "gestos": [
+    "La luz del celular en la cara.",
+    "El reloj marcando las 3:17.",
+    "Las sombras de los muebles.",
+    "Un carro que pasa a lo lejos."
+   ],
+   "metaforas": [
+    "La noche se le metió por la ventana.",
+    "La madrugada le hacía preguntas que el día no se atrevía.",
+    "Una oscuridad espesa como tinta."
+   ],
+   "frases": [
+    "No pegué un ojo.",
+    "Pasé la noche en vela.",
+    "Las 3 de la mañana y yo pensando."
+   ],
+   "literatura": [
+    {
+     "texto": "En una noche oscura, con ansias, en amores inflamada, ¡oh dichosa ventura!, salí sin ser notada, estando ya mi casa sosegada.",
+     "autor": "San Juan de la Cruz",
+     "obra": "Noche oscura (1578)",
+     "original": ""
+    }
+   ],
+   "anuncio": "El dolor que no deja dormir (salud, deudas, techo, aire): \"¿Cuántas noches más vas a despertarte con ese ruido?\"",
+   "familia": "",
+   "tipo": "ambiente"
+  },
+  {
+   "id": "casa-vacia",
+   "nombre": "Casa vacía",
+   "alias": [
+    "casa vacia",
+    "abandono",
+    "abandonada",
+    "mudanza",
+    "nido vacio",
+    "ausencia",
+    "casa sola"
+   ],
+   "intro": "La casa que conserva la forma de quienes ya no están.",
+   "cuerpo": [
+    "Un eco al caminar.",
+    "Aire quieto, que huele a encerrado.",
+    "Frío aunque afuera haga sol."
+   ],
+   "gestos": [
+    "Marcas de cuadros en la pared.",
+    "Polvo sobre el piano.",
+    "Un cuarto con la puerta siempre cerrada.",
+    "Una sola taza en el fregadero."
+   ],
+   "metaforas": [
+    "La casa le quedaba grande.",
+    "Las paredes recordaban voces.",
+    "Los muebles esperaban a alguien que no volvía."
+   ],
+   "frases": [
+    "Esta casa ya no es la misma.",
+    "Se siente tan vacía.",
+    "Aquí falta algo."
+   ],
+   "literatura": [
+    {
+     "texto": "Y yo me iré. Y se quedarán los pájaros cantando; y se quedará mi huerto, con su verde árbol, y con su pozo blanco.",
+     "autor": "Juan Ramón Jiménez",
+     "obra": "El viaje definitivo (1918)",
+     "original": ""
+    },
+    {
+     "texto": "Del salón en el ángulo oscuro, de su dueño tal vez olvidada, silenciosa y cubierta de polvo, veíase el arpa.",
+     "autor": "Gustavo Adolfo Bécquer",
+     "obra": "Rima VII (1871)",
+     "original": ""
+    },
+    {
+     "texto": "Las mancuernas seguían allí. La pelota también. Por las mañanas ya no había nadie estirando afuera.",
+     "autor": "Luis (propia)",
+     "obra": "The Big Easy (relato)",
+     "original": ""
+    }
+   ],
+   "anuncio": "Remodelación, pintura, seguros de vida, nido vacío: transformar el espacio para una etapa nueva.",
+   "familia": "",
+   "tipo": "ambiente"
+  },
+  {
+   "id": "hogar",
+   "nombre": "Hogar cálido",
+   "alias": [
+    "hogar",
+    "casa",
+    "familia",
+    "calidez",
+    "acogedor",
+    "acogedora",
+    "refugio",
+    "nido",
+    "casa calida",
+    "hogar dulce hogar"
+   ],
+   "intro": "Lo que hace que una casa sea un hogar: olores, voces, luz y la sensación de estar a salvo.",
+   "cuerpo": [
+    "Calor en los pies al entrar.",
+    "Los hombros que se relajan al cerrar la puerta.",
+    "El olor a comida que abraza."
+   ],
+   "gestos": [
+    "La luz amarilla de la cocina.",
+    "Zapatos amontonados en la entrada.",
+    "Risas desde otro cuarto.",
+    "Una manta en el sofá.",
+    "Dibujos de los niños en la nevera."
+   ],
+   "metaforas": [
+    "La casa lo abrazó apenas cerró la puerta.",
+    "Olía a domingo.",
+    "Era su refugio contra el mundo."
+   ],
+   "frases": [
+    "Como en casa, en ningún lado.",
+    "Hogar, dulce hogar.",
+    "Aquí sí respiro."
+   ],
+   "literatura": [
+    {
+     "texto": "Por humilde que sea, no hay lugar como el hogar.",
+     "autor": "John Howard Payne",
+     "obra": "Home, Sweet Home (1823)",
+     "original": "Be it ever so humble, there's no place like home."
+    },
+    {
+     "texto": "Vuestra casa es vuestro cuerpo más grande.",
+     "autor": "Khalil Gibran",
+     "obra": "El profeta (1923)",
+     "original": "Your house is your larger body."
+    }
+   ],
+   "anuncio": "El \"después\" de casi todos los servicios del hogar: no vendes un techo, vendes esta escena.",
+   "familia": "",
+   "tipo": "ambiente"
+  },
+  {
+   "id": "amanecer",
+   "nombre": "Amanecer",
+   "alias": [
+    "amanecer",
+    "manana",
+    "alba",
+    "aurora",
+    "nuevo comienzo",
+    "sol",
+    "despertar"
+   ],
+   "intro": "El comienzo, la segunda oportunidad, el día que todavía no se ha estropeado.",
+   "cuerpo": [
+    "El aire fresco en la cara.",
+    "Los ojos que se acostumbran a la luz.",
+    "Energía tranquila."
+   ],
+   "gestos": [
+    "El olor del café.",
+    "Pájaros antes que carros.",
+    "La luz naranja entrando de lado.",
+    "El rocío en el carro."
+   ],
+   "metaforas": [
+    "La mañana se estiraba como un gato.",
+    "El sol pintaba la pared de miel.",
+    "El día llegó limpio, sin estrenar."
+   ],
+   "frases": [
+    "Hoy empieza todo.",
+    "Un nuevo día, una nueva oportunidad.",
+    "Amaneció distinto."
+   ],
+   "literatura": [
+    {
+     "texto": "Cuando apareció la Aurora de rosados dedos, hija de la mañana…",
+     "autor": "Homero",
+     "obra": "Odisea",
+     "original": ""
+    },
+    {
+     "texto": "Apenas había el rubicundo Apolo tendido por la faz de la ancha y espaciosa tierra las doradas hebras de sus hermosos cabellos…",
+     "autor": "Miguel de Cervantes",
+     "obra": "Don Quijote de la Mancha, I.2 (1605)",
+     "original": ""
+    }
+   ],
+   "anuncio": "Nuevos comienzos: año nuevo, transformación, recuperación. Nota: \"la Aurora de rosados dedos\" es el epíteto más famoso de la literatura.",
+   "familia": "",
+   "tipo": "ambiente",
+   "nota": "Cervantes se burla del estilo recargado: dice \"amaneció\" con veinte palabras. Úsalo como ejemplo de cuándo NO adornar."
+  }
+ ]
+}

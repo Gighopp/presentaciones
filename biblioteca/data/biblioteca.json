@@ -27,6 +27,1141 @@
  ],
  "entradas": [
   {
+   "id": "epiteto-adjetivo-antepuesto",
+   "tipo": "figura",
+   "titulo": "Epíteto (adjetivo antes del sustantivo)",
+   "texto": "Poner el adjetivo antes del sustantivo convierte un dato en atmósfera. \"La casa fría\" informa (es esa casa, la que está fría). \"La fría casa\" vuelve la frialdad parte de su esencia: suena literario, lento y emocional.",
+   "autor": "Clásico: Homero, \"la Aurora de rosados dedos\"; Bécquer, \"las oscuras golondrinas\"",
+   "cat": [
+    "Escritura"
+   ],
+   "tags": [
+    "adjetivo",
+    "casa fría",
+    "fría casa",
+    "estilo",
+    "atmósfera",
+    "frío"
+   ],
+   "usos": [
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "plantilla": "[artículo] + [adjetivo emocional] + [sustantivo]\nla fría casa · la blanca nieve · el viejo techo · las largas noches",
+   "ejemplos": [
+    {
+     "nicho": "Relato",
+     "texto": "Entró a la casa fría. (cuenta un hecho)\nEntró a la fría casa. (cuenta un estado de ánimo)"
+    },
+    {
+     "nicho": "Anuncio",
+     "texto": "En anuncios suena natural después: \"Tu casa fría en enero tiene solución\". Guárdalo antepuesto para una línea emocional: \"Ese viejo techo que te ha cuidado veinte años\"."
+    },
+    {
+     "nicho": "Carta de amor",
+     "texto": "Las largas noches sin ti. / Tu dulce manera de decir mi nombre."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "luis-relato-tomo-una-copa-mas-de-lo-que-toma-siempre-lo-se-porque-se",
+   "tipo": "frase",
+   "texto": "Tomó una copa más de lo que toma siempre: lo sé porque se la serví yo.",
+   "autor": "Luis (propia)",
+   "obra": "Jefferson (relato)",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "detalle",
+    "relación",
+    "subtexto",
+    "personaje",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Detalle revelador",
+   "origen": "luis",
+   "agregado": "2026-12-09",
+   "nota": "En una línea se sabe quién sirve a quién y cuánto lo conoce."
+  },
+  {
+   "id": "luis-relato-un-muchacho-de-la-guardia-nacional-nos-mira-a-los-dos-a-",
+   "tipo": "frase",
+   "texto": "Un muchacho de la Guardia Nacional nos mira a los dos. A él, como se mira a un señor. A mí, no sé cómo.",
+   "autor": "Luis (propia)",
+   "obra": "Jefferson (relato)",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "mirada",
+    "jerarquía",
+    "desigualdad",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Paralelismo + elipsis",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-mi-pie-derecho-no-se-queda-quieto",
+   "tipo": "frase",
+   "texto": "Mi pie derecho no se queda quieto.",
+   "autor": "Luis (propia)",
+   "obra": "Jefferson (relato)",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "nervios",
+    "cuerpo",
+    "mostrar no decir",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Mostrar, no decir",
+   "origen": "luis",
+   "agregado": "2026-12-09",
+   "nota": "Nervios sin decir \"nerviosa\"."
+  },
+  {
+   "id": "luis-relato-las-semillas-aguantan-las-traje-de-virginia-y-aguantaron",
+   "tipo": "frase",
+   "texto": "—Las semillas aguantan. Las traje de Virginia y aguantaron. —Yo también vine de Virginia.",
+   "autor": "Luis (propia)",
+   "obra": "Jefferson (relato)",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "diálogo",
+    "subtexto",
+    "esclavitud",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Réplica con subtexto",
+   "origen": "luis",
+   "agregado": "2026-12-09",
+   "nota": "Ella toma la frase de él y la vuelve contra él."
+  },
+  {
+   "id": "luis-relato-james-habla-mucho-james-habla-frances-senor-como-yo",
+   "tipo": "frase",
+   "texto": "—James habla mucho. —James habla francés, señor. Como yo.",
+   "autor": "Luis (propia)",
+   "obra": "Jefferson (relato)",
+   "cat": [
+    "Drama",
+    "Humor e ironía"
+   ],
+   "tags": [
+    "diálogo",
+    "réplica",
+    "dignidad",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "reel"
+   ],
+   "figura": "Réplica que da vuelta",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-su-amigo-el-marques-dice-que-se-esta-liberando-mi-amigo-",
+   "tipo": "frase",
+   "texto": "—Su amigo el marqués dice que se está liberando. —Mi amigo el marqués tiene un castillo.",
+   "autor": "Luis (propia)",
+   "obra": "Jefferson (relato)",
+   "cat": [
+    "Humor e ironía",
+    "Verdad"
+   ],
+   "tags": [
+    "ironía",
+    "privilegio",
+    "diálogo",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "reel"
+   ],
+   "figura": "Ironía",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-en-francia-ese-nino-no-seria-nadie-en-virginia-tampoco-a",
+   "tipo": "frase",
+   "texto": "—En Francia ese niño no sería nadie. —En Virginia tampoco. Allá sería suyo, como las sillas.",
+   "autor": "Luis (propia)",
+   "obra": "Jefferson (relato)",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "esclavitud",
+    "hijo",
+    "propiedad",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Comparación brutal",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-mi-madre-nacio-con-cadenas-yo-naci-con-cadenas-y-ahora-e",
+   "tipo": "frase",
+   "texto": "Mi madre nació con cadenas. Yo nací con cadenas. Y ahora él.",
+   "autor": "Luis (propia)",
+   "obra": "Jefferson (relato)",
+   "cat": [
+    "Drama",
+    "Libertad"
+   ],
+   "tags": [
+    "cadenas",
+    "generaciones",
+    "herencia",
+    "legado",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Anáfora + gradación",
+   "origen": "luis",
+   "agregado": "2026-12-09",
+   "nota": "Tres generaciones en tres frases; la última se queda sin verbo."
+  },
+  {
+   "id": "luis-relato-nunca-me-he-puesto-de-pie-delante-de-el-sin-que-me-lo-ma",
+   "tipo": "frase",
+   "texto": "Nunca me he puesto de pie delante de él sin que me lo mande.",
+   "autor": "Luis (propia)",
+   "obra": "Jefferson (relato)",
+   "cat": [
+    "Coraje",
+    "Drama"
+   ],
+   "tags": [
+    "valentía",
+    "rebeldía",
+    "gesto",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Gesto que significa",
+   "origen": "luis",
+   "agregado": "2026-12-09",
+   "nota": "Un gesto mínimo convertido en revolución."
+  },
+  {
+   "id": "luis-relato-tu-madre-sigue-en-monticello-ya-no-es-joven-alla-los-inv",
+   "tipo": "frase",
+   "texto": "—Tu madre sigue en Monticello. Ya no es joven. Allá los inviernos son largos.",
+   "autor": "Luis (propia)",
+   "obra": "Jefferson (relato)",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "amenaza",
+    "subtexto",
+    "frío",
+    "chantaje",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Amenaza velada",
+   "origen": "luis",
+   "agregado": "2026-12-09",
+   "nota": "Dice algo amable y se entiende una amenaza."
+  },
+  {
+   "id": "luis-relato-la-palabra-libre-se-queda-en-el-aire-entre-los-dos-y-no-",
+   "tipo": "frase",
+   "texto": "La palabra libre se queda en el aire entre los dos, y no me atrevo a tocarla.",
+   "autor": "Luis (propia)",
+   "obra": "Jefferson (relato)",
+   "cat": [
+    "Libertad",
+    "Esperanza"
+   ],
+   "tags": [
+    "libertad",
+    "promesa",
+    "miedo",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Metáfora",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-como-se-que-no-me-miente-no-lo-sabras",
+   "tipo": "frase",
+   "texto": "—¿Cómo sé que no me miente? —No lo sabrás.",
+   "autor": "Luis (propia)",
+   "obra": "Jefferson (relato)",
+   "cat": [
+    "Drama",
+    "Verdad"
+   ],
+   "tags": [
+    "promesa",
+    "poder",
+    "desconfianza",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Remate seco",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-el-va-delante-con-las-manos-a-la-espalda-yo-voy-detras-c",
+   "tipo": "frase",
+   "texto": "Él va delante, con las manos a la espalda. Yo voy detrás, con las manos juntas delante, como en la iglesia.",
+   "autor": "Luis (propia)",
+   "obra": "Jefferson (relato)",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "jerarquía",
+    "sumisión",
+    "imagen",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Paralelismo antitético",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-oigo-la-silla-arrastrarse-oigo-el-vino-caer-en-la-copa-d",
+   "tipo": "frase",
+   "texto": "Oigo la silla arrastrarse. Oigo el vino caer en la copa. Después, nada.",
+   "autor": "Luis (propia)",
+   "obra": "Jefferson (relato)",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "silencio",
+    "sonido",
+    "soledad",
+    "noche",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Anáfora + elipsis",
+   "origen": "luis",
+   "agregado": "2026-12-09",
+   "nota": "Narrar solo con sonidos y cortar en seco."
+  },
+  {
+   "id": "luis-relato-la-vela-no-la-enciendo-no-quiero-ver-nada-ni-siquiera-mi",
+   "tipo": "frase",
+   "texto": "La vela no la enciendo. No quiero ver nada, ni siquiera mis manos.",
+   "autor": "Luis (propia)",
+   "obra": "Jefferson (relato)",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "tristeza",
+    "oscuridad",
+    "noche",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Mostrar, no decir",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-pienso-en-veintiun-anos-que-es-el-tiempo-exacto-que-tard",
+   "tipo": "frase",
+   "texto": "Pienso en veintiún años, que es el tiempo exacto que tarda una promesa en volverse verdad o mentira.",
+   "autor": "Luis (propia)",
+   "obra": "Jefferson (relato)",
+   "cat": [
+    "Tiempo",
+    "Esperanza"
+   ],
+   "tags": [
+    "promesa",
+    "espera",
+    "tiempo",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Definición poética",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-pienso-en-el-mar-que-ahora-tengo-que-cruzar-al-reves",
+   "tipo": "frase",
+   "texto": "Pienso en el mar que ahora tengo que cruzar al revés.",
+   "autor": "Luis (propia)",
+   "obra": "Jefferson (relato)",
+   "cat": [
+    "Nostalgia",
+    "Drama"
+   ],
+   "tags": [
+    "regreso",
+    "renuncia",
+    "viaje",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Imagen",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-murio-el-4-de-julio-de-1826-cincuenta-anos-exactos-despu",
+   "tipo": "frase",
+   "texto": "Murió el 4 de julio de 1826, cincuenta años exactos después de firmar que todos los hombres son creados iguales. A Sally nunca la liberó.",
+   "autor": "Luis (propia)",
+   "obra": "Jefferson (relato)",
+   "cat": [
+    "Verdad",
+    "Drama"
+   ],
+   "tags": [
+    "ironía histórica",
+    "hipocresía",
+    "cierre",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Ironía + remate corto",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-de-ella-no-quedo-retrato-alguno",
+   "tipo": "frase",
+   "texto": "De ella, no quedó retrato alguno.",
+   "autor": "Luis (propia)",
+   "obra": "Jefferson (relato)",
+   "cat": [
+    "Drama",
+    "Nostalgia"
+   ],
+   "tags": [
+    "olvido",
+    "invisibilidad",
+    "cierre",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Cierre seco",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-al-funeral-del-tipo-mas-popular-que-habia-conocido-el-ho",
+   "tipo": "frase",
+   "texto": "Al funeral del tipo más popular que había conocido, el hombre de los festivales con el que todo el mundo se tomaba fotos, solo asistieron su hermano, Jorge y Georgia.",
+   "autor": "Luis (propia)",
+   "obra": "The Big Easy (relato)",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "soledad",
+    "popularidad",
+    "funeral",
+    "ironía",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Ironía + estructura circular",
+   "origen": "luis",
+   "agregado": "2026-12-09",
+   "nota": "Abre y cierra el relato: la misma frase cambia de peso."
+  },
+  {
+   "id": "luis-relato-me-estaba-pidiendo-que-limpiara-unas-manchas-mientras-su",
+   "tipo": "frase",
+   "texto": "Me estaba pidiendo que limpiara unas manchas mientras sus invitados seguían curtiendo los sofás.",
+   "autor": "Luis (propia)",
+   "obra": "The Big Easy (relato)",
+   "cat": [
+    "Humor e ironía"
+   ],
+   "tags": [
+    "ironía",
+    "convivencia",
+    "personaje",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "reel"
+   ],
+   "figura": "Ironía",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-recibi-la-noticia-con-la-misma-alegria-de-un-nino-al-que",
+   "tipo": "frase",
+   "texto": "Recibí la noticia con la misma alegría de un niño al que le dicen que mañana no hay clases.",
+   "autor": "Luis (propia)",
+   "obra": "The Big Easy (relato)",
+   "cat": [
+    "Humor e ironía",
+    "Placer"
+   ],
+   "tags": [
+    "alegría",
+    "pandemia",
+    "alivio",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "reel"
+   ],
+   "figura": "Símil",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-estaba-en-el-punto-mas-gordo-de-mi-vida",
+   "tipo": "frase",
+   "texto": "Estaba en el punto más gordo de mi vida.",
+   "autor": "Luis (propia)",
+   "obra": "The Big Easy (relato)",
+   "cat": [
+    "Humor e ironía"
+   ],
+   "tags": [
+    "autoironía",
+    "cuerpo",
+    "peso",
+    "fitness",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "reel"
+   ],
+   "figura": "Autoironía",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-mas-abajo-man-estoy-abajo-el-piso-esta-bastante-mas-abaj",
+   "tipo": "frase",
+   "texto": "—Más abajo, man. —Estoy abajo. —El piso está bastante más abajo.",
+   "autor": "Luis (propia)",
+   "obra": "The Big Easy (relato)",
+   "cat": [
+    "Humor e ironía"
+   ],
+   "tags": [
+    "humor",
+    "ejercicio",
+    "diálogo",
+    "entrenador",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "reel"
+   ],
+   "figura": "Remate en diálogo",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-al-principio-no-tuve-ningun-exito-y-al-final-tampoco",
+   "tipo": "frase",
+   "texto": "Al principio no tuve ningún éxito, y al final tampoco.",
+   "autor": "Luis (propia)",
+   "obra": "The Big Easy (relato)",
+   "cat": [
+    "Humor e ironía"
+   ],
+   "tags": [
+    "fracaso",
+    "ligar",
+    "autoironía",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "reel"
+   ],
+   "figura": "Anticlímax",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-yo-las-miraba-como-si-alguien-hubiera-soltado-en-el-barr",
+   "tipo": "frase",
+   "texto": "Yo las miraba como si alguien hubiera soltado en el barrio a los animales de las películas americanas.",
+   "autor": "Luis (propia)",
+   "obra": "The Big Easy (relato)",
+   "cat": [
+    "Humor e ironía",
+    "Nostalgia"
+   ],
+   "tags": [
+    "migrante",
+    "asombro",
+    "ardillas",
+    "Estados Unidos",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "reel"
+   ],
+   "figura": "Símil",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-habia-cruzado-un-continente-y-al-parecer-tambien-habia-c",
+   "tipo": "frase",
+   "texto": "Había cruzado un continente y, al parecer, también había cambiado de categoría.",
+   "autor": "Luis (propia)",
+   "obra": "The Big Easy (relato)",
+   "cat": [
+    "Humor e ironía",
+    "Verdad"
+   ],
+   "tags": [
+    "migrante",
+    "identidad",
+    "raza",
+    "hispano",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "reel"
+   ],
+   "figura": "Ironía",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-hacia-un-esfuerzo-enorme-por-entender-mi-ingles-el-esper",
+   "tipo": "frase",
+   "texto": "Hacía un esfuerzo enorme por entender mi inglés. Él esperaba. Nunca me corregía.",
+   "autor": "Luis (propia)",
+   "obra": "The Big Easy (relato)",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "amistad",
+    "paciencia",
+    "idioma",
+    "migrante",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Frases cortas",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-estaba-orgulloso-de-su-cuerpo-yo-todavia-estaba-tratando",
+   "tipo": "frase",
+   "texto": "Estaba orgulloso de su cuerpo. Yo todavía estaba tratando de encontrar el mío debajo de la barriga.",
+   "autor": "Luis (propia)",
+   "obra": "The Big Easy (relato)",
+   "cat": [
+    "Humor e ironía"
+   ],
+   "tags": [
+    "cuerpo",
+    "fitness",
+    "orgullo",
+    "autoironía",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "reel"
+   ],
+   "figura": "Contraste",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-los-fines-de-semana-bebiamos-como-vikingos",
+   "tipo": "frase",
+   "texto": "Los fines de semana bebíamos como vikingos.",
+   "autor": "Luis (propia)",
+   "obra": "The Big Easy (relato)",
+   "cat": [
+    "Humor e ironía"
+   ],
+   "tags": [
+    "fiesta",
+    "alcohol",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "reel"
+   ],
+   "figura": "Símil",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-la-diversion-se-habia-ido-con-el-tambien-el-sargento-de-",
+   "tipo": "frase",
+   "texto": "La diversión se había ido con él. También el sargento de las cinco y media.",
+   "autor": "Luis (propia)",
+   "obra": "The Big Easy (relato)",
+   "cat": [
+    "Nostalgia"
+   ],
+   "tags": [
+    "ausencia",
+    "amistad",
+    "rutina",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Zeugma",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-yo-habia-llegado-a-estados-unidos-con-planes-para-ganar-",
+   "tipo": "frase",
+   "texto": "Yo había llegado a Estados Unidos con planes para ganar dinero, escalar, llegar cada vez más lejos. Él había puesto una cifra y una condición.",
+   "autor": "Luis (propia)",
+   "obra": "The Big Easy (relato)",
+   "cat": [
+    "Verdad"
+   ],
+   "tags": [
+    "ambición",
+    "contraste",
+    "personajes",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Antítesis",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-me-estaba-diciendo-que-se-sentia-solo-y-yo-esperaba-que-",
+   "tipo": "frase",
+   "texto": "Me estaba diciendo que se sentía solo y yo esperaba que se le pasara.",
+   "autor": "Luis (propia)",
+   "obra": "The Big Easy (relato)",
+   "cat": [
+    "Drama",
+    "Desamor"
+   ],
+   "tags": [
+    "culpa",
+    "soledad",
+    "amistad",
+    "arrepentimiento",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Confesión",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-yo-creia-conocer-aquel-cuerpo-de-tanto-entrenar-a-su-lad",
+   "tipo": "frase",
+   "texto": "Yo creía conocer aquel cuerpo de tanto entrenar a su lado.",
+   "autor": "Luis (propia)",
+   "obra": "The Big Easy (relato)",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "duelo",
+    "secreto",
+    "amistad",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Revelación",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-seguian-alli-ahora-sabia-que-no-iba-a-contestarlos",
+   "tipo": "frase",
+   "texto": "Seguían allí. Ahora sabía que no iba a contestarlos.",
+   "autor": "Luis (propia)",
+   "obra": "The Big Easy (relato)",
+   "cat": [
+    "Drama",
+    "Nostalgia"
+   ],
+   "tags": [
+    "duelo",
+    "mensajes",
+    "pérdida",
+    "ausencia",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Elipsis",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-habia-dicho-que-me-extranaba-habia-dicho-que-se-sentia-s",
+   "tipo": "frase",
+   "texto": "Había dicho que me extrañaba. Había dicho que se sentía solo. Las dos cosas se entendían perfectamente, incluso con mi inglés.",
+   "autor": "Luis (propia)",
+   "obra": "The Big Easy (relato)",
+   "cat": [
+    "Drama",
+    "Desamor"
+   ],
+   "tags": [
+    "duelo",
+    "soledad",
+    "culpa",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Anáfora + remate",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-hasta-que-se-abrio-el-ascensor-lo-unico-que-me-daba-mied",
+   "tipo": "frase",
+   "texto": "Hasta que se abrió el ascensor, lo único que me daba miedo era que Margaret se enterara.",
+   "autor": "Luis (propia)",
+   "obra": "Diez días en casa (relato)",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "gancho",
+    "primera línea",
+    "suspenso",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Prolepsis (gancho)",
+   "origen": "luis",
+   "agregado": "2026-12-09",
+   "nota": "Primera línea que promete lo que viene sin contarlo."
+  },
+  {
+   "id": "luis-relato-traia-el-sueno-acumulado-a-sacos",
+   "tipo": "frase",
+   "texto": "Traía el sueño acumulado a sacos.",
+   "autor": "Luis (propia)",
+   "obra": "Diez días en casa (relato)",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "cansancio",
+    "trabajo",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Metáfora",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-camine-hasta-la-puerta-como-un-pinguino-balanceandome-co",
+   "tipo": "frase",
+   "texto": "Caminé hasta la puerta como un pingüino, balanceándome con el peso.",
+   "autor": "Luis (propia)",
+   "obra": "Diez días en casa (relato)",
+   "cat": [
+    "Humor e ironía"
+   ],
+   "tags": [
+    "cansancio",
+    "imagen",
+    "viaje",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "reel"
+   ],
+   "figura": "Símil",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-queria-aprenderme-su-cuerpo-de-memoria",
+   "tipo": "frase",
+   "texto": "Quería aprenderme su cuerpo de memoria.",
+   "autor": "Luis (propia)",
+   "obra": "Diez días en casa (relato)",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "deseo",
+    "mirada",
+    "memoria",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Metáfora",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-lo-del-vuelo-era-verdad-hasta-me-salio-facil-escribirlo",
+   "tipo": "frase",
+   "texto": "Lo del vuelo era verdad. Hasta me salió fácil escribirlo.",
+   "autor": "Luis (propia)",
+   "obra": "Diez días en casa (relato)",
+   "cat": [
+    "Drama",
+    "Verdad"
+   ],
+   "tags": [
+    "mentira",
+    "culpa",
+    "personaje",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Ironía",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-lo-dijo-con-tanta-calma-que-casi-le-pregunte-si-queria-q",
+   "tipo": "frase",
+   "texto": "Lo dijo con tanta calma que casi le pregunté si quería quedarse a dormir.",
+   "autor": "Luis (propia)",
+   "obra": "Diez días en casa (relato)",
+   "cat": [
+    "Humor e ironía"
+   ],
+   "tags": [
+    "absurdo",
+    "calma",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "reel"
+   ],
+   "figura": "Remate humorístico",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-asi-fue-como-me-entere-de-que-la-rubia-se-llamaba-lindse",
+   "tipo": "frase",
+   "texto": "Así fue como me enteré de que la rubia se llamaba Lindsey.",
+   "autor": "Luis (propia)",
+   "obra": "Diez días en casa (relato)",
+   "cat": [
+    "Humor e ironía",
+    "Drama"
+   ],
+   "tags": [
+    "revelación",
+    "remate",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "reel"
+   ],
+   "figura": "Remate",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-le-decia-nikola-bajito-como-si-estuviera-tratando-de-des",
+   "tipo": "frase",
+   "texto": "Le decía «Nikola» bajito, como si estuviera tratando de despertarlo sin asustarlo.",
+   "autor": "Luis (propia)",
+   "obra": "Diez días en casa (relato)",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "duelo",
+    "ternura",
+    "tragedia",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Símil",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-estoy-acostumbrado-a-pensar-antes-de-actuar-todavia-me-c",
+   "tipo": "frase",
+   "texto": "Estoy acostumbrado a pensar antes de actuar. Todavía me cuesta reconocerme en el hombre que acabo de describir.",
+   "autor": "Luis (propia)",
+   "obra": "Diez días en casa (relato)",
+   "cat": [
+    "Drama",
+    "Verdad"
+   ],
+   "tags": [
+    "culpa",
+    "identidad",
+    "confesión",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Confesión",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "luis-relato-hasta-esa-noche-yo-pensaba-que-todo-eso-serviria-para-al",
+   "tipo": "frase",
+   "texto": "Hasta esa noche yo pensaba que todo eso serviría para algo.",
+   "autor": "Luis (propia)",
+   "obra": "Diez días en casa (relato)",
+   "cat": [
+    "Desamor",
+    "Drama"
+   ],
+   "tags": [
+    "matrimonio",
+    "sacrificio",
+    "decepción",
+    "relato propio"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Remate",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
    "tipo": "frase",
    "texto": "Las personas que te rodean construirán o destruirán tus sueños.",
    "autor": "Will Smith",
