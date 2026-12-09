@@ -27,6 +27,230 @@
  ],
  "entradas": [
   {
+   "id": "ira-la-ira-es-solo-el-guardaespaldas-de-la-tristeza",
+   "tipo": "frase",
+   "texto": "La ira es solo el guardaespaldas de la tristeza.",
+   "autor": "Liza Palmer",
+   "cat": [
+    "Drama",
+    "Verdad"
+   ],
+   "tags": [
+    "ira",
+    "rabia",
+    "tristeza",
+    "emociones",
+    "dolor"
+   ],
+   "usos": [
+    "relato",
+    "carta",
+    "reel"
+   ],
+   "figura": "Metáfora",
+   "nota": "Detrás del enojo casi siempre hay dolor. Útil para personajes: el que grita está protegiendo algo.",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "ira-la-ira-es-un-veneno-que-uno-toma-esperando-que-muera-el-",
+   "tipo": "frase",
+   "texto": "La ira es un veneno que uno toma esperando que muera el otro.",
+   "autor": "Anónimo (circula como de Shakespeare)",
+   "cat": [
+    "Verdad",
+    "Drama"
+   ],
+   "tags": [
+    "ira",
+    "rabia",
+    "rencor",
+    "resentimiento"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Paradoja",
+   "nota": "No es de Shakespeare. La idea circula atribuida a Buda, a Alcohólicos Anónimos y a Carrie Fisher, sin fuente clara. Ojo en reels: \"muera\" puede bajar el alcance; versión segura: \"…esperando que le haga daño al otro\".",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "ira-la-ira-es-un-acido-que-puede-hacer-mas-dano-al-recipient",
+   "tipo": "frase",
+   "texto": "La ira es un ácido que puede hacer más daño al recipiente en el que se almacena que a cualquier cosa sobre la que se vierte.",
+   "autor": "Atribuida a Mark Twain y a Séneca",
+   "cat": [
+    "Verdad"
+   ],
+   "tags": [
+    "ira",
+    "rabia",
+    "rencor",
+    "salud",
+    "autodestrucción"
+   ],
+   "usos": [
+    "reel",
+    "discurso",
+    "anuncio"
+   ],
+   "figura": "Metáfora",
+   "nota": "Circula con los dos nombres, pero no se encuentra en la obra de ninguno. La imagen del recipiente es muy usable.",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "ira-no-hay-criatura-mas-peligrosa-que-un-humano-que-concentr",
+   "tipo": "frase",
+   "texto": "No hay criatura más peligrosa que un humano que concentra su ira en un solo objetivo.",
+   "autor": "Anónimo",
+   "cat": [
+    "Coraje",
+    "Drama"
+   ],
+   "tags": [
+    "ira",
+    "rabia",
+    "enfoque",
+    "determinación",
+    "venganza"
+   ],
+   "usos": [
+    "reel",
+    "relato"
+   ],
+   "figura": "Hipérbole",
+   "nota": "Para personajes con una misión o para hablar de enfoque.",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "ira-la-ira-mas-peligrosa-nace-en-la-persona-mas-buena-y-nobl",
+   "tipo": "frase",
+   "texto": "La ira más peligrosa nace en la persona más buena y noble.",
+   "autor": "Anónimo",
+   "cat": [
+    "Drama",
+    "Verdad"
+   ],
+   "tags": [
+    "ira",
+    "rabia",
+    "paciencia",
+    "bondad"
+   ],
+   "usos": [
+    "reel",
+    "relato"
+   ],
+   "figura": "Paradoja",
+   "nota": "Versión moderna de la idea de Dryden: \"Cuidado con la furia del hombre paciente\".",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "ira-la-rabia-no-resuelve-nada-pero-lo-puede-destruir-todo",
+   "tipo": "frase",
+   "texto": "La rabia no resuelve nada, pero lo puede destruir todo.",
+   "autor": "Anónimo",
+   "cat": [
+    "Verdad"
+   ],
+   "tags": [
+    "ira",
+    "rabia",
+    "consecuencias"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Antítesis (nada / todo)",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "ira-maestro-que-es-la-ira-es-el-castigo-que-nos-damos-a-noso",
+   "tipo": "frase",
+   "texto": "Maestro, ¿qué es la ira? Es el castigo que nos damos a nosotros mismos por el error de alguien más.",
+   "autor": "Anónimo (circula como enseñanza budista)",
+   "cat": [
+    "Verdad",
+    "Inspiración"
+   ],
+   "tags": [
+    "ira",
+    "rabia",
+    "perdón",
+    "castigo"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Pregunta y respuesta (hipófora)",
+   "nota": "La forma maestro-discípulo funciona muy bien en reels.",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "ira-cuidado-con-la-furia-del-hombre-paciente",
+   "tipo": "frase",
+   "texto": "Cuidado con la furia del hombre paciente.",
+   "autor": "John Dryden",
+   "obra": "Absalón y Aquitofel",
+   "anio": "1681",
+   "original": "Beware the fury of a patient man.",
+   "cat": [
+    "Coraje",
+    "Drama"
+   ],
+   "tags": [
+    "ira",
+    "rabia",
+    "paciencia",
+    "advertencia"
+   ],
+   "usos": [
+    "reel",
+    "relato",
+    "discurso"
+   ],
+   "figura": "Paradoja",
+   "nota": "Traducción de Gighopp.",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "ira-el-mayor-remedio-de-la-ira-es-la-demora",
+   "tipo": "frase",
+   "texto": "El mayor remedio de la ira es la demora.",
+   "autor": "Séneca",
+   "obra": "Sobre la ira, II.29",
+   "anio": "41",
+   "original": "Maximum remedium irae mora est.",
+   "cat": [
+    "Verdad"
+   ],
+   "tags": [
+    "ira",
+    "rabia",
+    "calma",
+    "esperar",
+    "pausa"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Sentencia",
+   "nota": "Esta sí es de Séneca. Consejo práctico: antes de responder enojado, espera.",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
    "id": "agua-agua-agua-por-todas-partes-y-ni-una-gota-que-beber",
    "tipo": "frase",
    "texto": "Agua, agua por todas partes, y ni una gota que beber.",
