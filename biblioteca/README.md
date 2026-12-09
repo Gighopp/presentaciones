@@ -2,7 +2,7 @@
 
 Página: https://presentaciones.gighoppmarketing.com/biblioteca/
 
-- `data/biblioteca.json` — la biblioteca permanente. Cada entrada: `id, tipo (frase|refran|figura|estructura|narrativa|gancho), texto, autor?, obra?, anio?, original?, cat[], tags[], usos[] (anuncio|relato|carta|discurso|reel), figura?, nota?, titulo? (figuras/estructuras), plantilla?, ejemplos[{nicho,texto}], origen`.
+- `data/biblioteca.json` — la biblioteca permanente (fuente de verdad: editar este archivo directamente). Cada entrada: `id, tipo (frase|refran|figura|estructura|narrativa|gancho), texto, autor?, obra?, anio?, original?, cat[], tags[], usos[] (anuncio|relato|carta|discurso|reel), figura?, nota?, titulo? (figuras/estructuras), plantilla?, ejemplos[{nicho,texto}], origen`.
 - Categorías válidas: lista `categorias` del mismo JSON.
 - Para agregar frases que Luis manda por chat o desde "Mis frases" (paquete JSON) o Kindle: clasificarlas (cat, tags, figura, usos, nota de uso), dar un `id` único en kebab-case, `origen: "luis"` y añadirlas a `entradas`.
 - Solo citas de dominio público, refranes, traducciones propias (marcadas "Traducción de Gighopp") o frases muy cortas; las ideas de libros modernos van parafraseadas y marcadas "(idea)".

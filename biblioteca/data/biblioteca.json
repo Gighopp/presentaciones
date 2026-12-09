@@ -27,6 +27,176 @@
  ],
  "entradas": [
   {
+   "id": "olabuenaga-poder-curativo-vestido-nuevo",
+   "texto": "Un psicoanalista nunca entenderá el poder curativo de un vestido nuevo.",
+   "cat": [
+    "Belleza",
+    "Amor propio",
+    "Humor e ironía"
+   ],
+   "tags": [
+    "moda",
+    "ropa",
+    "autoestima",
+    "compras",
+    "salón",
+    "estética",
+    "sentirse bien",
+    "vestido"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Contraste ingenioso (autoridad vs. placer)",
+   "nota": "Pone una autoridad seria (el psicoanalista) frente a un placer simple, y gana el placer. Plantilla: \"Un ___ nunca entenderá el poder ___ de un ___.\" Ej. salón: \"Un terapeuta nunca entenderá el poder curativo de un buen corte.\"",
+   "tipo": "frase",
+   "autor": "Ana María Olabuenaga",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "olabuenaga-quien-es-la-vanidosa",
+   "texto": "¿Quién es la vanidosa: la que se arregla o la que cree que así está bien?",
+   "cat": [
+    "Belleza",
+    "Amor propio",
+    "Humor e ironía"
+   ],
+   "tags": [
+    "vanidad",
+    "arreglarse",
+    "autocuidado",
+    "salón",
+    "estética",
+    "objeción",
+    "culpa"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Pregunta retórica + inversión del prejuicio",
+   "nota": "Le da vuelta a la culpa: la vanidosa no es la que se cuida, sino la que se conforma. Desarma la objeción \"me da pena gastar en mí\". Plantilla: \"¿Quién es la ___: la que ___ o la que ___?\"",
+   "tipo": "frase",
+   "autor": "Ana María Olabuenaga",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "olabuenaga-por-que-es-popular-lo-popular",
+   "texto": "¿Por qué es popular lo popular? ¿Qué hace la gente? ¿Qué siente la gente?",
+   "cat": [
+    "Persuasión",
+    "Escritura"
+   ],
+   "tags": [
+    "investigación",
+    "insight",
+    "cliente",
+    "mercado",
+    "copy",
+    "emociones",
+    "método"
+   ],
+   "usos": [
+    "discurso",
+    "reel"
+   ],
+   "figura": "Políptoton + interrogación en serie",
+   "nota": "Más que una frase para anuncios, es un método: antes de escribir, preguntar qué hace y qué siente la gente. Va bien con la regla de investigar ganadores antes de crear.",
+   "tipo": "frase",
+   "autor": "Ana María Olabuenaga",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "olabuenaga-te-daria-mi-vida-pero-la-estoy-usando",
+   "texto": "Te daría mi vida, pero la estoy usando.",
+   "cat": [
+    "Amor",
+    "Humor e ironía",
+    "Amor propio"
+   ],
+   "tags": [
+    "romance",
+    "ironía",
+    "independencia",
+    "san valentín",
+    "regalo",
+    "pareja",
+    "amor propio"
+   ],
+   "usos": [
+    "anuncio",
+    "carta",
+    "reel"
+   ],
+   "figura": "Giro humorístico (expectativa rota)",
+   "nota": "Empieza con la frase romántica más gastada y la rompe con humor en la segunda mitad. Plantilla: \"[Promesa cliché], pero [giro práctico/egoísta].\" Ej.: \"Te bajaría la luna, pero mejor te regalo el spa.\"",
+   "tipo": "frase",
+   "autor": "Ana María Olabuenaga",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "olabuenaga-la-confianza-viste-mas",
+   "texto": "La confianza viste más que cualquier traje.",
+   "cat": [
+    "Amor propio",
+    "Belleza",
+    "Coraje"
+   ],
+   "tags": [
+    "confianza",
+    "autoestima",
+    "imagen",
+    "ropa",
+    "moda",
+    "actitud",
+    "primera impresión"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "discurso"
+   ],
+   "figura": "Metáfora (la confianza como prenda)",
+   "nota": "Lleva el beneficio de lo físico a lo emocional. Para salón, estética o ropa: \"Lo que te ponemos no es un look, es confianza.\"",
+   "tipo": "frase",
+   "autor": "Ana María Olabuenaga",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "olabuenaga-conquistar-a-un-hombre-que-a-un-espejo",
+   "texto": "Es más fácil conquistar a un hombre que a un espejo.",
+   "cat": [
+    "Belleza",
+    "Amor propio",
+    "Humor e ironía"
+   ],
+   "tags": [
+    "espejo",
+    "autoestima",
+    "conquista",
+    "mujer",
+    "salón",
+    "estética",
+    "exigencia"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Comparación sorpresiva",
+   "nota": "El rival más difícil no es el otro, es una misma frente al espejo. Muy fuerte para salones, estética y postoperatorio. Plantilla: \"Es más fácil ___ que ___.\"",
+   "tipo": "frase",
+   "autor": "Ana María Olabuenaga",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
    "id": "ponme-como-un-sello-sobre-tu-corazon-como-una-ma",
    "tipo": "frase",
    "texto": "Ponme como un sello sobre tu corazón, como una marca sobre tu brazo: porque fuerte es como la muerte el amor.",
