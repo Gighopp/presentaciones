@@ -1,0 +1,4372 @@
+{
+ "version": 1,
+ "actualizado": "2026-12-09",
+ "categorias": [
+  "Amor",
+  "Desamor",
+  "Amor propio",
+  "Belleza",
+  "Inspiración",
+  "Coraje",
+  "Esperanza",
+  "Éxito y esfuerzo",
+  "Drama",
+  "Tiempo",
+  "Nostalgia",
+  "Cambio",
+  "Hogar y familia",
+  "Protección",
+  "Prevención",
+  "Dinero y valor",
+  "Placer",
+  "Libertad",
+  "Persuasión",
+  "Escritura",
+  "Verdad",
+  "Humor e ironía"
+ ],
+ "entradas": [
+  {
+   "id": "ponme-como-un-sello-sobre-tu-corazon-como-una-ma",
+   "tipo": "frase",
+   "texto": "Ponme como un sello sobre tu corazón, como una marca sobre tu brazo: porque fuerte es como la muerte el amor.",
+   "autor": "Cantar de los Cantares 8:6",
+   "obra": "Biblia, Reina-Valera 1909",
+   "anio": "1909",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "promesa",
+    "eternidad",
+    "sello",
+    "compromiso",
+    "boda",
+    "aniversario"
+   ],
+   "usos": [
+    "carta",
+    "relato",
+    "discurso"
+   ],
+   "figura": "Símil + hipérbaton",
+   "nota": "El hipérbaton (\"fuerte es como la muerte el amor\") deja la palabra amor para el final: el golpe cae al cerrar. Ideal para cerrar una carta o un brindis.",
+   "origen": "semilla"
+  },
+  {
+   "id": "las-muchas-aguas-no-podran-apagar-el-amor-ni-lo-",
+   "tipo": "frase",
+   "texto": "Las muchas aguas no podrán apagar el amor, ni lo ahogarán los ríos.",
+   "autor": "Cantar de los Cantares 8:7",
+   "obra": "Biblia, Reina-Valera 1909",
+   "anio": "1909",
+   "cat": [
+    "Amor",
+    "Protección"
+   ],
+   "tags": [
+    "agua",
+    "lluvia",
+    "resistencia",
+    "tormenta",
+    "inundación",
+    "lealtad"
+   ],
+   "usos": [
+    "carta",
+    "anuncio",
+    "discurso"
+   ],
+   "figura": "Paralelismo",
+   "nota": "Imagen de algo que el agua no puede vencer. En un anuncio de techos o impermeabilización funciona como epígrafe: \"Hay cosas que el agua no puede tocar\".",
+   "origen": "semilla"
+  },
+  {
+   "id": "todo-lo-sufre-todo-lo-cree-todo-lo-espera-todo-l",
+   "tipo": "frase",
+   "texto": "Todo lo sufre, todo lo cree, todo lo espera, todo lo soporta.",
+   "autor": "1 Corintios 13:7",
+   "obra": "Biblia, Reina-Valera 1909",
+   "anio": "1909",
+   "cat": [
+    "Amor",
+    "Coraje"
+   ],
+   "tags": [
+    "paciencia",
+    "fidelidad",
+    "matrimonio",
+    "boda",
+    "aguante"
+   ],
+   "usos": [
+    "carta",
+    "discurso",
+    "anuncio"
+   ],
+   "figura": "Anáfora + tetracolon",
+   "nota": "Cuatro golpes con la misma palabra inicial. Plantilla: \"Todo lo ___, todo lo ___, todo lo ___.\" Sirve para describir lo que aguanta un producto (\"Todo lo resiste: el sol, el granizo, el huracán\").",
+   "origen": "semilla"
+  },
+  {
+   "id": "que-es-poesia-dices-mientras-clavas-en-mi-pupila",
+   "tipo": "frase",
+   "texto": "¿Qué es poesía?, dices mientras clavas en mi pupila tu pupila azul. ¿Qué es poesía? ¿Y tú me lo preguntas? Poesía… eres tú.",
+   "autor": "Gustavo Adolfo Bécquer",
+   "obra": "Rima XXI",
+   "anio": "1871",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "mirada",
+    "declaración",
+    "pregunta",
+    "romance",
+    "ojos"
+   ],
+   "usos": [
+    "carta",
+    "reel",
+    "relato"
+   ],
+   "figura": "Pregunta retórica + giro final",
+   "nota": "La pregunta se repite y la respuesta llega corta, después de una pausa. Estructura: pregunta abstracta → la persona es la respuesta.",
+   "origen": "semilla"
+  },
+  {
+   "id": "por-una-mirada-un-mundo-por-una-sonrisa-un-cielo",
+   "tipo": "frase",
+   "texto": "Por una mirada, un mundo; por una sonrisa, un cielo; por un beso… ¡yo no sé qué te diera por un beso!",
+   "autor": "Gustavo Adolfo Bécquer",
+   "obra": "Rima XXIII",
+   "anio": "1871",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "beso",
+    "sonrisa",
+    "deseo",
+    "romance",
+    "mirada"
+   ],
+   "usos": [
+    "carta",
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Anáfora + gradación + aposiopesis",
+   "nota": "Sube de mirada a sonrisa a beso, y en el punto más alto se queda sin palabras. Plantilla: \"Por un ___, un ___; por un ___, un ___; por ___… no sé qué daría.\"",
+   "origen": "semilla"
+  },
+  {
+   "id": "es-tan-corto-el-amor-y-es-tan-largo-el-olvido",
+   "tipo": "frase",
+   "texto": "Es tan corto el amor, y es tan largo el olvido.",
+   "autor": "Pablo Neruda",
+   "obra": "Veinte poemas de amor, Poema 20",
+   "anio": "1924",
+   "cat": [
+    "Desamor",
+    "Nostalgia"
+   ],
+   "tags": [
+    "olvido",
+    "ruptura",
+    "tristeza",
+    "despedida"
+   ],
+   "usos": [
+    "carta",
+    "relato",
+    "reel"
+   ],
+   "figura": "Antítesis + paralelismo",
+   "nota": "Dos frases gemelas con palabras opuestas (corto/largo). Plantilla: \"Es tan ___ el ___, y es tan ___ el ___.\"",
+   "origen": "semilla"
+  },
+  {
+   "id": "polvo-seran-mas-polvo-enamorado",
+   "tipo": "frase",
+   "texto": "Polvo serán, mas polvo enamorado.",
+   "autor": "Francisco de Quevedo",
+   "obra": "Amor constante más allá de la muerte",
+   "anio": "1648",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "eternidad",
+    "muerte",
+    "constancia",
+    "para siempre"
+   ],
+   "usos": [
+    "carta",
+    "relato"
+   ],
+   "figura": "Epanadiplosis / conversión",
+   "nota": "Repite \"polvo\" y lo transforma con un adjetivo. Lo que parece final se vuelve promesa.",
+   "origen": "semilla"
+  },
+  {
+   "id": "es-hielo-abrasador-es-fuego-helado-es-herida-que",
+   "tipo": "frase",
+   "texto": "Es hielo abrasador, es fuego helado, es herida que duele y no se siente.",
+   "autor": "Francisco de Quevedo",
+   "obra": "Definiendo el amor",
+   "anio": "1648",
+   "cat": [
+    "Amor",
+    "Drama"
+   ],
+   "tags": [
+    "contradicción",
+    "pasión",
+    "definición"
+   ],
+   "usos": [
+    "carta",
+    "relato",
+    "reel"
+   ],
+   "figura": "Oxímoron + anáfora",
+   "nota": "Definir algo por contradicciones. Plantilla: \"Es ___ que ___, es ___ que ___.\"",
+   "origen": "semilla"
+  },
+  {
+   "id": "esto-es-amor-quien-lo-probo-lo-sabe",
+   "tipo": "frase",
+   "texto": "Esto es amor: quien lo probó lo sabe.",
+   "autor": "Lope de Vega",
+   "obra": "Desmayarse, atreverse, estar furioso",
+   "anio": "1602",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "experiencia",
+    "testimonio",
+    "pasión"
+   ],
+   "usos": [
+    "carta",
+    "anuncio"
+   ],
+   "figura": "Epifonema (cierre sentencioso)",
+   "nota": "El soneto enumera catorce versos de síntomas y cierra con una sentencia. En un anuncio: enumerar sensaciones y cerrar con \"quien lo probó lo sabe\" (prueba social sin números).",
+   "origen": "semilla"
+  },
+  {
+   "id": "no-es-amor-el-amor-que-cambia-cuando-encuentra-u",
+   "tipo": "frase",
+   "texto": "No es amor el amor que cambia cuando encuentra un cambio.",
+   "original": "Love is not love which alters when it alteration finds.",
+   "autor": "William Shakespeare",
+   "obra": "Soneto 116",
+   "anio": "1609",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "fidelidad",
+    "constancia",
+    "lealtad"
+   ],
+   "usos": [
+    "carta",
+    "discurso"
+   ],
+   "figura": "Políptoton",
+   "nota": "Repite la misma raíz con otra forma (amor/amor, cambia/cambio). Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "debo-compararte-con-un-dia-de-verano-tu-eres-mas",
+   "tipo": "frase",
+   "texto": "¿Debo compararte con un día de verano? Tú eres más hermosa y más templada.",
+   "original": "Shall I compare thee to a summer's day? Thou art more lovely and more temperate.",
+   "autor": "William Shakespeare",
+   "obra": "Soneto 18",
+   "anio": "1609",
+   "cat": [
+    "Amor",
+    "Belleza"
+   ],
+   "tags": [
+    "comparación",
+    "belleza",
+    "verano",
+    "halago"
+   ],
+   "usos": [
+    "carta",
+    "anuncio"
+   ],
+   "figura": "Comparación superada",
+   "nota": "Propone una comparación y la supera: \"más que\". Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "mi-generosidad-es-tan-ilimitada-como-el-mar-mi-a",
+   "tipo": "frase",
+   "texto": "Mi generosidad es tan ilimitada como el mar, mi amor igual de profundo: cuanto más te doy, más tengo, porque ambos son infinitos.",
+   "original": "My bounty is as boundless as the sea, / My love as deep; the more I give to thee, / The more I have, for both are infinite.",
+   "autor": "William Shakespeare",
+   "obra": "Romeo y Julieta, II.2",
+   "anio": "1597",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "mar",
+    "infinito",
+    "generosidad",
+    "dar"
+   ],
+   "usos": [
+    "carta",
+    "discurso"
+   ],
+   "figura": "Paradoja",
+   "nota": "Dar más y tener más. Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "sea-cual-sea-la-materia-de-la-que-estan-hechas-n",
+   "tipo": "frase",
+   "texto": "Sea cual sea la materia de la que están hechas nuestras almas, la suya y la mía son la misma.",
+   "original": "Whatever our souls are made of, his and mine are the same.",
+   "autor": "Emily Brontë",
+   "obra": "Cumbres borrascosas",
+   "anio": "1847",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "alma",
+    "almas gemelas",
+    "unión"
+   ],
+   "usos": [
+    "carta",
+    "relato"
+   ],
+   "figura": "Hipérbole",
+   "nota": "Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "me-atraviesas-el-alma-soy-mitad-agonia-mitad-esp",
+   "tipo": "frase",
+   "texto": "Me atraviesas el alma. Soy mitad agonía, mitad esperanza.",
+   "original": "You pierce my soul. I am half agony, half hope.",
+   "autor": "Jane Austen",
+   "obra": "Persuasión (carta del capitán Wentworth)",
+   "anio": "1817",
+   "cat": [
+    "Amor",
+    "Esperanza"
+   ],
+   "tags": [
+    "carta",
+    "confesión",
+    "declaración",
+    "segunda oportunidad"
+   ],
+   "usos": [
+    "carta",
+    "relato"
+   ],
+   "figura": "Antítesis",
+   "nota": "De la carta de amor más famosa de la novela inglesa. Dos mitades opuestas en una línea. Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "amaos-el-uno-al-otro-pero-no-hagais-del-amor-una",
+   "tipo": "frase",
+   "texto": "Amaos el uno al otro, pero no hagáis del amor una atadura.",
+   "original": "Love one another, but make not a bond of love.",
+   "autor": "Khalil Gibran",
+   "obra": "El profeta",
+   "anio": "1923",
+   "cat": [
+    "Amor",
+    "Libertad"
+   ],
+   "tags": [
+    "matrimonio",
+    "boda",
+    "libertad",
+    "pareja"
+   ],
+   "usos": [
+    "carta",
+    "discurso"
+   ],
+   "figura": "Concesión",
+   "nota": "Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "no-penseis-que-podeis-dirigir-el-curso-del-amor-",
+   "tipo": "frase",
+   "texto": "No penséis que podéis dirigir el curso del amor, porque el amor, si os encuentra dignos, dirige vuestro curso.",
+   "original": "And think not you can direct the course of love, for love, if it finds you worthy, directs your course.",
+   "autor": "Khalil Gibran",
+   "obra": "El profeta",
+   "anio": "1923",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "destino",
+    "humildad"
+   ],
+   "usos": [
+    "carta",
+    "discurso"
+   ],
+   "figura": "Retruécano",
+   "nota": "Invierte quién dirige a quién. Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "tu-me-quieres-alba-me-quieres-de-espumas-me-quie",
+   "tipo": "frase",
+   "texto": "Tú me quieres alba, me quieres de espumas, me quieres de nácar.",
+   "autor": "Alfonsina Storni",
+   "obra": "Tú me quieres blanca",
+   "anio": "1918",
+   "cat": [
+    "Desamor",
+    "Drama"
+   ],
+   "tags": [
+    "reproche",
+    "exigencia",
+    "mujer",
+    "pureza"
+   ],
+   "usos": [
+    "relato",
+    "reel",
+    "carta"
+   ],
+   "figura": "Anáfora",
+   "nota": "Repetir \"me quieres\" para mostrar una exigencia que asfixia. Buena para un personaje que reclama.",
+   "origen": "semilla"
+  },
+  {
+   "id": "hombres-necios-que-acusais-a-la-mujer-sin-razon-",
+   "tipo": "frase",
+   "texto": "Hombres necios que acusáis a la mujer sin razón, sin ver que sois la ocasión de lo mismo que culpáis.",
+   "autor": "Sor Juana Inés de la Cruz",
+   "obra": "Redondillas",
+   "anio": "1689",
+   "cat": [
+    "Drama",
+    "Humor e ironía",
+    "Verdad"
+   ],
+   "tags": [
+    "reproche",
+    "hipocresía",
+    "mujer",
+    "crítica"
+   ],
+   "usos": [
+    "discurso",
+    "reel",
+    "relato"
+   ],
+   "figura": "Apóstrofe",
+   "nota": "Hablarle directo al acusado. Abre con el insulto y luego razona.",
+   "origen": "semilla"
+  },
+  {
+   "id": "ser-amado-por-uno-mismo-es-el-comienzo-de-un-rom",
+   "tipo": "frase",
+   "texto": "Ser amado por uno mismo es el comienzo de un romance para toda la vida.",
+   "original": "To love oneself is the beginning of a lifelong romance.",
+   "autor": "Oscar Wilde",
+   "obra": "Un marido ideal",
+   "anio": "1895",
+   "cat": [
+    "Amor propio",
+    "Belleza"
+   ],
+   "tags": [
+    "autoestima",
+    "autocuidado",
+    "spa",
+    "salón",
+    "cuidado personal"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Metáfora",
+   "nota": "Perfecta para salones, spas y estética: el autocuidado como romance. Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "el-amor-y-la-aficion-con-facilidad-ciegan-los-oj",
+   "tipo": "frase",
+   "texto": "El amor y la afición con facilidad ciegan los ojos del entendimiento.",
+   "autor": "Miguel de Cervantes",
+   "obra": "Don Quijote de la Mancha",
+   "anio": "1615",
+   "cat": [
+    "Amor",
+    "Verdad"
+   ],
+   "tags": [
+    "ceguera",
+    "juicio",
+    "pasión"
+   ],
+   "usos": [
+    "relato",
+    "discurso"
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "omnia-vincit-amor-el-amor-todo-lo-vence",
+   "tipo": "frase",
+   "texto": "Omnia vincit amor: el amor todo lo vence.",
+   "autor": "Virgilio",
+   "obra": "Églogas X",
+   "anio": "-39",
+   "cat": [
+    "Amor",
+    "Coraje"
+   ],
+   "tags": [
+    "victoria",
+    "fuerza",
+    "latín",
+    "tatuaje"
+   ],
+   "usos": [
+    "carta",
+    "discurso",
+    "anuncio"
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "cultivo-una-rosa-blanca-en-junio-como-en-enero-p",
+   "tipo": "frase",
+   "texto": "Cultivo una rosa blanca en junio como en enero, para el amigo sincero que me da su mano franca.",
+   "autor": "José Martí",
+   "obra": "Versos sencillos XXXIX",
+   "anio": "1891",
+   "cat": [
+    "Amor",
+    "Verdad"
+   ],
+   "tags": [
+    "amistad",
+    "lealtad",
+    "generosidad",
+    "constancia",
+    "cliente"
+   ],
+   "usos": [
+    "carta",
+    "anuncio",
+    "discurso"
+   ],
+   "figura": "Antítesis temporal",
+   "nota": "\"Junio como en enero\": lo mismo en todas las estaciones = constancia. En un anuncio: \"El mismo servicio en junio que en enero.\"",
+   "origen": "semilla"
+  },
+  {
+   "id": "juventud-divino-tesoro-ya-te-vas-para-no-volver-",
+   "tipo": "frase",
+   "texto": "Juventud, divino tesoro, ¡ya te vas para no volver! Cuando quiero llorar, no lloro… y a veces lloro sin querer.",
+   "autor": "Rubén Darío",
+   "obra": "Canción de otoño en primavera",
+   "anio": "1905",
+   "cat": [
+    "Nostalgia",
+    "Tiempo"
+   ],
+   "tags": [
+    "juventud",
+    "edad",
+    "lágrimas",
+    "belleza",
+    "antiedad"
+   ],
+   "usos": [
+    "relato",
+    "reel",
+    "anuncio"
+   ],
+   "figura": "Apóstrofe + quiasmo",
+   "nota": "\"Quiero llorar, no lloro / lloro sin querer\": las mismas palabras cruzadas. Sirve para estética antiedad con delicadeza.",
+   "origen": "semilla"
+  },
+  {
+   "id": "nuestras-vidas-son-los-rios-que-van-a-dar-en-la-",
+   "tipo": "frase",
+   "texto": "Nuestras vidas son los ríos que van a dar en la mar, que es el morir.",
+   "autor": "Jorge Manrique",
+   "obra": "Coplas por la muerte de su padre",
+   "anio": "1476",
+   "cat": [
+    "Tiempo",
+    "Drama"
+   ],
+   "tags": [
+    "muerte",
+    "finitud",
+    "legado",
+    "río",
+    "seguro de vida",
+    "padre"
+   ],
+   "usos": [
+    "discurso",
+    "relato",
+    "anuncio"
+   ],
+   "figura": "Metáfora",
+   "nota": "La metáfora más clásica del español sobre la finitud. Fuerte para seguros de vida y legado (con tacto).",
+   "origen": "semilla"
+  },
+  {
+   "id": "todo-tiene-su-tiempo-y-todo-lo-que-se-quiere-deb",
+   "tipo": "frase",
+   "texto": "Todo tiene su tiempo, y todo lo que se quiere debajo del cielo tiene su hora. Tiempo de nacer, y tiempo de morir; tiempo de plantar, y tiempo de arrancar lo plantado.",
+   "autor": "Eclesiastés 3:1-2",
+   "obra": "Biblia, Reina-Valera 1909",
+   "anio": "1909",
+   "cat": [
+    "Tiempo"
+   ],
+   "tags": [
+    "momento",
+    "temporada",
+    "oportunidad",
+    "urgencia",
+    "estaciones"
+   ],
+   "usos": [
+    "discurso",
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Anáfora + antítesis",
+   "nota": "Plantilla para anuncios de temporada: \"Hay tiempo de ___ y tiempo de ___. Y este es el tiempo de ___.\"",
+   "origen": "semilla"
+  },
+  {
+   "id": "mientras-se-aplaza-la-vida-pasa",
+   "tipo": "frase",
+   "texto": "Mientras se aplaza, la vida pasa.",
+   "original": "Dum differtur vita transcurrit.",
+   "autor": "Séneca",
+   "obra": "Cartas a Lucilio, I",
+   "anio": "65",
+   "cat": [
+    "Tiempo",
+    "Prevención"
+   ],
+   "tags": [
+    "urgencia",
+    "procrastinar",
+    "después",
+    "acción"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "discurso"
+   ],
+   "figura": "Rima interna",
+   "nota": "Seis palabras para matar la objeción \"lo dejo para después\". Úsala justo antes del CTA.",
+   "origen": "semilla"
+  },
+  {
+   "id": "no-es-que-tengamos-poco-tiempo-sino-que-perdemos",
+   "tipo": "frase",
+   "texto": "No es que tengamos poco tiempo, sino que perdemos mucho.",
+   "autor": "Séneca",
+   "obra": "Sobre la brevedad de la vida",
+   "anio": "49",
+   "cat": [
+    "Tiempo"
+   ],
+   "tags": [
+    "productividad",
+    "urgencia",
+    "sistemas",
+    "automatización"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "discurso"
+   ],
+   "figura": "Correctio (no es X, sino Y)",
+   "nota": "Corrige una creencia. Ideal para vender automatización y CRM: no te falta tiempo, se te escapa.",
+   "origen": "semilla"
+  },
+  {
+   "id": "hoy-es-siempre-todavia",
+   "tipo": "frase",
+   "texto": "Hoy es siempre todavía.",
+   "autor": "Antonio Machado",
+   "obra": "Proverbios y cantares (Nuevas canciones)",
+   "anio": "1924",
+   "cat": [
+    "Tiempo",
+    "Esperanza"
+   ],
+   "tags": [
+    "urgencia",
+    "ahora",
+    "oportunidad",
+    "hoy"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Paradoja",
+   "nota": "Tres palabras de tiempo que se contradicen. Todavía estás a tiempo, pero es hoy.",
+   "origen": "semilla"
+  },
+  {
+   "id": "aprovecha-el-dia-confia-lo-menos-posible-en-el-m",
+   "tipo": "frase",
+   "texto": "Aprovecha el día; confía lo menos posible en el mañana.",
+   "original": "Carpe diem, quam minimum credula postero.",
+   "autor": "Horacio",
+   "obra": "Odas I.11",
+   "anio": "-23",
+   "cat": [
+    "Tiempo",
+    "Inspiración"
+   ],
+   "tags": [
+    "carpe diem",
+    "hoy",
+    "urgencia",
+    "acción"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "discurso"
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "nadie-se-bana-dos-veces-en-el-mismo-rio",
+   "tipo": "frase",
+   "texto": "Nadie se baña dos veces en el mismo río.",
+   "autor": "Heráclito",
+   "obra": "Fragmentos",
+   "anio": "-500",
+   "cat": [
+    "Cambio",
+    "Tiempo"
+   ],
+   "tags": [
+    "cambio",
+    "oportunidad única",
+    "transformación"
+   ],
+   "usos": [
+    "reel",
+    "discurso",
+    "anuncio"
+   ],
+   "nota": "Para ofertas que no vuelven o para hablar de transformación personal.",
+   "origen": "semilla"
+  },
+  {
+   "id": "volveran-las-oscuras-golondrinas-en-tu-balcon-su",
+   "tipo": "frase",
+   "texto": "Volverán las oscuras golondrinas en tu balcón sus nidos a colgar… pero aquellas que aprendieron nuestros nombres, ésas… ¡no volverán!",
+   "autor": "Gustavo Adolfo Bécquer",
+   "obra": "Rima LIII",
+   "anio": "1871",
+   "cat": [
+    "Nostalgia",
+    "Desamor"
+   ],
+   "tags": [
+    "regreso",
+    "pérdida",
+    "recuerdo",
+    "casa",
+    "balcón"
+   ],
+   "usos": [
+    "carta",
+    "relato"
+   ],
+   "figura": "Anáfora + contraste final",
+   "nota": "Todo vuelve… menos lo que importa. Estructura de nostalgia: lo que se repite vs. lo irrepetible.",
+   "origen": "semilla"
+  },
+  {
+   "id": "y-yo-me-ire-y-se-quedaran-los-pajaros-cantando-y",
+   "tipo": "frase",
+   "texto": "Y yo me iré. Y se quedarán los pájaros cantando; y se quedará mi huerto, con su verde árbol, y con su pozo blanco.",
+   "autor": "Juan Ramón Jiménez",
+   "obra": "El viaje definitivo",
+   "anio": "1918",
+   "cat": [
+    "Nostalgia",
+    "Hogar y familia"
+   ],
+   "tags": [
+    "legado",
+    "casa",
+    "herencia",
+    "seguro de vida",
+    "jardín"
+   ],
+   "usos": [
+    "relato",
+    "anuncio",
+    "discurso"
+   ],
+   "figura": "Polisíndeton",
+   "nota": "La casa sigue cuando uno ya no está. Imagen poderosa para legado y seguros de vida.",
+   "origen": "semilla"
+  },
+  {
+   "id": "la-vida-solo-puede-comprenderse-mirando-hacia-at",
+   "tipo": "frase",
+   "texto": "La vida solo puede comprenderse mirando hacia atrás, pero ha de vivirse mirando hacia adelante.",
+   "autor": "Søren Kierkegaard",
+   "obra": "Diarios",
+   "anio": "1843",
+   "cat": [
+    "Tiempo",
+    "Inspiración"
+   ],
+   "tags": [
+    "decisión",
+    "futuro",
+    "pasado",
+    "perspectiva"
+   ],
+   "usos": [
+    "discurso",
+    "reel"
+   ],
+   "figura": "Antítesis",
+   "nota": "Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "caminante-no-hay-camino-se-hace-camino-al-andar",
+   "tipo": "frase",
+   "texto": "Caminante, no hay camino, se hace camino al andar.",
+   "autor": "Antonio Machado",
+   "obra": "Proverbios y cantares XXIX (Campos de Castilla)",
+   "anio": "1912",
+   "cat": [
+    "Inspiración",
+    "Éxito y esfuerzo"
+   ],
+   "tags": [
+    "emprender",
+    "camino",
+    "acción",
+    "empezar",
+    "negocio"
+   ],
+   "usos": [
+    "discurso",
+    "reel",
+    "anuncio"
+   ],
+   "figura": "Paradoja + políptoton",
+   "nota": "Camino / camino / caminante: la misma raíz tres veces.",
+   "origen": "semilla"
+  },
+  {
+   "id": "despacito-y-buena-letra-el-hacer-las-cosas-bien-",
+   "tipo": "frase",
+   "texto": "Despacito y buena letra: el hacer las cosas bien importa más que el hacerlas.",
+   "autor": "Antonio Machado",
+   "obra": "Proverbios y cantares (Nuevas canciones)",
+   "anio": "1924",
+   "cat": [
+    "Éxito y esfuerzo",
+    "Verdad"
+   ],
+   "tags": [
+    "calidad",
+    "trabajo bien hecho",
+    "contratista",
+    "garantía",
+    "oficio"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Para contratistas, estéticas y cualquier oficio donde la calidad es el argumento.",
+   "origen": "semilla"
+  },
+  {
+   "id": "porque-veo-al-final-de-mi-rudo-camino-que-yo-fui",
+   "tipo": "frase",
+   "texto": "Porque veo al final de mi rudo camino que yo fui el arquitecto de mi propio destino.",
+   "autor": "Amado Nervo",
+   "obra": "En paz",
+   "anio": "1915",
+   "cat": [
+    "Inspiración",
+    "Éxito y esfuerzo"
+   ],
+   "tags": [
+    "destino",
+    "responsabilidad",
+    "arquitecto",
+    "construir",
+    "emprender"
+   ],
+   "usos": [
+    "discurso",
+    "reel",
+    "anuncio"
+   ],
+   "figura": "Metáfora",
+   "nota": "La vida como construcción. Le sirve a constructoras y a cualquier mensaje de \"tú decides\".",
+   "origen": "semilla"
+  },
+  {
+   "id": "vida-nada-me-debes-vida-estamos-en-paz",
+   "tipo": "frase",
+   "texto": "¡Vida, nada me debes! ¡Vida, estamos en paz!",
+   "autor": "Amado Nervo",
+   "obra": "En paz",
+   "anio": "1915",
+   "cat": [
+    "Inspiración",
+    "Esperanza"
+   ],
+   "tags": [
+    "gratitud",
+    "paz",
+    "cierre",
+    "satisfacción"
+   ],
+   "usos": [
+    "discurso",
+    "reel",
+    "relato"
+   ],
+   "figura": "Apóstrofe",
+   "origen": "semilla"
+  },
+  {
+   "id": "cada-uno-es-artifice-de-su-ventura",
+   "tipo": "frase",
+   "texto": "Cada uno es artífice de su ventura.",
+   "autor": "Miguel de Cervantes",
+   "obra": "Don Quijote de la Mancha, II",
+   "anio": "1615",
+   "cat": [
+    "Inspiración",
+    "Éxito y esfuerzo"
+   ],
+   "tags": [
+    "responsabilidad",
+    "destino",
+    "emprender"
+   ],
+   "usos": [
+    "discurso",
+    "reel"
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "el-que-lee-mucho-y-anda-mucho-ve-mucho-y-sabe-mu",
+   "tipo": "frase",
+   "texto": "El que lee mucho y anda mucho, ve mucho y sabe mucho.",
+   "autor": "Miguel de Cervantes",
+   "obra": "Don Quijote de la Mancha, II",
+   "anio": "1615",
+   "cat": [
+    "Inspiración",
+    "Escritura"
+   ],
+   "tags": [
+    "lectura",
+    "aprender",
+    "viajar",
+    "experiencia"
+   ],
+   "usos": [
+    "discurso",
+    "reel"
+   ],
+   "figura": "Isocolon",
+   "origen": "semilla"
+  },
+  {
+   "id": "lo-que-se-interpone-en-el-camino-se-convierte-en",
+   "tipo": "frase",
+   "texto": "Lo que se interpone en el camino se convierte en el camino.",
+   "autor": "Marco Aurelio",
+   "obra": "Meditaciones V.20",
+   "anio": "170",
+   "cat": [
+    "Coraje",
+    "Inspiración"
+   ],
+   "tags": [
+    "obstáculo",
+    "problema",
+    "resiliencia",
+    "estoicismo"
+   ],
+   "usos": [
+    "discurso",
+    "reel"
+   ],
+   "figura": "Paradoja",
+   "nota": "Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "no-pierdas-mas-tiempo-discutiendo-como-debe-ser-",
+   "tipo": "frase",
+   "texto": "No pierdas más tiempo discutiendo cómo debe ser un hombre bueno. Sé uno.",
+   "autor": "Marco Aurelio",
+   "obra": "Meditaciones X.16",
+   "anio": "170",
+   "cat": [
+    "Inspiración",
+    "Verdad"
+   ],
+   "tags": [
+    "acción",
+    "carácter",
+    "hacer",
+    "estoicismo"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Contraste largo/corto",
+   "nota": "Frase larga + frase de dos palabras. El remate corto pega más fuerte.",
+   "origen": "semilla"
+  },
+  {
+   "id": "no-son-las-cosas-las-que-nos-perturban-sino-las-",
+   "tipo": "frase",
+   "texto": "No son las cosas las que nos perturban, sino las opiniones que tenemos de ellas.",
+   "autor": "Epicteto",
+   "obra": "Enquiridión 5",
+   "anio": "125",
+   "cat": [
+    "Verdad",
+    "Inspiración"
+   ],
+   "tags": [
+    "mente",
+    "percepción",
+    "estoicismo",
+    "calma"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "figura": "Correctio",
+   "origen": "semilla"
+  },
+  {
+   "id": "un-viaje-de-mil-millas-comienza-con-un-primer-pa",
+   "tipo": "frase",
+   "texto": "Un viaje de mil millas comienza con un primer paso.",
+   "autor": "Lao Tsé",
+   "obra": "Tao Te Ching 64",
+   "anio": "-400",
+   "cat": [
+    "Inspiración"
+   ],
+   "tags": [
+    "empezar",
+    "primer paso",
+    "decisión",
+    "cta"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "discurso"
+   ],
+   "nota": "Puente natural al CTA: \"El primer paso es llenar el formulario de abajo\".",
+   "origen": "semilla"
+  },
+  {
+   "id": "quien-tiene-un-porque-para-vivir-puede-soportar-",
+   "tipo": "frase",
+   "texto": "Quien tiene un porqué para vivir puede soportar casi cualquier cómo.",
+   "autor": "Friedrich Nietzsche",
+   "obra": "El ocaso de los ídolos",
+   "anio": "1889",
+   "cat": [
+    "Coraje",
+    "Inspiración"
+   ],
+   "tags": [
+    "propósito",
+    "sentido",
+    "resiliencia"
+   ],
+   "usos": [
+    "discurso",
+    "reel"
+   ],
+   "figura": "Antítesis",
+   "origen": "semilla"
+  },
+  {
+   "id": "lo-que-no-me-mata-me-hace-mas-fuerte",
+   "tipo": "frase",
+   "texto": "Lo que no me mata me hace más fuerte.",
+   "autor": "Friedrich Nietzsche",
+   "obra": "El ocaso de los ídolos",
+   "anio": "1889",
+   "cat": [
+    "Coraje"
+   ],
+   "tags": [
+    "resiliencia",
+    "dolor",
+    "fuerza"
+   ],
+   "usos": [
+    "discurso",
+    "relato"
+   ],
+   "nota": "Ojo en reels: \"mata\" baja el alcance. Versión segura: \"Lo que no me desvive me hace más fuerte\" o \"Lo que no me rompe me hace más fuerte\".",
+   "origen": "semilla"
+  },
+  {
+   "id": "los-cobardes-mueren-muchas-veces-antes-de-su-mue",
+   "tipo": "frase",
+   "texto": "Los cobardes mueren muchas veces antes de su muerte; el valiente prueba la muerte una sola vez.",
+   "original": "Cowards die many times before their deaths; the valiant never taste of death but once.",
+   "autor": "William Shakespeare",
+   "obra": "Julio César, II.2",
+   "anio": "1599",
+   "cat": [
+    "Coraje"
+   ],
+   "tags": [
+    "miedo",
+    "valentía",
+    "decisión"
+   ],
+   "usos": [
+    "discurso",
+    "relato"
+   ],
+   "figura": "Antítesis",
+   "nota": "Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "no-temas-a-la-grandeza-algunos-nacen-grandes-otr",
+   "tipo": "frase",
+   "texto": "No temas a la grandeza: algunos nacen grandes, otros alcanzan la grandeza y a otros la grandeza les cae encima.",
+   "original": "Be not afraid of greatness: some are born great, some achieve greatness, and some have greatness thrust upon them.",
+   "autor": "William Shakespeare",
+   "obra": "Noche de reyes, II.5",
+   "anio": "1602",
+   "cat": [
+    "Inspiración",
+    "Éxito y esfuerzo"
+   ],
+   "tags": [
+    "grandeza",
+    "éxito",
+    "oportunidad"
+   ],
+   "usos": [
+    "discurso",
+    "reel"
+   ],
+   "figura": "Tricolon",
+   "nota": "Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "nuestras-dudas-son-traidoras-nos-hacen-perder-el",
+   "tipo": "frase",
+   "texto": "Nuestras dudas son traidoras: nos hacen perder el bien que podríamos ganar, por miedo a intentarlo.",
+   "original": "Our doubts are traitors, and make us lose the good we oft might win, by fearing to attempt.",
+   "autor": "William Shakespeare",
+   "obra": "Medida por medida, I.4",
+   "anio": "1604",
+   "cat": [
+    "Coraje",
+    "Persuasión"
+   ],
+   "tags": [
+    "duda",
+    "objeción",
+    "miedo",
+    "decisión",
+    "ventas"
+   ],
+   "usos": [
+    "anuncio",
+    "discurso",
+    "reel"
+   ],
+   "figura": "Personificación",
+   "nota": "Excelente para romper la objeción del \"lo voy a pensar\". Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "saber-no-es-suficiente-debemos-aplicar-querer-no",
+   "tipo": "frase",
+   "texto": "Saber no es suficiente: debemos aplicar. Querer no es suficiente: debemos hacer.",
+   "autor": "Johann Wolfgang von Goethe",
+   "obra": "Los años de peregrinaje de Wilhelm Meister",
+   "anio": "1829",
+   "cat": [
+    "Éxito y esfuerzo",
+    "Inspiración"
+   ],
+   "tags": [
+    "acción",
+    "aplicar",
+    "cursos",
+    "formación"
+   ],
+   "usos": [
+    "discurso",
+    "reel",
+    "anuncio"
+   ],
+   "figura": "Isocolon (paralelismo)",
+   "nota": "Dos frases con la misma forma. Plantilla: \"___ no es suficiente: hay que ___.\"",
+   "origen": "semilla"
+  },
+  {
+   "id": "ser-grande-es-ser-incomprendido",
+   "tipo": "frase",
+   "texto": "Ser grande es ser incomprendido.",
+   "autor": "Ralph Waldo Emerson",
+   "obra": "Confianza en uno mismo",
+   "anio": "1841",
+   "cat": [
+    "Coraje",
+    "Inspiración"
+   ],
+   "tags": [
+    "originalidad",
+    "emprender",
+    "críticas"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "nota": "Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "escribe-en-tu-corazon-que-cada-dia-es-el-mejor-d",
+   "tipo": "frase",
+   "texto": "Escribe en tu corazón que cada día es el mejor día del año.",
+   "autor": "Ralph Waldo Emerson",
+   "obra": "Días y trabajos",
+   "anio": "1870",
+   "cat": [
+    "Inspiración",
+    "Esperanza"
+   ],
+   "tags": [
+    "hoy",
+    "optimismo",
+    "actitud"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "nota": "Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "la-mayoria-de-los-hombres-lleva-una-vida-de-sile",
+   "tipo": "frase",
+   "texto": "La mayoría de los hombres lleva una vida de silenciosa desesperación.",
+   "autor": "Henry David Thoreau",
+   "obra": "Walden",
+   "anio": "1854",
+   "cat": [
+    "Drama",
+    "Verdad"
+   ],
+   "tags": [
+    "rutina",
+    "insatisfacción",
+    "dolor",
+    "problema"
+   ],
+   "usos": [
+    "reel",
+    "anuncio",
+    "relato"
+   ],
+   "nota": "Arranque de PAS: nombra un dolor que la gente siente y no dice. Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "dadme-un-punto-de-apoyo-y-movere-el-mundo",
+   "tipo": "frase",
+   "texto": "Dadme un punto de apoyo y moveré el mundo.",
+   "autor": "Arquímedes",
+   "obra": "citado por Pappus de Alejandría",
+   "anio": "-250",
+   "cat": [
+    "Éxito y esfuerzo",
+    "Persuasión"
+   ],
+   "tags": [
+    "palanca",
+    "sistemas",
+    "crm",
+    "automatización",
+    "herramienta",
+    "marketing"
+   ],
+   "usos": [
+    "anuncio",
+    "discurso",
+    "reel"
+   ],
+   "nota": "La metáfora de la palanca: perfecta para vender sistemas, CRM y marketing.",
+   "origen": "semilla"
+  },
+  {
+   "id": "llegue-vi-venci",
+   "tipo": "frase",
+   "texto": "Llegué, vi, vencí.",
+   "original": "Veni, vidi, vici.",
+   "autor": "Julio César",
+   "obra": "según Plutarco y Suetonio",
+   "anio": "-47",
+   "cat": [
+    "Éxito y esfuerzo"
+   ],
+   "tags": [
+    "victoria",
+    "rapidez",
+    "eficiencia",
+    "resultado"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "discurso"
+   ],
+   "figura": "Tricolon + asíndeton",
+   "nota": "Tres verbos sin conjunción = velocidad. Plantilla de servicio: \"Llegamos. Revisamos. Resolvimos.\"",
+   "origen": "semilla"
+  },
+  {
+   "id": "el-conocimiento-es-poder",
+   "tipo": "frase",
+   "texto": "El conocimiento es poder.",
+   "original": "Ipsa scientia potestas est.",
+   "autor": "Francis Bacon",
+   "obra": "Meditationes Sacrae",
+   "anio": "1597",
+   "cat": [
+    "Éxito y esfuerzo"
+   ],
+   "tags": [
+    "saber",
+    "información",
+    "datos",
+    "educación"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "hacer-es-la-mejor-manera-de-decir",
+   "tipo": "frase",
+   "texto": "Hacer es la mejor manera de decir.",
+   "autor": "José Martí",
+   "anio": "1884",
+   "cat": [
+    "Verdad",
+    "Éxito y esfuerzo"
+   ],
+   "tags": [
+    "acción",
+    "resultados",
+    "prueba",
+    "hechos"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "discurso"
+   ],
+   "nota": "Para cerrar un anuncio de resultados: mostrar antes/después y dejar que hable.",
+   "origen": "semilla"
+  },
+  {
+   "id": "nada-te-turbe-nada-te-espante-todo-se-pasa-dios-",
+   "tipo": "frase",
+   "texto": "Nada te turbe, nada te espante, todo se pasa, Dios no se muda; la paciencia todo lo alcanza.",
+   "autor": "Santa Teresa de Jesús",
+   "obra": "Nada te turbe",
+   "anio": "1582",
+   "cat": [
+    "Esperanza",
+    "Inspiración"
+   ],
+   "tags": [
+    "calma",
+    "paciencia",
+    "fe",
+    "tranquilidad"
+   ],
+   "usos": [
+    "carta",
+    "discurso",
+    "reel"
+   ],
+   "figura": "Anáfora",
+   "origen": "semilla"
+  },
+  {
+   "id": "todos-estamos-en-la-cuneta-pero-algunos-miramos-",
+   "tipo": "frase",
+   "texto": "Todos estamos en la cuneta, pero algunos miramos las estrellas.",
+   "original": "We are all in the gutter, but some of us are looking at the stars.",
+   "autor": "Oscar Wilde",
+   "obra": "El abanico de Lady Windermere",
+   "anio": "1892",
+   "cat": [
+    "Esperanza",
+    "Inspiración"
+   ],
+   "tags": [
+    "sueños",
+    "ambición",
+    "actitud"
+   ],
+   "usos": [
+    "reel",
+    "discurso",
+    "relato"
+   ],
+   "figura": "Antítesis",
+   "nota": "Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "hay-golpes-en-la-vida-tan-fuertes-yo-no-se",
+   "tipo": "frase",
+   "texto": "Hay golpes en la vida, tan fuertes… ¡Yo no sé!",
+   "autor": "César Vallejo",
+   "obra": "Los heraldos negros",
+   "anio": "1918",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "dolor",
+    "tragedia",
+    "pérdida",
+    "golpe"
+   ],
+   "usos": [
+    "relato",
+    "reel"
+   ],
+   "figura": "Aposiopesis",
+   "nota": "La frase se rompe porque el dolor no cabe en palabras. El silencio dice más que la descripción.",
+   "origen": "semilla"
+  },
+  {
+   "id": "que-es-la-vida-un-frenesi-que-es-la-vida-una-ilu",
+   "tipo": "frase",
+   "texto": "¿Qué es la vida? Un frenesí. ¿Qué es la vida? Una ilusión, una sombra, una ficción; y el mayor bien es pequeño: que toda la vida es sueño, y los sueños, sueños son.",
+   "autor": "Pedro Calderón de la Barca",
+   "obra": "La vida es sueño",
+   "anio": "1635",
+   "cat": [
+    "Drama",
+    "Verdad"
+   ],
+   "tags": [
+    "vida",
+    "sueño",
+    "ilusión",
+    "existencia"
+   ],
+   "usos": [
+    "discurso",
+    "relato",
+    "reel"
+   ],
+   "figura": "Pregunta + respuesta (hipófora) + enumeración",
+   "origen": "semilla"
+  },
+  {
+   "id": "ser-o-no-ser-esa-es-la-cuestion",
+   "tipo": "frase",
+   "texto": "Ser o no ser, esa es la cuestión.",
+   "original": "To be, or not to be, that is the question.",
+   "autor": "William Shakespeare",
+   "obra": "Hamlet, III.1",
+   "anio": "1603",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "decisión",
+    "duda",
+    "dilema"
+   ],
+   "usos": [
+    "reel",
+    "anuncio",
+    "discurso"
+   ],
+   "figura": "Antítesis",
+   "nota": "Plantilla de dilema para ganchos: \"___ o no ___, esa es la cuestión.\"",
+   "origen": "semilla"
+  },
+  {
+   "id": "la-vida-es-solo-una-sombra-que-camina-un-cuento-",
+   "tipo": "frase",
+   "texto": "La vida es solo una sombra que camina… un cuento contado por un idiota, lleno de ruido y furia, que no significa nada.",
+   "original": "Life's but a walking shadow… it is a tale told by an idiot, full of sound and fury, signifying nothing.",
+   "autor": "William Shakespeare",
+   "obra": "Macbeth, V.5",
+   "anio": "1606",
+   "cat": [
+    "Drama"
+   ],
+   "tags": [
+    "desesperanza",
+    "tragedia",
+    "sentido"
+   ],
+   "usos": [
+    "relato"
+   ],
+   "figura": "Metáfora",
+   "nota": "Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "todas-las-familias-felices-se-parecen-cada-famil",
+   "tipo": "frase",
+   "texto": "Todas las familias felices se parecen; cada familia infeliz lo es a su manera.",
+   "autor": "León Tolstói",
+   "obra": "Ana Karenina",
+   "anio": "1877",
+   "cat": [
+    "Drama",
+    "Hogar y familia"
+   ],
+   "tags": [
+    "familia",
+    "conflicto",
+    "primera línea",
+    "diferencia"
+   ],
+   "usos": [
+    "relato",
+    "reel",
+    "anuncio"
+   ],
+   "figura": "Antítesis",
+   "nota": "Una de las mejores primeras líneas de la novela. Plantilla de gancho: \"Todos los ___ buenos se parecen; cada ___ malo lo es a su manera.\"",
+   "origen": "semilla"
+  },
+  {
+   "id": "era-el-mejor-de-los-tiempos-era-el-peor-de-los-t",
+   "tipo": "frase",
+   "texto": "Era el mejor de los tiempos, era el peor de los tiempos; era la edad de la sabiduría, era la edad de la locura.",
+   "original": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness.",
+   "autor": "Charles Dickens",
+   "obra": "Historia de dos ciudades",
+   "anio": "1859",
+   "cat": [
+    "Drama",
+    "Cambio"
+   ],
+   "tags": [
+    "contraste",
+    "época",
+    "crisis",
+    "oportunidad",
+    "primera línea"
+   ],
+   "usos": [
+    "relato",
+    "discurso",
+    "reel",
+    "anuncio"
+   ],
+   "figura": "Anáfora + antítesis",
+   "nota": "La primera línea más imitada. Para contar un momento de crisis que también es oportunidad. Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "un-libro-debe-ser-el-hacha-que-rompa-el-mar-hela",
+   "tipo": "frase",
+   "texto": "Un libro debe ser el hacha que rompa el mar helado que llevamos dentro.",
+   "autor": "Franz Kafka",
+   "obra": "Carta a Oskar Pollak",
+   "anio": "1904",
+   "cat": [
+    "Escritura",
+    "Drama"
+   ],
+   "tags": [
+    "lectura",
+    "emoción",
+    "impacto",
+    "arte"
+   ],
+   "usos": [
+    "discurso",
+    "reel"
+   ],
+   "figura": "Metáfora",
+   "nota": "Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "la-belleza-salvara-al-mundo",
+   "tipo": "frase",
+   "texto": "La belleza salvará al mundo.",
+   "autor": "Fiódor Dostoievski",
+   "obra": "El idiota",
+   "anio": "1869",
+   "cat": [
+    "Belleza",
+    "Esperanza"
+   ],
+   "tags": [
+    "belleza",
+    "arte",
+    "salón",
+    "estética",
+    "spa"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "discurso"
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "la-belleza-es-la-eternidad-mirandose-en-un-espej",
+   "tipo": "frase",
+   "texto": "La belleza es la eternidad mirándose en un espejo. Pero vosotros sois la eternidad y vosotros sois el espejo.",
+   "original": "Beauty is eternity gazing at itself in a mirror. But you are eternity and you are the mirror.",
+   "autor": "Khalil Gibran",
+   "obra": "El profeta",
+   "anio": "1923",
+   "cat": [
+    "Belleza",
+    "Amor propio"
+   ],
+   "tags": [
+    "espejo",
+    "belleza",
+    "salón",
+    "spa",
+    "estética",
+    "autoestima"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Metáfora + giro",
+   "nota": "Primero define la belleza, luego le dice al lector: tú eres eso. Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "vuestros-hijos-no-son-vuestros-hijos-son-los-hij",
+   "tipo": "frase",
+   "texto": "Vuestros hijos no son vuestros hijos. Son los hijos y las hijas del anhelo de la Vida por sí misma.",
+   "autor": "Khalil Gibran",
+   "obra": "El profeta",
+   "anio": "1923",
+   "cat": [
+    "Hogar y familia"
+   ],
+   "tags": [
+    "hijos",
+    "padres",
+    "familia",
+    "legado",
+    "crianza"
+   ],
+   "usos": [
+    "discurso",
+    "carta",
+    "reel"
+   ],
+   "figura": "Paradoja",
+   "nota": "Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "vuestra-casa-es-vuestro-cuerpo-mas-grande",
+   "tipo": "frase",
+   "texto": "Vuestra casa es vuestro cuerpo más grande.",
+   "original": "Your house is your larger body.",
+   "autor": "Khalil Gibran",
+   "obra": "El profeta",
+   "anio": "1923",
+   "cat": [
+    "Hogar y familia",
+    "Protección"
+   ],
+   "tags": [
+    "casa",
+    "hogar",
+    "techo",
+    "remodelación",
+    "ventanas",
+    "cuidado"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Metáfora",
+   "nota": "Si la casa es un cuerpo, el techo es la piel. Base para anuncios de techos, ventanas, pintura y aislamiento. Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "un-hombre-prudente-edifico-su-casa-sobre-la-pena",
+   "tipo": "frase",
+   "texto": "Un hombre prudente edificó su casa sobre la peña; y descendió lluvia, y vinieron ríos, y soplaron vientos, y combatieron aquella casa; y no cayó, porque estaba fundada sobre la peña.",
+   "autor": "Mateo 7:24-25",
+   "obra": "Biblia, Reina-Valera 1909",
+   "anio": "1909",
+   "cat": [
+    "Protección",
+    "Hogar y familia",
+    "Prevención"
+   ],
+   "tags": [
+    "casa",
+    "techo",
+    "tormenta",
+    "lluvia",
+    "viento",
+    "cimientos",
+    "construcción",
+    "huracán"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "discurso"
+   ],
+   "figura": "Polisíndeton",
+   "nota": "La acumulación de \"y… y… y…\" hace sentir la tormenta golpe a golpe. Para techos, ventanas de impacto y seguros de casa: \"Y llovió, y granizó, y sopló el viento toda la noche… y tu casa siguió seca.\"",
+   "origen": "semilla"
+  },
+  {
+   "id": "con-sabiduria-se-edificara-la-casa-y-con-prudenc",
+   "tipo": "frase",
+   "texto": "Con sabiduría se edificará la casa, y con prudencia se afirmará.",
+   "autor": "Proverbios 24:3",
+   "obra": "Biblia, Reina-Valera 1909",
+   "anio": "1909",
+   "cat": [
+    "Hogar y familia",
+    "Prevención"
+   ],
+   "tags": [
+    "casa",
+    "construcción",
+    "decisión",
+    "remodelación"
+   ],
+   "usos": [
+    "anuncio",
+    "discurso"
+   ],
+   "figura": "Paralelismo",
+   "origen": "semilla"
+  },
+  {
+   "id": "de-mas-estima-es-el-buen-nombre-que-las-muchas-r",
+   "tipo": "frase",
+   "texto": "De más estima es el buen nombre que las muchas riquezas.",
+   "autor": "Proverbios 22:1",
+   "obra": "Biblia, Reina-Valera 1909",
+   "anio": "1909",
+   "cat": [
+    "Dinero y valor",
+    "Verdad"
+   ],
+   "tags": [
+    "reputación",
+    "reseñas",
+    "confianza",
+    "marca"
+   ],
+   "usos": [
+    "anuncio",
+    "discurso"
+   ],
+   "nota": "Para negocios que venden por reputación y reseñas.",
+   "origen": "semilla"
+  },
+  {
+   "id": "una-onza-de-prevencion-vale-mas-que-una-libra-de",
+   "tipo": "frase",
+   "texto": "Una onza de prevención vale más que una libra de cura.",
+   "original": "An ounce of prevention is worth a pound of cure.",
+   "autor": "Benjamin Franklin",
+   "obra": "Carta sobre la protección contra incendios",
+   "anio": "1735",
+   "cat": [
+    "Prevención",
+    "Protección",
+    "Dinero y valor"
+   ],
+   "tags": [
+    "prevención",
+    "mantenimiento",
+    "ahorro",
+    "inspección",
+    "seguro",
+    "techo",
+    "aire acondicionado"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Antítesis de medidas",
+   "nota": "Franklin la escribió para convencer a Filadelfia de prevenir incendios: nació como copy de prevención. Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "en-este-mundo-no-hay-nada-seguro-salvo-la-muerte",
+   "tipo": "frase",
+   "texto": "En este mundo no hay nada seguro, salvo la muerte y los impuestos.",
+   "autor": "Benjamin Franklin",
+   "obra": "Carta a Jean-Baptiste Le Roy",
+   "anio": "1789",
+   "cat": [
+    "Dinero y valor",
+    "Humor e ironía"
+   ],
+   "tags": [
+    "impuestos",
+    "contador",
+    "cpa",
+    "taxes",
+    "seguro de vida",
+    "certeza"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Gancho clásico para contadores e impuestos. Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "si-quieres-la-paz-preparate-para-la-guerra",
+   "tipo": "frase",
+   "texto": "Si quieres la paz, prepárate para la guerra.",
+   "original": "Si vis pacem, para bellum.",
+   "autor": "Vegecio",
+   "obra": "Epitoma rei militaris",
+   "anio": "390",
+   "cat": [
+    "Prevención",
+    "Protección"
+   ],
+   "tags": [
+    "preparación",
+    "temporada de huracanes",
+    "invierno",
+    "antes de"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Paradoja",
+   "nota": "Versión de anuncio: \"Si quieres dormir tranquilo en la temporada de huracanes, prepárate en primavera.\"",
+   "origen": "semilla"
+  },
+  {
+   "id": "la-gota-horada-la-piedra",
+   "tipo": "frase",
+   "texto": "La gota horada la piedra.",
+   "original": "Gutta cavat lapidem.",
+   "autor": "Ovidio",
+   "obra": "Epístolas desde el Ponto IV.10",
+   "anio": "12",
+   "cat": [
+    "Prevención",
+    "Éxito y esfuerzo"
+   ],
+   "tags": [
+    "gotera",
+    "agua",
+    "humedad",
+    "techo",
+    "constancia",
+    "daño lento"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "discurso"
+   ],
+   "nota": "Doble lectura: la constancia vence, y una gotera pequeña destruye. Oro para anuncios de techos e impermeabilización.",
+   "origen": "semilla"
+  },
+  {
+   "id": "lo-bueno-si-breve-dos-veces-bueno",
+   "tipo": "frase",
+   "texto": "Lo bueno, si breve, dos veces bueno.",
+   "autor": "Baltasar Gracián",
+   "obra": "Oráculo manual y arte de prudencia",
+   "anio": "1647",
+   "cat": [
+    "Escritura",
+    "Persuasión"
+   ],
+   "tags": [
+    "brevedad",
+    "copy",
+    "síntesis",
+    "edición"
+   ],
+   "usos": [
+    "discurso",
+    "reel"
+   ],
+   "figura": "Elipsis",
+   "origen": "semilla"
+  },
+  {
+   "id": "escribi-esta-carta-mas-larga-solo-porque-no-tuve",
+   "tipo": "frase",
+   "texto": "Escribí esta carta más larga solo porque no tuve tiempo de hacerla más corta.",
+   "autor": "Blaise Pascal",
+   "obra": "Cartas provinciales XVI",
+   "anio": "1657",
+   "cat": [
+    "Escritura",
+    "Humor e ironía"
+   ],
+   "tags": [
+    "brevedad",
+    "edición",
+    "copy",
+    "carta"
+   ],
+   "usos": [
+    "discurso",
+    "reel"
+   ],
+   "figura": "Paradoja",
+   "nota": "Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "el-corazon-tiene-razones-que-la-razon-no-conoce",
+   "tipo": "frase",
+   "texto": "El corazón tiene razones que la razón no conoce.",
+   "autor": "Blaise Pascal",
+   "obra": "Pensamientos",
+   "anio": "1670",
+   "cat": [
+    "Persuasión",
+    "Amor"
+   ],
+   "tags": [
+    "emoción",
+    "decisión",
+    "compra emocional",
+    "corazón"
+   ],
+   "usos": [
+    "anuncio",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Políptoton",
+   "nota": "La base de todo copy: la gente decide con emoción y justifica con razón.",
+   "origen": "semilla"
+  },
+  {
+   "id": "la-diferencia-entre-la-palabra-casi-correcta-y-l",
+   "tipo": "frase",
+   "texto": "La diferencia entre la palabra casi correcta y la palabra correcta es la diferencia entre la luciérnaga y el relámpago.",
+   "autor": "Mark Twain",
+   "obra": "Carta a George Bainton",
+   "anio": "1888",
+   "cat": [
+    "Escritura"
+   ],
+   "tags": [
+    "palabra",
+    "precisión",
+    "copy",
+    "edición"
+   ],
+   "usos": [
+    "discurso",
+    "reel"
+   ],
+   "figura": "Comparación",
+   "nota": "Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "la-brevedad-es-el-alma-del-ingenio",
+   "tipo": "frase",
+   "texto": "La brevedad es el alma del ingenio.",
+   "original": "Brevity is the soul of wit.",
+   "autor": "William Shakespeare",
+   "obra": "Hamlet, II.2",
+   "anio": "1603",
+   "cat": [
+    "Escritura"
+   ],
+   "tags": [
+    "brevedad",
+    "copy",
+    "humor"
+   ],
+   "usos": [
+    "reel",
+    "discurso"
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "solo-hay-una-cosa-en-el-mundo-peor-que-hablen-de",
+   "tipo": "frase",
+   "texto": "Solo hay una cosa en el mundo peor que hablen de ti, y es que no hablen de ti.",
+   "autor": "Oscar Wilde",
+   "obra": "El retrato de Dorian Gray",
+   "anio": "1890",
+   "cat": [
+    "Persuasión",
+    "Humor e ironía"
+   ],
+   "tags": [
+    "visibilidad",
+    "marketing",
+    "redes",
+    "marca",
+    "atención"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Para vender marketing y presencia en redes. Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "puedo-resistir-todo-excepto-la-tentacion",
+   "tipo": "frase",
+   "texto": "Puedo resistir todo, excepto la tentación.",
+   "original": "I can resist everything except temptation.",
+   "autor": "Oscar Wilde",
+   "obra": "El abanico de Lady Windermere",
+   "anio": "1892",
+   "cat": [
+    "Placer",
+    "Humor e ironía"
+   ],
+   "tags": [
+    "comida",
+    "restaurante",
+    "postre",
+    "antojo",
+    "tentación"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Paradoja",
+   "nota": "Ideal para restaurantes y postres. Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "la-ropa-hace-al-hombre-la-gente-desnuda-tiene-po",
+   "tipo": "frase",
+   "texto": "La ropa hace al hombre. La gente desnuda tiene poca o ninguna influencia en la sociedad.",
+   "autor": "Mark Twain",
+   "obra": "Más máximas de Mark Twain",
+   "anio": "1927",
+   "cat": [
+    "Humor e ironía",
+    "Belleza"
+   ],
+   "tags": [
+    "imagen",
+    "apariencia",
+    "moda",
+    "salón",
+    "primera impresión"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Giro humorístico",
+   "nota": "Afirmación seria + remate absurdo. Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "siempre-tenemos-fuerza-suficiente-para-soportar-",
+   "tipo": "frase",
+   "texto": "Siempre tenemos fuerza suficiente para soportar los males ajenos.",
+   "autor": "François de La Rochefoucauld",
+   "obra": "Máximas 19",
+   "anio": "1665",
+   "cat": [
+    "Humor e ironía",
+    "Verdad"
+   ],
+   "tags": [
+    "empatía",
+    "ironía",
+    "egoísmo"
+   ],
+   "usos": [
+    "reel",
+    "relato"
+   ],
+   "nota": "Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "vencereis-pero-no-convencereis",
+   "tipo": "frase",
+   "texto": "Venceréis, pero no convenceréis.",
+   "autor": "Miguel de Unamuno",
+   "obra": "Discurso en la Universidad de Salamanca",
+   "anio": "1936",
+   "cat": [
+    "Persuasión",
+    "Coraje"
+   ],
+   "tags": [
+    "persuasión",
+    "razón",
+    "fuerza",
+    "convencer"
+   ],
+   "usos": [
+    "discurso",
+    "reel"
+   ],
+   "figura": "Paronomasia",
+   "nota": "Vencer/convencer: dos palabras casi iguales con sentidos opuestos. La diferencia entre imponer y persuadir.",
+   "origen": "semilla"
+  },
+  {
+   "id": "la-publicidad-es-simplemente-el-arte-de-vender",
+   "tipo": "frase",
+   "texto": "La publicidad es simplemente el arte de vender.",
+   "original": "Advertising is salesmanship.",
+   "autor": "Claude C. Hopkins",
+   "obra": "Publicidad científica",
+   "anio": "1923",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "publicidad",
+    "ventas",
+    "copy",
+    "marketing"
+   ],
+   "usos": [
+    "discurso",
+    "reel"
+   ],
+   "nota": "Hopkins: el anuncio se mide como un vendedor, por lo que vende. Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "las-generalidades-resbalan-sobre-el-entendimient",
+   "tipo": "frase",
+   "texto": "Las generalidades resbalan sobre el entendimiento humano como el agua sobre el lomo de un pato.",
+   "autor": "Claude C. Hopkins",
+   "obra": "Publicidad científica",
+   "anio": "1923",
+   "cat": [
+    "Persuasión",
+    "Escritura"
+   ],
+   "tags": [
+    "especificidad",
+    "números",
+    "detalle",
+    "copy"
+   ],
+   "usos": [
+    "discurso",
+    "reel"
+   ],
+   "figura": "Símil",
+   "nota": "La regla de oro: cifras y detalles concretos venden; los adjetivos genéricos no. Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "el-consumidor-no-es-un-idiota-es-tu-esposa",
+   "tipo": "frase",
+   "texto": "El consumidor no es un idiota: es tu esposa.",
+   "autor": "David Ogilvy",
+   "obra": "Confesiones de un publicitario",
+   "anio": "1963",
+   "cat": [
+    "Persuasión",
+    "Verdad"
+   ],
+   "tags": [
+    "respeto",
+    "cliente",
+    "copy",
+    "inteligencia"
+   ],
+   "usos": [
+    "discurso",
+    "reel"
+   ],
+   "nota": "No le hables al cliente como si fuera tonto. Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "di-la-verdad-pero-hazla-fascinante",
+   "tipo": "frase",
+   "texto": "Di la verdad, pero hazla fascinante.",
+   "autor": "David Ogilvy",
+   "anio": "1963",
+   "cat": [
+    "Persuasión",
+    "Verdad",
+    "Escritura"
+   ],
+   "tags": [
+    "honestidad",
+    "copy",
+    "storytelling"
+   ],
+   "usos": [
+    "discurso",
+    "reel"
+   ],
+   "nota": "Traducción de Gighopp.",
+   "origen": "semilla"
+  },
+  {
+   "id": "el-copy-no-crea-el-deseo-toma-esperanzas-suenos-",
+   "tipo": "frase",
+   "texto": "El copy no crea el deseo: toma esperanzas, sueños y miedos que ya existen y los enfoca sobre un producto.",
+   "autor": "Eugene Schwartz (idea)",
+   "obra": "Breakthrough Advertising",
+   "anio": "1966",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "deseo",
+    "mercado",
+    "copy",
+    "investigación"
+   ],
+   "usos": [
+    "discurso"
+   ],
+   "nota": "Paráfrasis de la idea central del libro, no cita textual. Por eso investigamos ganadores antes de escribir.",
+   "origen": "semilla"
+  },
+  {
+   "id": "la-mayor-ventaja-no-es-el-mejor-texto-ni-la-mejo",
+   "tipo": "frase",
+   "texto": "La mayor ventaja no es el mejor texto, ni la mejor oferta: es una multitud hambrienta.",
+   "autor": "Gary Halbert (idea)",
+   "obra": "The Boron Letters",
+   "anio": "1984",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "mercado",
+    "audiencia",
+    "segmentación",
+    "demanda"
+   ],
+   "usos": [
+    "discurso"
+   ],
+   "nota": "Paráfrasis de su famosa lección del puesto de hamburguesas. Primero el mercado, después el copy.",
+   "origen": "semilla"
+  },
+  {
+   "id": "mas-vale-prevenir-que-lamentar",
+   "tipo": "refran",
+   "texto": "Más vale prevenir que lamentar.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Prevención"
+   ],
+   "tags": [
+    "prevención",
+    "techo",
+    "mantenimiento",
+    "seguro",
+    "inspección"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato"
+   ],
+   "nota": "El refrán de la prevención por excelencia. Funciona mejor como remate que como titular (está muy gastado).",
+   "origen": "semilla"
+  },
+  {
+   "id": "lo-barato-sale-caro",
+   "tipo": "refran",
+   "texto": "Lo barato sale caro.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Dinero y valor"
+   ],
+   "tags": [
+    "precio",
+    "calidad",
+    "objeción",
+    "presupuesto",
+    "contratista"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato"
+   ],
+   "nota": "Para la objeción de precio: el cliente ya lo cree, solo hay que recordárselo.",
+   "origen": "semilla"
+  },
+  {
+   "id": "no-dejes-para-manana-lo-que-puedas-hacer-hoy",
+   "tipo": "refran",
+   "texto": "No dejes para mañana lo que puedas hacer hoy.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Tiempo"
+   ],
+   "tags": [
+    "urgencia",
+    "procrastinar",
+    "hoy"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato"
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "camaron-que-se-duerme-se-lo-lleva-la-corriente",
+   "tipo": "refran",
+   "texto": "Camarón que se duerme se lo lleva la corriente.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Tiempo",
+    "Prevención"
+   ],
+   "tags": [
+    "urgencia",
+    "oferta limitada",
+    "competencia"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato"
+   ],
+   "nota": "Urgencia en tono latino y cercano.",
+   "origen": "semilla"
+  },
+  {
+   "id": "en-casa-de-herrero-cuchillo-de-palo",
+   "tipo": "refran",
+   "texto": "En casa de herrero, cuchillo de palo.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Humor e ironía"
+   ],
+   "tags": [
+    "ironía",
+    "contratista",
+    "marketing",
+    "agencia"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato"
+   ],
+   "nota": "Gancho autocrítico: \"En casa de herrero… ¿cuchillo de palo? En la nuestra no.\"",
+   "origen": "semilla"
+  },
+  {
+   "id": "ojos-que-no-ven-corazon-que-no-siente",
+   "tipo": "refran",
+   "texto": "Ojos que no ven, corazón que no siente.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Prevención",
+    "Verdad"
+   ],
+   "tags": [
+    "techo",
+    "ático",
+    "moho",
+    "humedad",
+    "inspección",
+    "oculto"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato"
+   ],
+   "nota": "Para invertirlo: \"Ojos que no ven… techo que se está pudriendo.\" Lo que no ves en tu ático igual te cuesta.",
+   "origen": "semilla"
+  },
+  {
+   "id": "al-mal-tiempo-buena-cara",
+   "tipo": "refran",
+   "texto": "Al mal tiempo, buena cara.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Esperanza"
+   ],
+   "tags": [
+    "actitud",
+    "tormenta",
+    "crisis"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato"
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "el-que-no-arriesga-no-gana",
+   "tipo": "refran",
+   "texto": "El que no arriesga no gana.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Coraje",
+    "Éxito y esfuerzo"
+   ],
+   "tags": [
+    "riesgo",
+    "emprender",
+    "decisión"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato"
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "cuando-el-rio-suena-piedras-trae",
+   "tipo": "refran",
+   "texto": "Cuando el río suena, piedras trae.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Verdad"
+   ],
+   "tags": [
+    "señales",
+    "rumor",
+    "advertencia",
+    "ruido"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato"
+   ],
+   "nota": "Para señales de alerta: \"Si tu aire hace ese ruido… cuando el río suena, piedras trae.\"",
+   "origen": "semilla"
+  },
+  {
+   "id": "dime-con-quien-andas-y-te-dire-quien-eres",
+   "tipo": "refran",
+   "texto": "Dime con quién andas y te diré quién eres.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Verdad"
+   ],
+   "tags": [
+    "reputación",
+    "clientes",
+    "prueba social",
+    "aliados"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato"
+   ],
+   "nota": "Para mostrar logos o clientes que ya confían en ti.",
+   "origen": "semilla"
+  },
+  {
+   "id": "mas-vale-pajaro-en-mano-que-cien-volando",
+   "tipo": "refran",
+   "texto": "Más vale pájaro en mano que cien volando.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Dinero y valor"
+   ],
+   "tags": [
+    "oferta",
+    "certeza",
+    "ahora"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato"
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "a-palabras-necias-oidos-sordos",
+   "tipo": "refran",
+   "texto": "A palabras necias, oídos sordos.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Verdad"
+   ],
+   "tags": [
+    "críticas",
+    "haters",
+    "enfoque"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato"
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "no-hay-mal-que-por-bien-no-venga",
+   "tipo": "refran",
+   "texto": "No hay mal que por bien no venga.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Esperanza",
+    "Cambio"
+   ],
+   "tags": [
+    "crisis",
+    "oportunidad",
+    "giro"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato"
+   ],
+   "nota": "Base de una historia de giro: lo malo que terminó trayendo algo bueno.",
+   "origen": "semilla"
+  },
+  {
+   "id": "agua-pasada-no-mueve-molino",
+   "tipo": "refran",
+   "texto": "Agua pasada no mueve molino.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Tiempo",
+    "Cambio"
+   ],
+   "tags": [
+    "pasado",
+    "soltar",
+    "nuevo comienzo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato"
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "el-tiempo-es-oro",
+   "tipo": "refran",
+   "texto": "El tiempo es oro.",
+   "autor": "Refrán popular",
+   "cat": [
+    "Tiempo",
+    "Dinero y valor"
+   ],
+   "tags": [
+    "tiempo",
+    "productividad",
+    "automatización"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato"
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "anafora",
+   "tipo": "figura",
+   "titulo": "Anáfora",
+   "texto": "Repetir la misma palabra o frase al inicio de varias oraciones seguidas. Crea ritmo, insistencia y emoción creciente.",
+   "autor": "Ejemplos: Bécquer (Rima XXIII), Eclesiastés 3, Dickens",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "repetición",
+    "ritmo",
+    "emoción"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Anáfora",
+   "plantilla": "[Palabra] ___. [Palabra] ___. [Palabra] ___.",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "Un techo para las tormentas de junio. Un techo para el granizo de marzo. Un techo para que tus hijos duerman sin oír la gotera."
+    },
+    {
+     "nicho": "Spa",
+     "texto": "Para ti, que cuidas a todos. Para ti, que nunca tienes una hora libre. Para ti, que mereces una tarde sin pensar en nadie más."
+    },
+    {
+     "nicho": "Carta de amor",
+     "texto": "Te elegí en la calma. Te elegí en la tormenta. Te elegiría otra vez mañana."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "epifora",
+   "tipo": "figura",
+   "titulo": "Epífora",
+   "texto": "Repetir la misma palabra al final de varias oraciones. El cierre repetido se vuelve martillo.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "repetición",
+    "cierre",
+    "ritmo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Epífora",
+   "plantilla": "___ [palabra]. ___ [palabra]. ___ [palabra].",
+   "ejemplos": [
+    {
+     "nicho": "Aire acondicionado",
+     "texto": "Llegas del trabajo, y está fresco. Te acuestas, y está fresco. Agosto a las 3 de la tarde… y está fresco."
+    },
+    {
+     "nicho": "Seguros",
+     "texto": "Si mañana no estás, tu casa sigue pagada. La universidad de tus hijos, pagada. Las deudas, pagadas."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "anadiplosis-cadena",
+   "tipo": "figura",
+   "titulo": "Anadiplosis (cadena)",
+   "texto": "La última palabra de una frase es la primera de la siguiente. Crea una cadena de causa y consecuencia.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "causa",
+    "consecuencia",
+    "cadena",
+    "agitar"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Anadiplosis (cadena)",
+   "plantilla": "___ trae [A]. [A] trae [B]. [B] trae [C].",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "Una gotera trae humedad. La humedad trae moho. El moho trae una factura de 15 mil dólares."
+    },
+    {
+     "nicho": "Marketing",
+     "texto": "Sin anuncios no hay leads. Sin leads no hay citas. Sin citas no hay ventas."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "quiasmo-ab-ba",
+   "tipo": "figura",
+   "titulo": "Quiasmo (AB-BA)",
+   "texto": "Cruzar dos ideas en orden invertido. Suena a sentencia, se memoriza fácil.",
+   "autor": "Clásico: Rubén Darío, \"Cuando quiero llorar, no lloro… y a veces lloro sin querer\".",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "inversión",
+    "sentencia",
+    "eslogan"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Quiasmo (AB-BA)",
+   "plantilla": "[A] a [B], y [B] a [A].",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "Protege tu techo hoy, y tu techo protegerá a tu familia mañana."
+    },
+    {
+     "nicho": "Spa",
+     "texto": "Cuida tu piel, y tu piel cuidará de ti."
+    },
+    {
+     "nicho": "Solar",
+     "texto": "Deja de trabajar para pagar la luz: pon la luz a trabajar para ti."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "antitesis",
+   "tipo": "figura",
+   "titulo": "Antítesis",
+   "texto": "Poner dos ideas opuestas una al lado de la otra. El contraste hace evidente la decisión correcta.",
+   "autor": "Clásico: Dickens, \"Era el mejor de los tiempos, era el peor de los tiempos\".",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "contraste",
+    "objeción de precio",
+    "decisión"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Antítesis",
+   "plantilla": "[Opción A] se paga [una vez]. [Opción B] se paga [cada vez que ___].",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "Un techo nuevo se paga una vez. Un techo viejo se paga cada vez que llueve."
+    },
+    {
+     "nicho": "Ventanas",
+     "texto": "Las ventanas viejas no se notan en la casa. Se notan en la factura."
+    },
+    {
+     "nicho": "Restaurantes",
+     "texto": "Cocinar en casa: una hora. Pedir aquí: diez minutos. Sabor: no hay comparación."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "tricolon-regla-de-tres",
+   "tipo": "figura",
+   "titulo": "Tricolon (regla de tres)",
+   "texto": "Tres elementos en serie, idealmente cada uno un poco más largo o más fuerte. El cerebro siente que tres está completo.",
+   "autor": "Clásico: \"Llegué, vi, vencí\". Lincoln: \"del pueblo, por el pueblo y para el pueblo\".",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "ritmo",
+    "eslogan",
+    "beneficios"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Tricolon (regla de tres)",
+   "plantilla": "[Uno]. [Dos]. [Tres, el más fuerte].",
+   "ejemplos": [
+    {
+     "nicho": "Servicio",
+     "texto": "Llegamos. Revisamos. Te entregamos el techo en un día."
+    },
+    {
+     "nicho": "Salón",
+     "texto": "Brillo. Suavidad. Y por fin un pelo que se peina solo."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "gradacion-climax",
+   "tipo": "figura",
+   "titulo": "Gradación (clímax)",
+   "texto": "Ordenar ideas de menor a mayor intensidad hasta llegar al punto más alto.",
+   "autor": "Clásico: Bécquer, \"Por una mirada, un mundo; por una sonrisa, un cielo; por un beso…\".",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "escalar",
+    "agitación",
+    "tensión",
+    "historia"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Gradación (clímax)",
+   "plantilla": "Primero ___. Después ___. Y un día ___.",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "Primero una mancha en el techo de la sala. Después una gotera. Y un día, el yeso en el piso."
+    },
+    {
+     "nicho": "Estética",
+     "texto": "Primero te ves al espejo. Después te sonríes. Después ya no quieres irte."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "polisindeton",
+   "tipo": "figura",
+   "titulo": "Polisíndeton",
+   "texto": "Repetir la conjunción \"y\" para que cada elemento pese y se acumule. Hace sentir el paso del tiempo o la avalancha.",
+   "autor": "Clásico: Mateo 7:25, la casa sobre la roca.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "acumulación",
+    "tormenta",
+    "ritmo lento"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Polisíndeton",
+   "plantilla": "Y ___, y ___, y ___… y [resultado].",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "Y llovió, y granizó, y sopló el viento toda la noche… y tu sala siguió seca."
+    },
+    {
+     "nicho": "Relato",
+     "texto": "Y esperó, y esperó, y siguió esperando, y nunca volvió a sonar el teléfono."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "asindeton",
+   "tipo": "figura",
+   "titulo": "Asíndeton",
+   "texto": "Quitar las conjunciones. Acelera el ritmo y transmite rapidez y eficiencia.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "rapidez",
+    "eficiencia",
+    "acción"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Asíndeton",
+   "plantilla": "[Verbo], [verbo], [verbo], [verbo].",
+   "ejemplos": [
+    {
+     "nicho": "Servicio técnico",
+     "texto": "Llamas, llegamos, diagnosticamos, arreglamos. Mismo día."
+    },
+    {
+     "nicho": "Restaurante",
+     "texto": "Pides, esperas diez minutos, comes, repites."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "pregunta-retorica",
+   "tipo": "figura",
+   "titulo": "Pregunta retórica",
+   "texto": "Una pregunta que no busca respuesta: obliga al lector a responderla por dentro.",
+   "autor": "Clásico: Bécquer, \"¿Qué es poesía? ¿Y tú me lo preguntas?\".",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "gancho",
+    "dolor",
+    "reflexión"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Pregunta retórica",
+   "plantilla": "¿Cuántas [veces/meses] más vas a ___?",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "¿Cuántas veces más vas a poner un balde debajo de esa gotera?"
+    },
+    {
+     "nicho": "Aire acondicionado",
+     "texto": "¿De verdad quieres pasar otro agosto durmiendo con el ventilador en la cara?"
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "hipofora-pregunta-y-respuesta",
+   "tipo": "figura",
+   "titulo": "Hipófora (pregunta y respuesta)",
+   "texto": "Hacer la pregunta que tiene el cliente y responderla uno mismo. Anticipa objeciones.",
+   "autor": "Clásico: Calderón, \"¿Qué es la vida? Un frenesí\".",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "objeción",
+    "confianza",
+    "faq"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Hipófora (pregunta y respuesta)",
+   "plantilla": "¿Por qué ___? Porque ___.",
+   "ejemplos": [
+    {
+     "nicho": "Ofertas",
+     "texto": "¿Por qué la inspección es gratis? Porque 7 de cada 10 techos que revisamos no necesitan cambio, y preferimos que nos recuerdes por eso."
+    },
+    {
+     "nicho": "Seguros",
+     "texto": "¿Que si es caro? Caro es que tu familia tenga que vender la casa."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "correctio-no-es-x-es-y",
+   "tipo": "figura",
+   "titulo": "Correctio (no es X, es Y)",
+   "texto": "Decir algo y corregirlo de inmediato por algo más fuerte. Redefine el producto.",
+   "autor": "Clásico: Séneca, \"No es que tengamos poco tiempo, sino que perdemos mucho\".",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "reencuadre",
+    "valor",
+    "emoción",
+    "beneficio"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Correctio (no es X, es Y)",
+   "plantilla": "No es [producto]. Es [lo que realmente significa].",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "No es un techo. Es lo único que hay entre tu familia y la tormenta."
+    },
+    {
+     "nicho": "Salón",
+     "texto": "No es un corte. Es la primera vez en meses que te vas a reconocer en el espejo."
+    },
+    {
+     "nicho": "Seguros",
+     "texto": "No es un seguro. Es tu voz diciendo \"están protegidos\" cuando ya no puedas decirlo."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "pretericion",
+   "tipo": "figura",
+   "titulo": "Preterición",
+   "texto": "Decir que no vas a mencionar algo… y mencionarlo. Pone el tema sobre la mesa sin parecer insistente.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "sutileza",
+    "miedo",
+    "agitación suave"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Preterición",
+   "plantilla": "No te voy a hablar de ___, ni de ___. Solo te pregunto: ___",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "No te voy a hablar del moho, ni de lo que cuesta un cielo raso nuevo. Solo te pregunto: ¿cuándo fue la última vez que alguien subió a revisar tu techo?"
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "aposiopesis-frase-interrumpida",
+   "tipo": "figura",
+   "titulo": "Aposiopesis (frase interrumpida)",
+   "texto": "Cortar la frase en el punto de máxima tensión. El lector completa lo que falta, y lo que imagina es peor.",
+   "autor": "Clásico: Vallejo, \"Hay golpes en la vida, tan fuertes… ¡Yo no sé!\".",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "suspenso",
+    "tensión",
+    "misterio"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Aposiopesis (frase interrumpida)",
+   "plantilla": "Y si ___ … [silencio / puntos suspensivos].",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "Y si esta temporada de huracanes viene como la del año pasado…"
+    },
+    {
+     "nicho": "Carta de amor",
+     "texto": "Si supieras lo que pienso cada vez que te veo dormir…"
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "apostrofe",
+   "tipo": "figura",
+   "titulo": "Apóstrofe",
+   "texto": "Hablarle directamente a algo o alguien que no puede responder: una cosa, un ausente, una época.",
+   "autor": "Clásico: Amado Nervo, \"¡Vida, nada me debes!\".",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "carta",
+    "personificación",
+    "emoción",
+    "creativo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Apóstrofe",
+   "plantilla": "Querido [objeto/persona]: ___",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "Querido techo: llevas veinte años aguantando sol, granizo y huracanes por nosotros. Ya es hora de que alguien te cuide a ti."
+    },
+    {
+     "nicho": "Carta de amor",
+     "texto": "Querida tú de hace diez años: no tengas miedo, él sí llegó."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "metafora",
+   "tipo": "figura",
+   "titulo": "Metáfora",
+   "texto": "Decir que algo ES otra cosa. Transfiere la emoción de una imagen al producto.",
+   "autor": "Clásico: Gibran, \"Vuestra casa es vuestro cuerpo más grande\".",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "imagen",
+    "emoción"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Metáfora",
+   "plantilla": "Tu [producto] es [imagen con emoción].",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "Tu techo es el paraguas de toda tu familia."
+    },
+    {
+     "nicho": "CRM",
+     "texto": "Un CRM es la memoria que tu negocio no tiene."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "hiperbole",
+   "tipo": "figura",
+   "titulo": "Hipérbole",
+   "texto": "Exagerar con intención (y con humor) para que el beneficio se sienta.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "humor",
+    "beneficio",
+    "exagerar"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Hipérbole",
+   "plantilla": "Tan [beneficio] que vas a ___.",
+   "ejemplos": [
+    {
+     "nicho": "Aire acondicionado",
+     "texto": "Tu casa va a estar tan fresca que vas a sacar un suéter en julio."
+    },
+    {
+     "nicho": "Restaurante",
+     "texto": "Una porción tan grande que vas a necesitar un mapa."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "litote",
+   "tipo": "figura",
+   "titulo": "Lítote",
+   "texto": "Afirmar algo negando lo contrario. Suena modesto y por eso convence.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "sutileza",
+    "elegancia",
+    "modestia"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Lítote",
+   "plantilla": "No es poca cosa ___.",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "No es poca cosa dormir tranquilo cuando llueve."
+    },
+    {
+     "nicho": "Estética",
+     "texto": "No está nada mal que te pregunten qué te hiciste."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "paradoja",
+   "tipo": "figura",
+   "titulo": "Paradoja",
+   "texto": "Una afirmación que parece contradictoria pero esconde una verdad. Obliga a releer.",
+   "autor": "Clásico: Machado, \"Hoy es siempre todavía\".",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "contradicción",
+    "insight",
+    "curiosidad"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Paradoja",
+   "plantilla": "Mientras más ___, más ___.",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "Mientras más esperas para no gastar, más caro te sale."
+    },
+    {
+     "nicho": "Spa",
+     "texto": "La hora que te tomas para ti es la que más energía le devuelve a tu familia."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "oximoron",
+   "tipo": "figura",
+   "titulo": "Oxímoron",
+   "texto": "Juntar dos palabras opuestas en una misma expresión.",
+   "autor": "Clásico: Quevedo, \"Es hielo abrasador, es fuego helado\".",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "contradicción",
+    "poético",
+    "memorable"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Oxímoron",
+   "plantilla": "[Sustantivo] + [adjetivo opuesto].",
+   "ejemplos": [
+    {
+     "nicho": "Aire acondicionado",
+     "texto": "Ese silencio ensordecedor de una casa sin aire en agosto."
+    },
+    {
+     "nicho": "Restaurante",
+     "texto": "Un pecado saludable."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "aliteracion",
+   "tipo": "figura",
+   "titulo": "Aliteración",
+   "texto": "Repetir un mismo sonido para que la frase suene y se recuerde.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "sonido",
+    "eslogan",
+    "memorable"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Aliteración",
+   "plantilla": "Sin [s-], sin [s-], sin [s-].",
+   "ejemplos": [
+    {
+     "nicho": "Contratistas",
+     "texto": "Sin sustos, sin sorpresas, sin sobrecostos."
+    },
+    {
+     "nicho": "Salón",
+     "texto": "Brillo, belleza y buen pelo."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "concesion",
+   "tipo": "figura",
+   "titulo": "Concesión",
+   "texto": "Darle la razón al cliente en algo pequeño para ganar en lo grande. Desarma objeciones.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "objeción",
+    "empatía",
+    "cierre"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Concesión",
+   "plantilla": "Sí, podrías ___. Pero ___.",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "Sí, podrías esperar al próximo verano. Pero la tormenta no va a esperar a que estés listo."
+    },
+    {
+     "nicho": "Marketing",
+     "texto": "Sí, puedes seguir publicando tú mismo. Pero cada hora que pasas editando es una hora que no estás vendiendo."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "paronomasia",
+   "tipo": "figura",
+   "titulo": "Paronomasia",
+   "texto": "Usar dos palabras que suenan casi igual pero significan distinto.",
+   "autor": "Clásico: Unamuno, \"Venceréis, pero no convenceréis\".",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "juego de palabras",
+    "eslogan"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Paronomasia",
+   "plantilla": "___ [palabra], pero no ___ [palabra casi igual].",
+   "ejemplos": [
+    {
+     "nicho": "Persuasión",
+     "texto": "Una buena oferta no presiona: impresiona."
+    },
+    {
+     "nicho": "Techos",
+     "texto": "No es un gasto, es un gusto: dormir seco."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "sinecdoque",
+   "tipo": "figura",
+   "titulo": "Sinécdoque",
+   "texto": "Nombrar la parte por el todo. Hace concreto lo abstracto.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "prueba social",
+    "concreto",
+    "números"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato",
+    "carta",
+    "discurso"
+   ],
+   "figura": "Sinécdoque",
+   "plantilla": "[Número] [partes] que ya ___.",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "Hay 340 techos en Katy que ya no gotean."
+    },
+    {
+     "nicho": "Salón",
+     "texto": "Más de 2.000 cabezas que salieron de aquí felices."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "pas-problema-agitacion-solucion",
+   "tipo": "estructura",
+   "titulo": "PAS: Problema · Agitación · Solución",
+   "texto": "Nombra el dolor, lo haces sentir más fuerte con consecuencias concretas, y presentas la salida.",
+   "autor": "Fórmula clásica de respuesta directa",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "dolor",
+    "agitación",
+    "clásico"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "plantilla": "Problema: ¿Tienes ___?\nAgitación: Eso significa ___ y, si no lo resuelves, ___.\nSolución: Con ___ lo resuelves en ___. Llena el formulario de abajo.",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "¿Tu techo tiene más de 15 años?\n\nCada aguacero le quita un poco más. Primero es una mancha, luego una gotera, y cuando lo notas ya hay moho en el ático.\n\nTe lo revisamos gratis esta semana. Llena el formulario de abajo."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "aida-atencion-interes-deseo-accion",
+   "tipo": "estructura",
+   "titulo": "AIDA: Atención · Interés · Deseo · Acción",
+   "texto": "El recorrido clásico: detener el scroll, dar una razón para seguir, hacer querer y pedir el paso.",
+   "autor": "E. St. Elmo Lewis, 1898",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "embudo",
+    "clásico"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "plantilla": "Atención: [gancho]\nInterés: [dato o historia]\nDeseo: [cómo se ve tu vida con esto]\nAcción: [qué hacer ahora]",
+   "ejemplos": [
+    {
+     "nicho": "Aire acondicionado",
+     "texto": "¿31 °C dentro de tu casa?\n\nUn equipo de más de 12 años gasta hasta el doble de luz.\n\nImagina llegar a casa y que el aire te reciba fresco, con una factura más baja.\n\nPide tu evaluación gratis abajo."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "bab-antes-despues-puente",
+   "tipo": "estructura",
+   "titulo": "BAB: Antes · Después · Puente",
+   "texto": "Muestra la vida de hoy, la vida que quiere, y el producto como el puente entre las dos.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "transformación",
+    "antes y después"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "plantilla": "Antes: Hoy ___.\nDespués: Imagina ___.\nPuente: ___ es lo que te lleva de un lado a otro.",
+   "ejemplos": [
+    {
+     "nicho": "Salón",
+     "texto": "Hoy te recoges el pelo porque no sabes qué hacer con él.\n\nImagina salir de casa sin pensarlo dos veces, con el pelo liso y brillante por meses.\n\nNuestra keratina es el puente. Agenda abajo."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "las-4u-del-titular",
+   "tipo": "estructura",
+   "titulo": "Las 4U del titular",
+   "texto": "Un titular fuerte es Útil, Urgente, Único y Ultra-específico. Revisa cada titular con estas cuatro preguntas.",
+   "autor": "Michael Masterson / AWAI",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "titular",
+    "headline",
+    "revisión"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "plantilla": "Útil: ¿qué gana?\nUrgente: ¿por qué ahora?\nÚnico: ¿por qué solo aquí?\nUltra-específico: ¿qué número, lugar o plazo concreto?",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "Inspección de techo gratis en Katy: solo 20 cupos antes de la temporada de huracanes."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "se-rieron-de-mi-pero-cuando",
+   "tipo": "estructura",
+   "titulo": "Se rieron de mí… pero cuando…",
+   "texto": "Escena de duda ajena y giro triunfal. El lector se pone en el lugar del que fue subestimado.",
+   "autor": "Inspirado en el anuncio de John Caples para la escuela de música (1926): \"They laughed when I sat down at the piano…\"",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "historia",
+    "revancha",
+    "prueba social"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "plantilla": "Se rieron cuando ___. ¡Pero cuando ___!",
+   "ejemplos": [
+    {
+     "nicho": "Estética",
+     "texto": "Mis amigas se rieron cuando dije que iba a hacerme un tratamiento antes del verano. Pero cuando llegué a la playa…"
+    },
+    {
+     "nicho": "Marketing",
+     "texto": "Mi cuñado se rió cuando le dije que iba a invertir en anuncios. Pero cuando vio la agenda llena…"
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "cometes-estos-errores-en",
+   "tipo": "estructura",
+   "titulo": "¿Cometes estos errores en…?",
+   "texto": "Titular de errores: activa la curiosidad y el miedo a estar haciéndolo mal.",
+   "autor": "Inspirado en el titular de Max Sackheim (c. 1919): \"Do You Make These Mistakes in English?\"",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "curiosidad",
+    "errores",
+    "lista"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "plantilla": "¿Cometes estos [número] errores con tu ___?",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "¿Cometes estos 3 errores con tu techo antes de la temporada de lluvias?"
+    },
+    {
+     "nicho": "Impuestos",
+     "texto": "Los 5 errores que hacen que el IRS te mire dos veces."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "la-anti-oferta-filtro",
+   "tipo": "estructura",
+   "titulo": "La anti-oferta (filtro)",
+   "texto": "Enumerar lo difícil en lugar de lo fácil y cerrar con la recompensa. Repele curiosos y atrae comprometidos.",
+   "autor": "Atribuido (apócrifo) al anuncio de Shackleton: \"Se buscan hombres para viaje peligroso…\"",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "reclutamiento",
+    "exclusividad",
+    "filtro"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "plantilla": "Se busca ___. [Dificultad]. [Dificultad]. [Dificultad]. [Recompensa] en caso de éxito.",
+   "ejemplos": [
+    {
+     "nicho": "Reclutamiento",
+     "texto": "Se buscan vendedores. Horario exigente, clientes difíciles, metas altas. Comisiones sin techo para quien aguante."
+    },
+    {
+     "nicho": "Programa",
+     "texto": "No es para todos: 12 semanas, tareas cada día, cero excusas. Al final, un negocio que funciona sin ti."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "el-detalle-especifico",
+   "tipo": "estructura",
+   "titulo": "El detalle específico",
+   "texto": "En lugar de un adjetivo (\"silencioso\", \"rápido\"), un dato concreto que lo demuestra.",
+   "autor": "Inspirado en el titular de Ogilvy para Rolls-Royce (1958) y en la regla de Hopkins sobre lo específico",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "especificidad",
+    "prueba",
+    "demostración"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "plantilla": "A [situación concreta], lo [más notable] es [detalle sorprendente].",
+   "ejemplos": [
+    {
+     "nicho": "Ventanas",
+     "texto": "Con estas ventanas cerradas, lo más ruidoso de tu sala es el reloj de la pared."
+    },
+    {
+     "nicho": "Techos",
+     "texto": "Instalamos un techo completo en 9 horas. Tus vecinos solo se enteran por el camión."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "admitir-la-debilidad",
+   "tipo": "estructura",
+   "titulo": "Admitir la debilidad",
+   "texto": "Confesar algo en contra para que todo lo demás sea creíble.",
+   "autor": "Inspirado en Avis: \"Somos el número 2. Nos esforzamos más\" (1962)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "honestidad",
+    "confianza",
+    "diferenciación"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "plantilla": "No somos ___. Por eso ___.",
+   "ejemplos": [
+    {
+     "nicho": "Negocio local",
+     "texto": "No somos la empresa más grande de Houston. Por eso contestamos el teléfono nosotros mismos."
+    },
+    {
+     "nicho": "Restaurante",
+     "texto": "No somos rápidos. Cada arepa se hace cuando la pides."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "el-enemigo-comun",
+   "tipo": "estructura",
+   "titulo": "El enemigo común",
+   "texto": "Sacar la culpa del cliente y ponerla en algo externo. El cliente y la marca quedan del mismo lado.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "empatía",
+    "culpa",
+    "alianza"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "plantilla": "No es tu culpa. Es ___. Y por eso ___.",
+   "ejemplos": [
+    {
+     "nicho": "Aire acondicionado",
+     "texto": "No es tu culpa que la factura suba cada verano. Es un equipo que nadie te dijo que había que revisar."
+    },
+    {
+     "nicho": "Marketing",
+     "texto": "No es que tu servicio sea malo. Es que nadie te enseñó a contarlo."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "si-entonces-calificador",
+   "tipo": "estructura",
+   "titulo": "Si… entonces (calificador)",
+   "texto": "Abrir hablándole solo a quien cumple una condición. El que se reconoce se queda.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "segmentación",
+    "gancho",
+    "calificar"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "plantilla": "Si vives en ___ y tu ___ tiene ___, esto es para ti.",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "Si vives en Katy y tu techo tiene más de 15 años, esto es para ti."
+    },
+    {
+     "nicho": "Spa",
+     "texto": "Si te operaste en los últimos 3 meses, necesitas saber esto sobre tu recuperación."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "razon-del-porque",
+   "tipo": "estructura",
+   "titulo": "Razón del porqué",
+   "texto": "Explicar por qué existe la oferta o el descuento. Una oferta sin razón parece trampa.",
+   "autor": "Claude Hopkins, Publicidad científica (1923)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "oferta",
+    "confianza",
+    "descuento"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "plantilla": "Hacemos ___ porque ___.",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "Damos la inspección gratis porque en invierno tenemos cuadrillas libres y preferimos tenerlas trabajando."
+    },
+    {
+     "nicho": "Restaurante",
+     "texto": "Los martes el plato está a mitad de precio porque es el día más lento y queremos que nos conozcas."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "bucle-abierto",
+   "tipo": "estructura",
+   "titulo": "Bucle abierto",
+   "texto": "Prometer algo al inicio y no revelarlo hasta el final. El cerebro no tolera las historias sin cerrar.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "retención",
+    "curiosidad",
+    "reel"
+   ],
+   "usos": [
+    "reel",
+    "anuncio",
+    "relato"
+   ],
+   "plantilla": "Al final te digo ___. Pero primero ___.",
+   "ejemplos": [
+    {
+     "nicho": "Reel",
+     "texto": "Hay una señal en tu techo que dice cuánto le queda. Te la muestro al final. Pero primero mira esto."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "la-espina-narrativa",
+   "tipo": "narrativa",
+   "titulo": "La espina narrativa",
+   "texto": "Siete frases que sostienen cualquier historia. Sirve para un relato largo o para un anuncio de 30 segundos.",
+   "autor": "\"Story spine\" de Kenn Adams (teatro de improvisación), popularizada por los guionistas de Pixar",
+   "cat": [
+    "Escritura",
+    "Drama"
+   ],
+   "tags": [
+    "story spine",
+    "estructura",
+    "historia"
+   ],
+   "usos": [
+    "relato",
+    "reel",
+    "anuncio"
+   ],
+   "plantilla": "Había una vez ___.\nTodos los días ___.\nHasta que un día ___.\nPor eso ___.\nPor eso ___.\nHasta que finalmente ___.\nY desde entonces ___.",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "Había una vez una familia en Katy. Todos los días miraban la mancha del techo y decían \"después\". Hasta que un día llovió de noche. Por eso pusieron baldes. Por eso no durmieron. Hasta que finalmente llamaron. Y desde entonces, cuando llueve, duermen."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "in-medias-res",
+   "tipo": "narrativa",
+   "titulo": "In medias res",
+   "texto": "Empezar en mitad de la acción, en el momento más tenso, y explicar después cómo se llegó ahí.",
+   "cat": [
+    "Escritura",
+    "Drama"
+   ],
+   "tags": [
+    "inicio",
+    "tensión",
+    "gancho"
+   ],
+   "usos": [
+    "relato",
+    "reel",
+    "anuncio"
+   ],
+   "plantilla": "[Escena en plena acción]. [Una frase que lo detiene]. Tres días antes, ___.",
+   "ejemplos": [
+    {
+     "nicho": "Relato",
+     "texto": "El agua ya le llegaba a los tobillos cuando entendió que la gotera no era una gotera. Tres días antes se había reído del vecino que estaba cambiando el techo."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "viaje-del-heroe-en-5-pasos",
+   "tipo": "narrativa",
+   "titulo": "Viaje del héroe en 5 pasos",
+   "texto": "El cliente es el héroe, no la marca. La marca es el guía que le da el plan.",
+   "autor": "A partir de Joseph Campbell, El héroe de las mil caras (1949)",
+   "cat": [
+    "Escritura",
+    "Drama"
+   ],
+   "tags": [
+    "héroe",
+    "guía",
+    "storytelling"
+   ],
+   "usos": [
+    "relato",
+    "reel",
+    "anuncio"
+   ],
+   "plantilla": "1. Héroe con un deseo.\n2. Problema que se lo impide.\n3. Guía que lo entiende y tiene un plan.\n4. Llamado a la acción.\n5. Final feliz (y el fracaso que evitó).",
+   "ejemplos": [
+    {
+     "nicho": "Marketing",
+     "texto": "Rosa quería llenar su salón (1). Pero publicaba y nadie llamaba (2). Nosotros vimos su cuenta y le armamos un sistema (3). Agendó una llamada (4). Hoy tiene lista de espera, y no tuvo que cerrar en enero (5)."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "estructura-circular",
+   "tipo": "narrativa",
+   "titulo": "Estructura circular",
+   "texto": "Cerrar la historia con la misma imagen o frase con que empezó, pero ahora con otro significado.",
+   "cat": [
+    "Escritura",
+    "Drama"
+   ],
+   "tags": [
+    "cierre",
+    "simetría",
+    "emoción"
+   ],
+   "usos": [
+    "relato",
+    "reel",
+    "anuncio"
+   ],
+   "plantilla": "Inicio: [imagen o frase].\n… historia …\nFinal: [misma imagen o frase], transformada.",
+   "ejemplos": [
+    {
+     "nicho": "Relato",
+     "texto": "Empieza: \"Mi papá siempre decía que una casa se conoce por el techo\". Termina, años después, con el hijo subido al techo de su propia casa, repitiendo la frase."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "el-giro-final",
+   "tipo": "narrativa",
+   "titulo": "El giro final",
+   "texto": "La última línea cambia el sentido de todo lo anterior. El lector quiere volver a leer.",
+   "autor": "Maestro del género: O. Henry, \"El regalo de los Reyes Magos\" (1905)",
+   "cat": [
+    "Escritura",
+    "Drama"
+   ],
+   "tags": [
+    "sorpresa",
+    "twist",
+    "final"
+   ],
+   "usos": [
+    "relato",
+    "reel",
+    "anuncio"
+   ],
+   "plantilla": "Contar la historia desde una perspectiva → revelar al final el dato que la cambia.",
+   "ejemplos": [
+    {
+     "nicho": "Reel",
+     "texto": "Una mujer cuenta que lleva 20 años esperando a alguien que siempre llega tarde, que la deja sola en las peores noches… Al final: le habla a su viejo techo."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "la-escopeta-de-chejov",
+   "tipo": "narrativa",
+   "titulo": "La escopeta de Chéjov",
+   "texto": "Todo lo que aparece en la historia debe servir para algo. Si muestras un detalle al inicio, úsalo al final.",
+   "autor": "Antón Chéjov, cartas (c. 1889)",
+   "cat": [
+    "Escritura",
+    "Drama"
+   ],
+   "tags": [
+    "detalle",
+    "economía",
+    "edición"
+   ],
+   "usos": [
+    "relato",
+    "reel",
+    "anuncio"
+   ],
+   "plantilla": "Plantar [detalle] al inicio → que [detalle] decida el final.",
+   "ejemplos": [
+    {
+     "nicho": "Anuncio",
+     "texto": "Al inicio se ve un balde en la esquina de la sala. Al final, la misma esquina, seca, y el balde guardado con plantas."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "carta-de-amor-en-4-tiempos",
+   "tipo": "narrativa",
+   "titulo": "Carta de amor en 4 tiempos",
+   "texto": "Recuerdo → Presente → Confesión → Promesa. La estructura más segura para una carta que conmueva.",
+   "cat": [
+    "Escritura",
+    "Drama"
+   ],
+   "tags": [
+    "carta",
+    "amor",
+    "aniversario",
+    "boda",
+    "votos"
+   ],
+   "usos": [
+    "carta",
+    "relato",
+    "discurso"
+   ],
+   "plantilla": "1. Recuerdo: el momento exacto en que empezó (un detalle sensorial).\n2. Presente: lo que hoy ves en esa persona que otros no ven.\n3. Confesión: algo que nunca le dijiste.\n4. Promesa: una imagen concreta del futuro.",
+   "ejemplos": [
+    {
+     "nicho": "Carta de amor",
+     "texto": "Todavía me acuerdo del olor a café de esa mañana. Hoy te veo cansada y sigo pensando que eres lo más bonito de la casa. Nunca te dije que esa noche tuve miedo de perderte. Te prometo otro café así cuando tengamos ochenta."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "lo-que-nadie-te-dice",
+   "tipo": "gancho",
+   "titulo": "Lo que nadie te dice",
+   "texto": "Lo que nadie te dice sobre ___.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "curiosidad",
+    "secreto",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "plantilla": "Lo que nadie te dice sobre ___.",
+   "ejemplos": [
+    {
+     "nicho": "Ejemplo",
+     "texto": "Lo que nadie te dice sobre cambiar el techo: el seguro casi nunca lo paga completo."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "deja-de-hacer-scroll-si",
+   "tipo": "gancho",
+   "titulo": "Deja de hacer scroll si…",
+   "texto": "Si tu ___ hace esto, no sigas bajando.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "calificador",
+    "detener scroll",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "plantilla": "Si tu ___ hace esto, no sigas bajando.",
+   "ejemplos": [
+    {
+     "nicho": "Ejemplo",
+     "texto": "Si tu aire hace este ruido al prender, no sigas bajando."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "el-error-que-costo-caro",
+   "tipo": "gancho",
+   "titulo": "El error que costó caro",
+   "texto": "Este error le costó $___ a ___.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "miedo",
+    "números",
+    "historia",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "plantilla": "Este error le costó $___ a ___.",
+   "ejemplos": [
+    {
+     "nicho": "Ejemplo",
+     "texto": "Este error le costó 18 mil dólares a una familia en Cypress."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "antes-de-que-mira-esto",
+   "tipo": "gancho",
+   "titulo": "Antes de que ___, mira esto",
+   "texto": "Antes de [decisión], mira esto.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "decisión",
+    "advertencia",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "plantilla": "Antes de [decisión], mira esto.",
+   "ejemplos": [
+    {
+     "nicho": "Ejemplo",
+     "texto": "Antes de firmar con cualquier techero, mira esto."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "las-senales",
+   "tipo": "gancho",
+   "titulo": "Las señales",
+   "texto": "Hay [número] señales de que ___.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "lista",
+    "diagnóstico",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "plantilla": "Hay [número] señales de que ___.",
+   "ejemplos": [
+    {
+     "nicho": "Ejemplo",
+     "texto": "Hay 3 señales de que tu techo ya no aguanta otra temporada."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "me-prometi-que-nunca",
+   "tipo": "gancho",
+   "titulo": "Me prometí que nunca…",
+   "texto": "Me prometí que nunca ___. Hasta que ___.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "historia",
+    "confesión",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "plantilla": "Me prometí que nunca ___. Hasta que ___.",
+   "ejemplos": [
+    {
+     "nicho": "Ejemplo",
+     "texto": "Me prometí que nunca iba a pagar por publicidad. Hasta que vi la agenda vacía en enero."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "pregunta-incomoda",
+   "tipo": "gancho",
+   "titulo": "Pregunta incómoda",
+   "texto": "¿Cuándo fue la última vez que ___?",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "pregunta",
+    "culpa suave",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "plantilla": "¿Cuándo fue la última vez que ___?",
+   "ejemplos": [
+    {
+     "nicho": "Ejemplo",
+     "texto": "¿Cuándo fue la última vez que alguien subió a revisar tu techo?"
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "esto-es-lo-que-pasa-cuando",
+   "tipo": "gancho",
+   "titulo": "Esto es lo que pasa cuando…",
+   "texto": "Esto es lo que pasa cuando ___.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "consecuencia",
+    "demostración",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "plantilla": "Esto es lo que pasa cuando ___.",
+   "ejemplos": [
+    {
+     "nicho": "Ejemplo",
+     "texto": "Esto es lo que pasa cuando dejas una gotera \"para después\"."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "el-dato-que-sorprende",
+   "tipo": "gancho",
+   "titulo": "El dato que sorprende",
+   "texto": "[Número sorprendente] de ___ ___.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "número",
+    "contraintuitivo",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "plantilla": "[Número sorprendente] de ___ ___.",
+   "ejemplos": [
+    {
+     "nicho": "Ejemplo",
+     "texto": "7 de cada 10 techos que revisamos no necesitan cambio. Este sí."
+    }
+   ],
+   "origen": "semilla"
+  },
+  {
+   "id": "la-comparacion",
+   "tipo": "gancho",
+   "titulo": "La comparación",
+   "texto": "___ vs. ___: la diferencia está en ___.",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "comparación",
+    "educativo",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "plantilla": "___ vs. ___: la diferencia está en ___.",
+   "ejemplos": [
+    {
+     "nicho": "Ejemplo",
+     "texto": "Teja de 25 años vs. teja de 50 años: la diferencia está en lo que no se ve."
+    }
+   ],
+   "origen": "semilla"
+  }
+ ]
+}
