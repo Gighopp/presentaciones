@@ -27,6 +27,158 @@
  ],
  "entradas": [
   {
+   "id": "nota-senti-que-mis-manos-y-su-cuerpo-se-conocian-de-antes-que",
+   "tipo": "frase",
+   "texto": "Sentí que mis manos y su cuerpo se conocían de antes, que se saludaban y se encontraban como dos viejos amigos que, tras mucho tiempo separados, se funden en un familiar abrazo.",
+   "obra": "Notas de lectura",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "deseo",
+    "piel",
+    "reencuentro",
+    "intimidad",
+    "almas gemelas",
+    "romance",
+    "erótico sutil"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Personificación + símil",
+   "nota": "Las manos y el cuerpo como personajes que se reconocen: el deseo contado como reencuentro. De tus notas de lectura (autor por identificar).",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "nota-nuestros-cuerpos-danzaron-toda-la-noche-a-la-luz-de-una-",
+   "tipo": "frase",
+   "texto": "Nuestros cuerpos danzaron toda la noche, a la luz de una única vela.",
+   "obra": "Notas de lectura",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "deseo",
+    "noche",
+    "vela",
+    "intimidad",
+    "pasión",
+    "romance",
+    "erótico sutil"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Metáfora",
+   "nota": "La danza como eufemismo elegante: dice todo sin decir nada explícito. De tus notas de lectura (autor por identificar).",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "nota-como-si-nosotros-meros-espectadores-nos-limitasemos-a-ob",
+   "tipo": "frase",
+   "texto": "Como si nosotros, meros espectadores, nos limitásemos a observarlos desde la esquina de la habitación.",
+   "obra": "Notas de lectura",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "deseo",
+    "intimidad",
+    "perspectiva",
+    "mirada",
+    "romance",
+    "erótico sutil"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Desdoblamiento",
+   "nota": "Los amantes se salen de sí y se miran: pasión contada desde afuera. De tus notas de lectura (autor por identificar).",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "nota-nos-vimos-bailar-nos-vimos-luchar",
+   "tipo": "frase",
+   "texto": "Nos vimos bailar, nos vimos luchar.",
+   "obra": "Notas de lectura",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "deseo",
+    "pasión",
+    "contraste",
+    "pareja",
+    "romance",
+    "erótico sutil"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Paralelismo + antítesis",
+   "nota": "Cuatro palabras con la misma forma y sentidos opuestos: ternura y fuerza en una línea. Plantilla: \"Nos vimos ___, nos vimos ___.\" De tus notas de lectura (autor por identificar).",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "nota-los-gemidos-se-escapaban-de-nuestro-pecho-casi-sin-pasar",
+   "tipo": "frase",
+   "texto": "Los gemidos se escapaban de nuestro pecho, casi sin pasar por la boca.",
+   "obra": "Notas de lectura",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "deseo",
+    "pasión",
+    "cuerpo",
+    "sonido",
+    "romance",
+    "erótico sutil"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Hipérbole sensorial",
+   "nota": "El sonido nace en el pecho, no en la boca: más profundo e involuntario. De tus notas de lectura (autor por identificar).",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
+   "id": "nota-las-miradas-de-sorpresa-y-placer-se-sucedian-intercalada",
+   "tipo": "frase",
+   "texto": "Las miradas, de sorpresa y placer, se sucedían, intercaladas, hasta que nuestros cuerpos cayeron rendidos.",
+   "obra": "Notas de lectura",
+   "cat": [
+    "Amor"
+   ],
+   "tags": [
+    "deseo",
+    "mirada",
+    "placer",
+    "cierre de escena",
+    "romance",
+    "erótico sutil"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Gradación + cierre",
+   "nota": "Termina la escena con cansancio, no con el acto: el lector completa el resto. De tus notas de lectura (autor por identificar).",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
    "id": "ira-la-ira-es-solo-el-guardaespaldas-de-la-tristeza",
    "tipo": "frase",
    "texto": "La ira es solo el guardaespaldas de la tristeza.",
