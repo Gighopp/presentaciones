@@ -27,6 +27,37 @@
  ],
  "entradas": [
   {
+   "id": "luis-el-tiempo-es-vida-y-me-lo-prestas",
+   "tipo": "frase",
+   "texto": "El tiempo es vida, y tú me lo prestas al estar aquí, atendiéndome.",
+   "autor": "Luis (propia)",
+   "cat": [
+    "Tiempo",
+    "Amor",
+    "Persuasión"
+   ],
+   "tags": [
+    "tiempo",
+    "vida",
+    "gratitud",
+    "atención",
+    "audiencia",
+    "cliente",
+    "agradecimiento",
+    "escuchar"
+   ],
+   "usos": [
+    "discurso",
+    "reel",
+    "carta",
+    "anuncio"
+   ],
+   "figura": "Metáfora (el tiempo como préstamo de vida)",
+   "nota": "Para agradecer la atención: al inicio o cierre de un video, una charla, una llamada de ventas o una carta. Convierte el \"gracias por tu tiempo\" en algo que se recuerda. Variante para reels: \"Tu tiempo es vida, y me la estás prestando ahora mismo.\"",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
    "id": "nota-senti-que-mis-manos-y-su-cuerpo-se-conocian-de-antes-que",
    "tipo": "frase",
    "texto": "Sentí que mis manos y su cuerpo se conocían de antes, que se saludaban y se encontraban como dos viejos amigos que, tras mucho tiempo separados, se funden en un familiar abrazo.",
