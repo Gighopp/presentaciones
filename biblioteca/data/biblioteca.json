@@ -27,6 +27,36 @@
  ],
  "entradas": [
   {
+   "id": "luis-yo-estaba-ardiendo-olor-a-cenizas",
+   "tipo": "frase",
+   "texto": "Yo estaba ardiendo, mientras tú venías a culparme por el olor a cenizas.",
+   "autor": "Atribuida a Fiódor Dostoievski",
+   "cat": [
+    "Desamor",
+    "Drama"
+   ],
+   "tags": [
+    "dolor",
+    "culpa",
+    "reproche",
+    "incomprensión",
+    "pareja",
+    "ruptura",
+    "fuego",
+    "cenizas",
+    "soledad"
+   ],
+   "usos": [
+    "relato",
+    "carta",
+    "reel"
+   ],
+   "figura": "Metáfora extendida + antítesis",
+   "nota": "La imagen funciona en dos tiempos: el que sufre (arder) y el que solo ve la consecuencia (el olor). Atribución dudosa: circula en redes como de Dostoievski, pero no aparece en sus obras. Plantilla: \"Yo estaba ___, mientras tú venías a reclamarme por ___.\"",
+   "origen": "luis",
+   "agregado": "2026-12-09"
+  },
+  {
    "id": "luis-el-tiempo-es-vida-y-me-lo-prestas",
    "tipo": "frase",
    "texto": "El tiempo es vida, y tú me lo prestas al estar aquí, atendiéndome.",
