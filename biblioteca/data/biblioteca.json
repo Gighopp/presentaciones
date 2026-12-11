@@ -27,6 +27,127 @@
  ],
  "entradas": [
   {
+   "id": "rayuela-la-espuma-de-los-vasos-de-cerveza-se-iba-poniendo-como-e",
+   "tipo": "frase",
+   "texto": "La espuma de los vasos de cerveza se iba poniendo como estopa, se entibiaba y contraía mientras nos mirábamos y sentíamos que eso era el tiempo.",
+   "autor": "Julio Cortázar",
+   "obra": "Rayuela",
+   "anio": "1963",
+   "cat": [
+    "Amor",
+    "Tiempo"
+   ],
+   "tags": [
+    "tiempo",
+    "silencio",
+    "pareja",
+    "mirada",
+    "detalle",
+    "cerveza",
+    "rayuela",
+    "la maga"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Detalle concreto que se vuelve abstracto",
+   "nota": "Mide el tiempo con algo que se ve: la espuma que se apaga en el vaso. Mostrar el paso del tiempo sin nombrar relojes. (Subrayado de tu Kindle.)",
+   "origen": "luis",
+   "agregado": "2026-12-11"
+  },
+  {
+   "id": "rayuela-mas-de-una-vez-la-vi-admirar-su-cuerpo-en-el-espejo-y-pa",
+   "tipo": "frase",
+   "texto": "Más de una vez la vi admirar su cuerpo en el espejo y pasarse los ojos por la piel en una lenta caricia.",
+   "autor": "Julio Cortázar",
+   "obra": "Rayuela",
+   "anio": "1963",
+   "cat": [
+    "Amor",
+    "Belleza",
+    "Amor propio"
+   ],
+   "tags": [
+    "espejo",
+    "cuerpo",
+    "mirada",
+    "autoestima",
+    "deseo",
+    "caricia",
+    "rayuela",
+    "la maga"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Sinestesia (mirar como acariciar)",
+   "nota": "\"Pasarse los ojos por la piel\": la mirada se vuelve tacto. Sirve para belleza y amor propio con mucha delicadeza. (Subrayado de tu Kindle.)",
+   "origen": "luis",
+   "agregado": "2026-12-11"
+  },
+  {
+   "id": "rayuela-aunque-hicieramos-tantas-veces-el-amor-la-felicidad-teni",
+   "tipo": "frase",
+   "texto": "Aunque hiciéramos tantas veces el amor, la felicidad tenía que ser otra cosa, algo quizá más triste que esta paz y este placer, un aire como de unicornio o isla, una caída interminable en la inmovilidad.",
+   "autor": "Julio Cortázar",
+   "obra": "Rayuela",
+   "anio": "1963",
+   "cat": [
+    "Amor",
+    "Drama",
+    "Verdad"
+   ],
+   "tags": [
+    "felicidad",
+    "insatisfacción",
+    "pareja",
+    "placer",
+    "vacío",
+    "búsqueda",
+    "rayuela",
+    "la maga"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Paradoja + enumeración de imágenes",
+   "nota": "La felicidad definida como algo \"más triste\" que el placer: insatisfacción contada con imágenes imposibles (unicornio, isla, caída inmóvil). (Subrayado de tu Kindle.)",
+   "origen": "luis",
+   "agregado": "2026-12-11"
+  },
+  {
+   "id": "rayuela-se-sentia-muy-bien-como-siempre-que-la-maga-y-el-habian-",
+   "tipo": "frase",
+   "texto": "Se sentía muy bien, como siempre que la Maga y él habían conseguido llegar al final de un encuentro sin chocar y sin exasperarse.",
+   "autor": "Julio Cortázar",
+   "obra": "Rayuela",
+   "anio": "1963",
+   "cat": [
+    "Amor",
+    "Verdad"
+   ],
+   "tags": [
+    "pareja",
+    "convivencia",
+    "paz",
+    "discusiones",
+    "relación real",
+    "rayuela",
+    "la maga"
+   ],
+   "usos": [
+    "relato",
+    "carta"
+   ],
+   "figura": "Elogio por lo que no pasó",
+   "nota": "La felicidad de pareja medida por lo que se evitó, no por lo que se logró. Muy real y muy humano. (Subrayado de tu Kindle.)",
+   "origen": "luis",
+   "agregado": "2026-12-11"
+  },
+  {
    "id": "luis-valor-de-la-vida-alma-conmovida-soichiro",
    "tipo": "frase",
    "texto": "El valor de la vida puede medirse por las veces en las que tu alma ha sido conmovida profundamente.",
