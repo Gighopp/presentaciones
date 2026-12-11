@@ -27,6 +27,36 @@
  ],
  "entradas": [
   {
+   "id": "luis-valor-de-la-vida-alma-conmovida-soichiro",
+   "tipo": "frase",
+   "texto": "El valor de la vida puede medirse por las veces en las que tu alma ha sido conmovida profundamente.",
+   "autor": "Soichiro Honda",
+   "cat": [
+    "Inspiración",
+    "Tiempo"
+   ],
+   "tags": [
+    "vida",
+    "emoción",
+    "experiencias",
+    "pasión",
+    "alma",
+    "sentido",
+    "vivir"
+   ],
+   "usos": [
+    "discurso",
+    "reel",
+    "carta",
+    "anuncio"
+   ],
+   "figura": "Medida poética (cuantificar lo intangible)",
+   "nota": "Mide la vida en emociones, no en años ni en dinero. Funciona para viajes, eventos, experiencias y marca personal. Plantilla: \"El valor de ___ se mide por ___, no por ___.\" Atribuida al fundador de Honda; circula mucho sin fuente exacta.",
+   "original": "The value of life can be measured by how many times your soul has been deeply stirred.",
+   "origen": "luis",
+   "agregado": "2026-12-11"
+  },
+  {
    "id": "luis-yo-estaba-ardiendo-olor-a-cenizas",
    "tipo": "frase",
    "texto": "Yo estaba ardiendo, mientras tú venías a culparme por el olor a cenizas.",
