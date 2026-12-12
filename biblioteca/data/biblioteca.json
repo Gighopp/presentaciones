@@ -27,6 +27,35 @@
  ],
  "entradas": [
   {
+   "id": "luis-soy-un-envase-viviente-de-rencores",
+   "tipo": "frase",
+   "texto": "Soy un envase viviente de rencores.",
+   "autor": "Luis (propia)",
+   "cat": [
+    "Drama",
+    "Desamor"
+   ],
+   "tags": [
+    "rencor",
+    "rabia",
+    "ira",
+    "resentimiento",
+    "cuerpo",
+    "dolor",
+    "personaje",
+    "envase"
+   ],
+   "usos": [
+    "relato",
+    "reel",
+    "carta"
+   ],
+   "figura": "Metáfora (el cuerpo como envase)",
+   "nota": "Seis palabras: el cuerpo como recipiente que guarda lo que no se soltó. Variante en singular: \"Soy un envase viviente de rencor.\" Para alargarla: \"…de rencores, de pesares y de nostalgias.\" Plantilla: \"Soy un envase viviente de ___.\" Va bien con la imagen del ácido que daña más al recipiente que lo guarda.",
+   "origen": "luis",
+   "agregado": "2026-12-12"
+  },
+  {
    "id": "perec-vivir-es-pasar-de-un-sitio-a-otro",
    "tipo": "frase",
    "texto": "Vivir es pasar de un sitio a otro haciendo lo posible por no golpearse.",
