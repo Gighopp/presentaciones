@@ -27,6 +27,38 @@
  ],
  "entradas": [
   {
+   "id": "perec-vivir-es-pasar-de-un-sitio-a-otro",
+   "tipo": "frase",
+   "texto": "Vivir es pasar de un sitio a otro haciendo lo posible por no golpearse.",
+   "autor": "Georges Perec",
+   "obra": "Especies de espacios",
+   "anio": "1974",
+   "cat": [
+    "Humor e ironía",
+    "Verdad"
+   ],
+   "tags": [
+    "vida",
+    "espacio",
+    "casa",
+    "cambio",
+    "mudanza",
+    "humor",
+    "definición"
+   ],
+   "usos": [
+    "reel",
+    "discurso",
+    "relato",
+    "anuncio"
+   ],
+   "figura": "Definición irónica",
+   "nota": "Define algo enorme (vivir) con algo mínimo y físico (no golpearse al pasar). Plantilla: \"___ es ___ haciendo lo posible por no ___.\" Sirve para mudanzas, remodelación, espacios y hogar.",
+   "original": "Vivre, c’est passer d’un espace à un autre, en essayant le plus possible de ne pas se cogner.",
+   "origen": "luis",
+   "agregado": "2026-12-12"
+  },
+  {
    "id": "rayuela-la-espuma-de-los-vasos-de-cerveza-se-iba-poniendo-como-e",
    "tipo": "frase",
    "texto": "La espuma de los vasos de cerveza se iba poniendo como estopa, se entibiaba y contraía mientras nos mirábamos y sentíamos que eso era el tiempo.",
