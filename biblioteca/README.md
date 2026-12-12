@@ -8,3 +8,4 @@ Página: https://presentaciones.gighoppmarketing.com/biblioteca/
 - Solo citas de dominio público, refranes, traducciones propias (marcadas "Traducción de Gighopp") o frases muy cortas; las ideas de libros modernos van parafraseadas y marcadas "(idea)".
 - Los nichos del buscador y del taller están en `app.js` (`NICHOS`); agregar uno nuevo cuando llegue un cliente de otro rubro.
 - `data/emociones.json` — sección "Cómo decirlo": emociones y ambientes (alias para el buscador, cuerpo/sensaciones, gestos/detalles, metáforas, frases, literatura de dominio público + líneas de los relatos de Luis, consejo para anuncios, nota de estilo).
+- Generador con IA (titulares, ganchos, copys, pulir): artifact de Claude https://claude.ai/artifact/EHySifWG6EtsgAyd2aRN2K — lleva una copia de biblioteca.json, emociones.json y nichos.json; republicarlo con los archivos actualizados cuando la biblioteca crezca.
