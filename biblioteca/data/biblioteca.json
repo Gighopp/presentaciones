@@ -27,6 +27,38 @@
  ],
  "entradas": [
   {
+   "id": "luis-este-espacio-es-una-almohada",
+   "tipo": "frase",
+   "texto": "Este espacio es una almohada: entras cansado y el cuerpo entiende, sin que nadie se lo diga, que ya puede soltar.",
+   "autor": "Luis (propia)",
+   "cat": [
+    "Hogar y familia",
+    "Placer"
+   ],
+   "tags": [
+    "almohada",
+    "espacio",
+    "lugar cómodo",
+    "descanso",
+    "spa",
+    "casa",
+    "hogar",
+    "alivio",
+    "confort",
+    "hotel",
+    "salón"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "relato"
+   ],
+   "figura": "Metáfora (el lugar como almohada)",
+   "nota": "El lugar como almohada. Versiones cortas: \"Tu casa debería sentirse como una almohada.\" / \"Aquí el cuerpo se acuesta aunque estés de pie.\" / \"Entrar aquí es hundir la cabeza en la almohada.\" Para spa, masajes, salón, hogar, remodelación, aire acondicionado y hoteles.",
+   "origen": "luis",
+   "agregado": "2026-12-12"
+  },
+  {
    "id": "luis-eres-mi-almohada",
    "tipo": "frase",
    "texto": "Eres mi almohada: el lugar donde dejo caer todo lo que pesa.",
