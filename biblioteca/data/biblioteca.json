@@ -27,6 +27,62 @@
  ],
  "entradas": [
   {
+   "id": "luis-eres-mi-almohada",
+   "tipo": "frase",
+   "texto": "Eres mi almohada: el lugar donde dejo caer todo lo que pesa.",
+   "autor": "Luis (propia)",
+   "cat": [
+    "Amor",
+    "Hogar y familia"
+   ],
+   "tags": [
+    "almohada",
+    "refugio",
+    "descanso",
+    "pareja",
+    "calma",
+    "lugar cómodo",
+    "alivio"
+   ],
+   "usos": [
+    "carta",
+    "reel",
+    "relato",
+    "anuncio"
+   ],
+   "figura": "Metáfora (la persona como almohada)",
+   "nota": "La persona como lugar cómodo. Variantes: \"Eres el lado fresco de la almohada.\" / \"Contigo el día se acuesta.\" Para anuncios de spa, colchones u hogar: \"Tu casa debería ser tu almohada.\"",
+   "origen": "luis",
+   "agregado": "2026-12-12"
+  },
+  {
+   "id": "luis-zona-de-confort-almohada",
+   "tipo": "frase",
+   "texto": "La comodidad es una almohada: tan suave que un día te das cuenta de que no te deja levantarte.",
+   "autor": "Luis (propia)",
+   "cat": [
+    "Inspiración",
+    "Cambio"
+   ],
+   "tags": [
+    "zona de confort",
+    "almohada",
+    "comodidad",
+    "emprender",
+    "cambio",
+    "procrastinar"
+   ],
+   "usos": [
+    "reel",
+    "discurso",
+    "anuncio"
+   ],
+   "figura": "Metáfora con giro",
+   "nota": "El lado oscuro del lugar cómodo: lo que te descansa también te retiene. Para reels de emprendimiento y para anuncios que empujan a decidir.",
+   "origen": "luis",
+   "agregado": "2026-12-12"
+  },
+  {
    "id": "luis-soy-un-envase-viviente-de-rencores",
    "tipo": "frase",
    "texto": "Soy un envase viviente de rencores.",
