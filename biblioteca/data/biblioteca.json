@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-13",
  "categorias": [
   "Amor",
   "Desamor",
@@ -18739,6 +18739,38 @@
    "nota": "Ataca la queja de precio que sube.",
    "idioma": "es",
    "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "capote-una-navidad-ira-extrano-rencor",
+   "tipo": "frase",
+   "texto": "Una ira, un extraño rencor, crecía en mi interior: no iba dirigido a mi padre, aunque acabara siendo él la víctima.",
+   "autor": "Truman Capote",
+   "obra": "Una Navidad",
+   "anio": "1983",
+   "cat": [
+    "Drama",
+    "Hogar y familia"
+   ],
+   "tags": [
+    "ira",
+    "rencor",
+    "padre",
+    "familia",
+    "navidad",
+    "infancia",
+    "emoción contradictoria",
+    "culpa",
+    "desplazamiento"
+   ],
+   "usos": [
+    "relato",
+    "carta",
+    "reel"
+   ],
+   "figura": "Correctio (aclara contra quién no va la emoción) + paradoja",
+   "nota": "Nombra una emoción sin dueño que termina cayendo sobre alguien que no la causó. Sirve para relatos y cartas cuando la rabia es contra la situación, no contra la persona. Plantilla: \"Un/a ___ crecía en mí: no iba dirigido a ___, aunque acabara siendo él/ella quien ___.\" En anuncios: \"Tu enojo no es con el contratista. Es con ___.\"",
+   "origen": "luis",
    "agregado": "2026-12-13"
   }
  ]
