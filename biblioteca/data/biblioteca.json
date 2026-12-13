@@ -27,6 +27,35 @@
  ],
  "entradas": [
   {
+   "id": "luis-el-tiempo-pasa-como-un-tobogan",
+   "tipo": "frase",
+   "texto": "El tiempo pasa como un tobogán.",
+   "autor": "Luis (propia)",
+   "cat": [
+    "Tiempo",
+    "Nostalgia"
+   ],
+   "tags": [
+    "tiempo",
+    "velocidad",
+    "infancia",
+    "juventud",
+    "edad",
+    "urgencia",
+    "tobogán"
+   ],
+   "usos": [
+    "reel",
+    "relato",
+    "carta",
+    "anuncio"
+   ],
+   "figura": "Símil",
+   "nota": "El tobogán trae infancia y velocidad a la vez: subes despacio y bajas sin poder frenar. Para desarrollarla: \"El tiempo pasa como un tobogán: tardas años en subir y en un suspiro ya estás abajo.\" / \"…y nadie se acuerda de cuándo empezó a bajar.\" Sirve para urgencia suave, cumpleaños, hijos que crecen, seguros y legado.",
+   "origen": "luis",
+   "agregado": "2026-12-12"
+  },
+  {
    "id": "luis-intercambio-de-ignorancias",
    "tipo": "frase",
    "texto": "Esto no es una clase: es un intercambio de ignorancias. Yo pongo lo que no sé, tú pones lo que no sabes, y entre los dos salimos sabiendo un poco más.",
