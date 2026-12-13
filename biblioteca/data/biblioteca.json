@@ -18772,6 +18772,40 @@
    "nota": "Nombra una emoción sin dueño que termina cayendo sobre alguien que no la causó. Sirve para relatos y cartas cuando la rabia es contra la situación, no contra la persona. Plantilla: \"Un/a ___ crecía en mí: no iba dirigido a ___, aunque acabara siendo él/ella quien ___.\" En anuncios: \"Tu enojo no es con el contratista. Es con ___.\"",
    "origen": "luis",
    "agregado": "2026-12-13"
+  },
+  {
+   "id": "capote-no-malgastar-la-vista",
+   "texto": "Además, las personas de mi edad no deben malgastar la vista.",
+   "tipo": "frase",
+   "autor": "Truman Capote",
+   "obra": "Un recuerdo navideño (A Christmas Memory)",
+   "anio": 1956,
+   "cat": [
+    "Vejez y tiempo",
+    "Ternura",
+    "Humor e ironía"
+   ],
+   "tags": [
+    "vejez",
+    "edad",
+    "vista",
+    "ojos",
+    "navidad",
+    "cine",
+    "imaginación",
+    "abuela",
+    "ternura",
+    "excusa"
+   ],
+   "usos": [
+    "relato",
+    "carta",
+    "reel"
+   ],
+   "figura": "Excusa tierna (justificación humorística)",
+   "nota": "La dice la vieja amiga de Buddy para no ir al cine: prefiere que él le cuente la película para imaginarla. Original en inglés: \"a person my age shouldn't squander their eyes\". Sirve para personajes mayores con humor y dignidad, y para piezas de Navidad.",
+   "origen": "luis",
+   "agregado": "2026-12-13"
   }
  ]
 }
