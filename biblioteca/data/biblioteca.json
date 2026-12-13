@@ -18806,6 +18806,2479 @@
    "nota": "La dice la vieja amiga de Buddy para no ir al cine: prefiere que él le cuente la película para imaginarla. Original en inglés: \"a person my age shouldn't squander their eyes\". Sirve para personajes mayores con humor y dignidad, y para piezas de Navidad.",
    "origen": "luis",
    "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-i-couldn-t-afford-the-big-fancy-wedding",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "I couldn't afford the big fancy wedding",
+   "autor": "Cliente real",
+   "obra": "Google Reviews · The Courthouse Wedding Chapel, Houston (4.3★, 216 reseñas)",
+   "url": "https://www.google.com/maps/place/The+Courthouse+Wedding+Chapel/@29.9385815,-95.3997309,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "presupuesto",
+    "boda sencilla",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-just-the-possibility-of-a-ceremony-at-s",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "Just the possibility of a ceremony at such an affordable price was a blessing!",
+   "autor": "Cliente real",
+   "obra": "Google Reviews · The Courthouse Wedding Chapel, Houston (4.3★, 216 reseñas)",
+   "url": "https://www.google.com/maps/place/The+Courthouse+Wedding+Chapel/@29.9385815,-95.3997309,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "precio",
+    "bendición",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-we-went-in-so-nervous-not-expecting-or-",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "We went in so nervous, not expecting or knowing what to do",
+   "autor": "Cliente real",
+   "obra": "Google Reviews · The Courthouse Wedding Chapel, Houston (4.3★, 216 reseñas)",
+   "url": "https://www.google.com/maps/place/The+Courthouse+Wedding+Chapel/@29.9385815,-95.3997309,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "nervios",
+    "primera vez",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-i-was-so-thankful-i-didn-t-go-the-court",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "I was so thankful I didn't go the courthouse.",
+   "autor": "Cliente real",
+   "obra": "Google Reviews · The Courthouse Wedding Chapel, Houston (4.3★, 216 reseñas)",
+   "url": "https://www.google.com/maps/place/The+Courthouse+Wedding+Chapel/@29.9385815,-95.3997309,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "corte vs. ceremonia bonita",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-we-wanted-quick-beautiful-romantic-smal",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "We wanted quick, beautiful, romantic, small, private, special, and legal!",
+   "autor": "Cliente real",
+   "obra": "Google Reviews · The Courthouse Wedding Chapel, Houston (4.3★, 216 reseñas)",
+   "url": "https://www.google.com/maps/place/The+Courthouse+Wedding+Chapel/@29.9385815,-95.3997309,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "rápido",
+    "bonito",
+    "legal",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-if-you-want-to-save-money-and-don-t-wis",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "If you want to save money and don't wish to have a plain courthouse wedding",
+   "autor": "Cliente real",
+   "obra": "Google Reviews · The Courthouse Wedding Chapel, Houston (4.3★, 216 reseñas)",
+   "url": "https://www.google.com/maps/place/The+Courthouse+Wedding+Chapel/@29.9385815,-95.3997309,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "ahorro",
+    "ceremonia",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-thank-you-for-having-the-option-of-sayi",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "thank you for having the option of saying their vows in spanish for their family",
+   "autor": "Cliente real",
+   "obra": "Google Reviews · The Courthouse Wedding Chapel, Houston (4.3★, 216 reseñas)",
+   "url": "https://www.google.com/maps/place/The+Courthouse+Wedding+Chapel/@29.9385815,-95.3997309,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "español",
+    "familia",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-both-of-us-could-not-understand-a-singl",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "both of us could not understand a single word she said",
+   "autor": "Cliente real",
+   "obra": "Google Reviews · The Courthouse Wedding Chapel, Houston (4.3★, 216 reseñas)",
+   "url": "https://www.google.com/maps/place/The+Courthouse+Wedding+Chapel/@29.9385815,-95.3997309,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "reseña 1★",
+    "español mal hecho",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-the-minister-told-us-that-we-had-to-pay",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "the minister told us that we had to pay 260 dollars extra",
+   "autor": "Cliente real",
+   "obra": "Google Reviews · The Courthouse Wedding Chapel, Houston (4.3★, 216 reseñas)",
+   "url": "https://www.google.com/maps/place/The+Courthouse+Wedding+Chapel/@29.9385815,-95.3997309,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "reseña 1★",
+    "cargos sorpresa",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-it-felt-more-like-going-through-the-mot",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "It felt more like going through the motions then an actual wedding.",
+   "autor": "Cliente real",
+   "obra": "Google Reviews · The Courthouse Wedding Chapel, Houston (4.3★, 216 reseñas)",
+   "url": "https://www.google.com/maps/place/The+Courthouse+Wedding+Chapel/@29.9385815,-95.3997309,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "reseña 3★",
+    "ceremonia fría",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-i-was-not-even-called-by-my-name-during",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "I was not even called by my name during the ceremony.",
+   "autor": "Cliente real",
+   "obra": "Google Reviews · The Courthouse Wedding Chapel, Houston (4.3★, 216 reseñas)",
+   "url": "https://www.google.com/maps/place/The+Courthouse+Wedding+Chapel/@29.9385815,-95.3997309,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "reseña 2★",
+    "trato impersonal",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-spoke-both-english-and-spanish-very-wel",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "Spoke both English and Spanish very well so everyone felt included.",
+   "autor": "Cliente real",
+   "obra": "WeddingWire · Civil Weddings in Houston (4.8★, 38 reseñas)",
+   "url": "https://www.weddingwire.com/reviews/civil-weddings-in-houston/e48f25763d2657cd.html",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "bilingüe",
+    "familia",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-changed-the-rate-last-minute",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "changed the rate last minute",
+   "autor": "Cliente real",
+   "obra": "WeddingWire · Civil Weddings in Houston (4.8★, 38 reseñas)",
+   "url": "https://www.weddingwire.com/reviews/civil-weddings-in-houston/e48f25763d2657cd.html",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "queja",
+    "precio",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-mi-esposo-acaba-de-recibir-su-green-car",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "MI ESPOSO ACABA DE RECIBIR SU GREEN CARD",
+   "autor": "Cliente real",
+   "obra": "Google Reviews · Gonzalez Olivieri LLC, abogados de inmigración en Houston (4.5★, 645 reseñas)",
+   "url": "https://www.google.com/maps/place/Gonzalez+Olivieri+LLC/@29.6483981,-95.2496459,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "logro",
+    "celebración",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-mi-sueno-se-ha-cumplido-con-mi-residenc",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "mi sueño se ha cumplido con mi residencia",
+   "autor": "Cliente real",
+   "obra": "Google Reviews · Gonzalez Olivieri LLC, abogados de inmigración en Houston (4.5★, 645 reseñas)",
+   "url": "https://www.google.com/maps/place/Gonzalez+Olivieri+LLC/@29.6483981,-95.2496459,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "sueño",
+    "residencia",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-valio-la-pena-la-espera",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "valió la pena la espera",
+   "autor": "Cliente real",
+   "obra": "Google Reviews · Gonzalez Olivieri LLC, abogados de inmigración en Houston (4.5★, 645 reseñas)",
+   "url": "https://www.google.com/maps/place/Gonzalez+Olivieri+LLC/@29.6483981,-95.2496459,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "espera",
+    "residencia",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-en-mi-caso-solo-6-meses-me-dieron-la-re",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "En mi caso solo 6 meses me dieron la residencia",
+   "autor": "Cliente real",
+   "obra": "Google Reviews · Gonzalez Olivieri LLC, abogados de inmigración en Houston (4.5★, 645 reseñas)",
+   "url": "https://www.google.com/maps/place/Gonzalez+Olivieri+LLC/@29.6483981,-95.2496459,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "rapidez",
+    "tiempo",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-we-were-nervous-it-wasn-t-going-to-go-w",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "We were nervous it wasn't going to go well",
+   "autor": "Cliente real",
+   "obra": "Google Reviews · Gonzalez Olivieri LLC, abogados de inmigración en Houston (4.5★, 645 reseñas)",
+   "url": "https://www.google.com/maps/place/Gonzalez+Olivieri+LLC/@29.6483981,-95.2496459,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "nervios",
+    "miedo al resultado",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-it-didn-t-cost-as-much-as-other-places-",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "It didn't cost as much as other places, who want to charge you an arm and leg.",
+   "autor": "Cliente real",
+   "obra": "Google Reviews · Gonzalez Olivieri LLC, abogados de inmigración en Houston (4.5★, 645 reseñas)",
+   "url": "https://www.google.com/maps/place/Gonzalez+Olivieri+LLC/@29.6483981,-95.2496459,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "precio",
+    "caro",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-250-por-esperar-mas-de-media-hora-una-a",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "$250 por esperar más de media hora una asesoría de 6 minutos",
+   "autor": "Cliente real",
+   "obra": "Google Reviews · Gonzalez Olivieri LLC, abogados de inmigración en Houston (4.5★, 645 reseñas)",
+   "url": "https://www.google.com/maps/place/Gonzalez+Olivieri+LLC/@29.6483981,-95.2496459,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "reseña 1★",
+    "consulta cara",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-nomas-le-dio-esperanzas-y-le-quito-5k-d",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "Nomás le dio esperanzas y le quitó $5k dólares.",
+   "autor": "Cliente real",
+   "obra": "Google Reviews · Gonzalez Olivieri LLC, abogados de inmigración en Houston (4.5★, 645 reseñas)",
+   "url": "https://www.google.com/maps/place/Gonzalez+Olivieri+LLC/@29.6483981,-95.2496459,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "reseña 1★",
+    "falsas esperanzas",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-we-call-almost-daily-and-they-keep-push",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "We call almost daily, and they keep pushing dates on us.",
+   "autor": "Cliente real",
+   "obra": "Google Reviews · Gonzalez Olivieri LLC, abogados de inmigración en Houston (4.5★, 645 reseñas)",
+   "url": "https://www.google.com/maps/place/Gonzalez+Olivieri+LLC/@29.6483981,-95.2496459,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "reseña 1★",
+    "comunicación",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-does-not-let-you-ask-your-questions",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "Does not let you ask your questions",
+   "autor": "Cliente real",
+   "obra": "Google Reviews · Gonzalez Olivieri LLC, abogados de inmigración en Houston (4.5★, 645 reseñas)",
+   "url": "https://www.google.com/maps/place/Gonzalez+Olivieri+LLC/@29.6483981,-95.2496459,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "reseña 1★",
+    "prisa",
+    "trato",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-small-mistakes-can-cost-you-months-in-w",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "Small mistakes can cost you months in waiting.",
+   "autor": "Cliente real",
+   "obra": "Foro Ask MetaFilter · ¿abogado o hacerlo nosotros?",
+   "url": "https://ask.metafilter.com/298995/Pay-an-attorney-for-the-green-card-process-or-do-it-ourselves",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "errores",
+    "retrasos",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-ultimately-the-biggest-pain-was-collect",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "ultimately the biggest pain was collecting the documents",
+   "autor": "Cliente real",
+   "obra": "Foro Ask MetaFilter · ¿abogado o hacerlo nosotros?",
+   "url": "https://ask.metafilter.com/298995/Pay-an-attorney-for-the-green-card-process-or-do-it-ourselves",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "documentos",
+    "papeleo",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-the-interminable-waiting-for-our-applic",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "the interminable waiting for our applications to be processed",
+   "autor": "Cliente real",
+   "obra": "Foro Ask MetaFilter · ¿abogado o hacerlo nosotros?",
+   "url": "https://ask.metafilter.com/298995/Pay-an-attorney-for-the-green-card-process-or-do-it-ourselves",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "espera",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-how-stressful-it-was-whenever-something",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "how stressful it was whenever something on the form was confusing",
+   "autor": "Cliente real",
+   "obra": "Foro Ask MetaFilter · ¿abogado o hacerlo nosotros?",
+   "url": "https://ask.metafilter.com/298995/Pay-an-attorney-for-the-green-card-process-or-do-it-ourselves",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "formularios",
+    "estrés",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-frase-real-i-became-extremely-stressed-out-to-the-",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Boda + inmigración",
+   "texto": "I became extremely stressed out to the point of getting physically ill one day.",
+   "autor": "Cliente real",
+   "obra": "Foro Immihelp · experiencia de ajuste por matrimonio",
+   "url": "https://immihelp.com/forum/adjustment-of-status-i-485/717742-our-experience-marriage-based-usc-and-h1b",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "estrés",
+    "entrevista",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-dolor-ir-de-un-lado-a-otro-la-licencia-en-el-conda",
+   "tipo": "voz",
+   "clase": "dolor",
+   "nicho": "Boda + inmigración",
+   "texto": "Ir de un lado a otro: la licencia en el condado, la ceremonia con un juez o una capilla, el abogado o preparador por otro lado. Nadie coordina nada y cada quien cobra aparte.",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "todo en un lugar",
+    "coordinación",
+    "dolor"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "El corazón de la oferta: todo en una sola mano.",
+   "peso": "muy alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-dolor-pagar-consultas-caras-y-salir-sin-respuestas",
+   "tipo": "voz",
+   "clase": "dolor",
+   "nicho": "Boda + inmigración",
+   "texto": "Pagar consultas caras y salir sin respuestas: \"$250 por 6 minutos\", \"no me dejó preguntar\".",
+   "autor": "Investigación Gighopp",
+   "obra": "Google Reviews · Gonzalez Olivieri LLC, abogados de inmigración en Houston (4.5★, 645 reseñas)",
+   "url": "https://www.google.com/maps/place/Gonzalez+Olivieri+LLC/@29.6483981,-95.2496459,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "consulta",
+    "precio",
+    "trato",
+    "dolor"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Es la queja más repetida en las reseñas de 1★ de abogados de Houston.",
+   "peso": "muy alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-dolor-juntar-los-documentos-y-llenar-formularios-c",
+   "tipo": "voz",
+   "clase": "dolor",
+   "nicho": "Boda + inmigración",
+   "texto": "Juntar los documentos y llenar formularios confusos: actas, traducciones, pruebas de que el matrimonio es real.",
+   "autor": "Investigación Gighopp",
+   "obra": "Foro Ask MetaFilter · ¿abogado o hacerlo nosotros?",
+   "url": "https://ask.metafilter.com/298995/Pay-an-attorney-for-the-green-card-process-or-do-it-ourselves",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "papeleo",
+    "documentos",
+    "dolor"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-dolor-la-espera-interminable-sin-saber-en-que-va-e",
+   "tipo": "voz",
+   "clase": "dolor",
+   "nicho": "Boda + inmigración",
+   "texto": "La espera interminable sin saber en qué va el caso, llamando casi a diario.",
+   "autor": "Investigación Gighopp",
+   "obra": "Google Reviews · Gonzalez Olivieri LLC, abogados de inmigración en Houston (4.5★, 645 reseñas)",
+   "url": "https://www.google.com/maps/place/Gonzalez+Olivieri+LLC/@29.6483981,-95.2496459,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "espera",
+    "comunicación",
+    "dolor"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "El I-130 tarda de 4 a 14 meses; el ajuste, unos 7 meses (datos 2026).",
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-dolor-no-poder-pagar-una-boda-grande-y-no-querer-c",
+   "tipo": "voz",
+   "clase": "dolor",
+   "nicho": "Boda + inmigración",
+   "texto": "No poder pagar una boda grande y no querer casarse en una oficina fría.",
+   "autor": "Investigación Gighopp",
+   "obra": "Google Reviews · The Courthouse Wedding Chapel, Houston (4.3★, 216 reseñas)",
+   "url": "https://www.google.com/maps/place/The+Courthouse+Wedding+Chapel/@29.9385815,-95.3997309,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "presupuesto",
+    "boda bonita",
+    "dolor"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-dolor-cargos-sorpresa-llegar-tarde-y-que-te-cobren",
+   "tipo": "voz",
+   "clase": "dolor",
+   "nicho": "Boda + inmigración",
+   "texto": "Cargos sorpresa: llegar tarde y que te cobren $260 extra, o que cambien el precio a última hora.",
+   "autor": "Investigación Gighopp",
+   "obra": "Google Reviews · The Courthouse Wedding Chapel, Houston (4.3★, 216 reseñas)",
+   "url": "https://www.google.com/maps/place/The+Courthouse+Wedding+Chapel/@29.9385815,-95.3997309,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "cargos",
+    "precio",
+    "dolor"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "medio",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-dolor-una-ceremonia-impersonal-ni-siquiera-dijo-mi",
+   "tipo": "voz",
+   "clase": "dolor",
+   "nicho": "Boda + inmigración",
+   "texto": "Una ceremonia impersonal: \"ni siquiera dijo mi nombre\", \"se sintió como un trámite\".",
+   "autor": "Investigación Gighopp",
+   "obra": "Google Reviews · The Courthouse Wedding Chapel, Houston (4.3★, 216 reseñas)",
+   "url": "https://www.google.com/maps/place/The+Courthouse+Wedding+Chapel/@29.9385815,-95.3997309,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "trato",
+    "ceremonia",
+    "dolor"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "medio",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-dolor-vivir-con-la-incertidumbre-no-poder-trabajar",
+   "tipo": "voz",
+   "clase": "dolor",
+   "nicho": "Boda + inmigración",
+   "texto": "Vivir con la incertidumbre: no poder trabajar legalmente ni viajar mientras el caso no avanza.",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "permiso de trabajo",
+    "incertidumbre",
+    "dolor"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "El permiso de trabajo (I-765) y el permiso de viaje (I-131) se piden junto con el ajuste.",
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-miedo-que-un-error-pequeno-en-los-formularios-retr",
+   "tipo": "voz",
+   "clase": "miedo",
+   "nicho": "Boda + inmigración",
+   "texto": "Que un error pequeño en los formularios retrase el caso meses o lo nieguen.",
+   "autor": "Investigación Gighopp",
+   "obra": "Foro Ask MetaFilter · ¿abogado o hacerlo nosotros?",
+   "url": "https://ask.metafilter.com/298995/Pay-an-attorney-for-the-green-card-process-or-do-it-ourselves",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "errores",
+    "negación",
+    "miedo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "muy alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-miedo-caer-con-un-notario-o-alguien-que-no-esta-au",
+   "tipo": "voz",
+   "clase": "miedo",
+   "nicho": "Boda + inmigración",
+   "texto": "Caer con un \"notario\" o alguien que no está autorizado y perder el dinero (o el caso).",
+   "autor": "Investigación Gighopp",
+   "obra": "Procuraduría de Texas · notarios que se hacen pasar por abogados",
+   "url": "https://www.texasattorneygeneral.gov/es/node/6476",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "estafa",
+    "notario",
+    "miedo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "La Procuraduría de Texas ha cerrado negocios que se hacían pasar por abogados.",
+   "peso": "muy alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-miedo-la-entrevista-que-los-separen-que-pregunten-",
+   "tipo": "voz",
+   "clase": "miedo",
+   "nicho": "Boda + inmigración",
+   "texto": "La entrevista: que los separen, que pregunten algo y se pongan nerviosos, que no les crean que el matrimonio es real.",
+   "autor": "Investigación Gighopp",
+   "obra": "Foro Immihelp · experiencia de ajuste por matrimonio",
+   "url": "https://immihelp.com/forum/adjustment-of-status-i-485/717742-our-experience-marriage-based-usc-and-h1b",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "entrevista",
+    "nervios",
+    "miedo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Según un ex oficial de USCIS, suele durar 20–30 minutos y busca verificar; el consejo es decir la verdad.",
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-miedo-que-les-den-falsas-esperanzas-les-cobren-y-s",
+   "tipo": "voz",
+   "clase": "miedo",
+   "nicho": "Boda + inmigración",
+   "texto": "Que les den falsas esperanzas, les cobren y su caso no califique.",
+   "autor": "Investigación Gighopp",
+   "obra": "Google Reviews · Gonzalez Olivieri LLC, abogados de inmigración en Houston (4.5★, 645 reseñas)",
+   "url": "https://www.google.com/maps/place/Gonzalez+Olivieri+LLC/@29.6483981,-95.2496459,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "falsas esperanzas",
+    "miedo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-miedo-que-nadie-conteste-despues-de-pagar",
+   "tipo": "voz",
+   "clase": "miedo",
+   "nicho": "Boda + inmigración",
+   "texto": "Que nadie conteste después de pagar.",
+   "autor": "Investigación Gighopp",
+   "obra": "Google Reviews · Gonzalez Olivieri LLC, abogados de inmigración en Houston (4.5★, 645 reseñas)",
+   "url": "https://www.google.com/maps/place/Gonzalez+Olivieri+LLC/@29.6483981,-95.2496459,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "comunicación",
+    "miedo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-miedo-que-les-cobren-un-ojo-de-la-cara-por-algo-qu",
+   "tipo": "voz",
+   "clase": "miedo",
+   "nicho": "Boda + inmigración",
+   "texto": "Que les cobren \"un ojo de la cara\" por algo que podría costar menos.",
+   "autor": "Investigación Gighopp",
+   "obra": "Google Reviews · Gonzalez Olivieri LLC, abogados de inmigración en Houston (4.5★, 645 reseñas)",
+   "url": "https://www.google.com/maps/place/Gonzalez+Olivieri+LLC/@29.6483981,-95.2496459,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "precio",
+    "miedo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-miedo-que-el-oficiante-no-hable-bien-espanol-y-la-",
+   "tipo": "voz",
+   "clase": "miedo",
+   "nicho": "Boda + inmigración",
+   "texto": "Que el oficiante no hable bien español y la familia no entienda la ceremonia.",
+   "autor": "Investigación Gighopp",
+   "obra": "Google Reviews · The Courthouse Wedding Chapel, Houston (4.3★, 216 reseñas)",
+   "url": "https://www.google.com/maps/place/The+Courthouse+Wedding+Chapel/@29.9385815,-95.3997309,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "español",
+    "familia",
+    "miedo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "medio",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-objecion-y-yo-califico-depende-de-como-entro-al-pa",
+   "tipo": "voz",
+   "clase": "objecion",
+   "nicho": "Boda + inmigración",
+   "texto": "\"¿Y yo califico?\" Depende de cómo entró al país y de su historial: no todos pueden ajustar estatus aquí adentro.",
+   "autor": "Investigación Gighopp",
+   "obra": "La Nación · tiempos de la green card por matrimonio 2026",
+   "url": "https://www.lanacion.com.ar/estados-unidos/visas-y-tramites/cuanto-tiempo-se-tarda-en-obtener-la-green-card-por-matrimonio-en-2026-nid08022026/",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "elegibilidad",
+    "entrada",
+    "objeción"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Para ajustar dentro de EE. UU. normalmente se necesita haber sido inspeccionado y admitido. Nunca prometer que todos califican: ofrecer revisar el caso.",
+   "peso": "muy alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-objecion-cuanto-me-va-a-salir-todo-solo-las-tarifa",
+   "tipo": "voz",
+   "clase": "objecion",
+   "nicho": "Boda + inmigración",
+   "texto": "\"¿Cuánto me va a salir todo?\" Solo las tarifas de USCIS del paquete completo (I-130 + I-485 + permiso de trabajo + permiso de viaje) rondan los $3,000 en papel.",
+   "autor": "Investigación Gighopp",
+   "obra": "Tarifas USCIS 2026 en una tabla",
+   "url": "https://www.lehighvalleyimmigrationlawyers.com/blog/uscis-family-fees-2026-one-table",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "precio",
+    "tarifas USCIS",
+    "objeción"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Tarifas 2026: I-130 $675, I-485 $1,440, I-765 $260, I-131 $630. El precio del paquete debe decir si incluye o no las tarifas del gobierno.",
+   "peso": "muy alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-objecion-lo-puedo-hacer-yo-solo-por-internet",
+   "tipo": "voz",
+   "clase": "objecion",
+   "nicho": "Boda + inmigración",
+   "texto": "\"Lo puedo hacer yo solo por internet.\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Foro Ask MetaFilter · ¿abogado o hacerlo nosotros?",
+   "url": "https://ask.metafilter.com/298995/Pay-an-attorney-for-the-green-card-process-or-do-it-ourselves",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "hacerlo solo",
+    "objeción"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Respuesta: sí se puede, pero \"small mistakes can cost you months\"; el valor es revisión, orden y acompañamiento.",
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-objecion-cuanto-tarda",
+   "tipo": "voz",
+   "clase": "objecion",
+   "nicho": "Boda + inmigración",
+   "texto": "\"¿Cuánto tarda?\"",
+   "autor": "Investigación Gighopp",
+   "obra": "La Nación · tiempos de la green card por matrimonio 2026",
+   "url": "https://www.lanacion.com.ar/estados-unidos/visas-y-tramites/cuanto-tiempo-se-tarda-en-obtener-la-green-card-por-matrimonio-en-2026-nid08022026/",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "tiempo",
+    "objeción"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Datos 2026: el I-130 de 4 a 14 meses; el ajuste unos 7 meses. Nunca prometer fechas.",
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-objecion-y-si-me-sale-la-entrevista",
+   "tipo": "voz",
+   "clase": "objecion",
+   "nicho": "Boda + inmigración",
+   "texto": "\"¿Y si me sale la entrevista?\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Boundless · entrevista con ex oficial de USCIS (español)",
+   "url": "https://www.boundless.com/es-mx/blog/q-a-with-former-uscis-officer",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "entrevista",
+    "objeción"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Ofrecer preparación para la entrevista como parte del paquete, si el cliente la da.",
+   "peso": "medio",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-objecion-queremos-algo-bonito-no-solo-firmar-un-pa",
+   "tipo": "voz",
+   "clase": "objecion",
+   "nicho": "Boda + inmigración",
+   "texto": "\"Queremos algo bonito, no solo firmar un papel.\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Google Reviews · The Courthouse Wedding Chapel, Houston (4.3★, 216 reseñas)",
+   "url": "https://www.google.com/maps/place/The+Courthouse+Wedding+Chapel/@29.9385815,-95.3997309,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "ceremonia",
+    "objeción"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "medio",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-deseo-que-una-sola-persona-se-encargue-de-todo-de-",
+   "tipo": "voz",
+   "clase": "deseo",
+   "nicho": "Boda + inmigración",
+   "texto": "Que una sola persona se encargue de todo, de la boda a la residencia, y que conteste el teléfono.",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "todo en un lugar",
+    "una sola mano",
+    "deseo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "La promesa central del paquete.",
+   "peso": "muy alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-deseo-una-boda-bonita-legal-y-economica-con-la-fam",
+   "tipo": "voz",
+   "clase": "deseo",
+   "nicho": "Boda + inmigración",
+   "texto": "Una boda bonita, legal y económica, con la familia presente y en español.",
+   "autor": "Investigación Gighopp",
+   "obra": "Google Reviews · The Courthouse Wedding Chapel, Houston (4.3★, 216 reseñas)",
+   "url": "https://www.google.com/maps/place/The+Courthouse+Wedding+Chapel/@29.9385815,-95.3997309,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "boda",
+    "familia",
+    "español",
+    "deseo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "muy alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-deseo-que-les-expliquen-todo-desde-el-principio-qu",
+   "tipo": "voz",
+   "clase": "deseo",
+   "nicho": "Boda + inmigración",
+   "texto": "Que les expliquen todo desde el principio: qué sigue, cuánto tarda, cuánto cuesta.",
+   "autor": "Investigación Gighopp",
+   "obra": "Google Reviews · Gonzalez Olivieri LLC, abogados de inmigración en Houston (4.5★, 645 reseñas)",
+   "url": "https://www.google.com/maps/place/Gonzalez+Olivieri+LLC/@29.6483981,-95.2496459,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "claridad",
+    "explicación",
+    "deseo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Las reseñas de 5★ repiten \"me explicó todo\", \"desde un principio me explicó cómo sería\".",
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-deseo-ver-la-tarjeta-de-residencia-en-la-mano-mi-s",
+   "tipo": "voz",
+   "clase": "deseo",
+   "nicho": "Boda + inmigración",
+   "texto": "Ver la tarjeta de residencia en la mano: \"mi sueño se ha cumplido\".",
+   "autor": "Investigación Gighopp",
+   "obra": "Google Reviews · Gonzalez Olivieri LLC, abogados de inmigración en Houston (4.5★, 645 reseñas)",
+   "url": "https://www.google.com/maps/place/Gonzalez+Olivieri+LLC/@29.6483981,-95.2496459,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "residencia",
+    "sueño",
+    "deseo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "muy alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-deseo-poder-trabajar-y-viajar-legalmente-sin-miedo",
+   "tipo": "voz",
+   "clase": "deseo",
+   "nicho": "Boda + inmigración",
+   "texto": "Poder trabajar y viajar legalmente, sin miedo.",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "permiso de trabajo",
+    "tranquilidad",
+    "deseo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-deseo-ahorrar-pagar-un-paquete-en-lugar-de-tres-se",
+   "tipo": "voz",
+   "clase": "deseo",
+   "nicho": "Boda + inmigración",
+   "texto": "Ahorrar: pagar un paquete en lugar de tres servicios separados.",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "ahorro",
+    "paquete",
+    "deseo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-deseo-llegar-tranquilos-a-la-entrevista-porque-alg",
+   "tipo": "voz",
+   "clase": "deseo",
+   "nicho": "Boda + inmigración",
+   "texto": "Llegar tranquilos a la entrevista porque alguien los preparó.",
+   "autor": "Investigación Gighopp",
+   "obra": "Foro Immihelp · experiencia de ajuste por matrimonio",
+   "url": "https://immihelp.com/forum/adjustment-of-status-i-485/717742-our-experience-marriage-based-usc-and-h1b",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "entrevista",
+    "preparación",
+    "deseo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "medio",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-odian-consultas-cobradas-por-adelantado-de-5-10-mi",
+   "tipo": "voz",
+   "clase": "odian",
+   "nicho": "Boda + inmigración",
+   "texto": "Consultas cobradas por adelantado de 5–10 minutos con prisa y sin respuestas.",
+   "autor": "Investigación Gighopp",
+   "obra": "Google Reviews · Gonzalez Olivieri LLC, abogados de inmigración en Houston (4.5★, 645 reseñas)",
+   "url": "https://www.google.com/maps/place/Gonzalez+Olivieri+LLC/@29.6483981,-95.2496459,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "consulta",
+    "prisa",
+    "lo que odian"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "muy alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-odian-que-les-den-esperanzas-para-cobrarles",
+   "tipo": "voz",
+   "clase": "odian",
+   "nicho": "Boda + inmigración",
+   "texto": "Que les \"den esperanzas\" para cobrarles.",
+   "autor": "Investigación Gighopp",
+   "obra": "Google Reviews · Gonzalez Olivieri LLC, abogados de inmigración en Houston (4.5★, 645 reseñas)",
+   "url": "https://www.google.com/maps/place/Gonzalez+Olivieri+LLC/@29.6483981,-95.2496459,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "falsas esperanzas",
+    "lo que odian"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-odian-abogados-de-la-tele-que-despues-no-atienden-",
+   "tipo": "voz",
+   "clase": "odian",
+   "nicho": "Boda + inmigración",
+   "texto": "Abogados de la tele que después no atienden: \"te tratan como ganado\".",
+   "autor": "Investigación Gighopp",
+   "obra": "Google Reviews · Gonzalez Olivieri LLC, abogados de inmigración en Houston (4.5★, 645 reseñas)",
+   "url": "https://www.google.com/maps/place/Gonzalez+Olivieri+LLC/@29.6483981,-95.2496459,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "trato",
+    "comunicación",
+    "lo que odian"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-odian-multas-por-llegar-2-minutos-tarde-a-la-cerem",
+   "tipo": "voz",
+   "clase": "odian",
+   "nicho": "Boda + inmigración",
+   "texto": "Multas por llegar 2 minutos tarde a la ceremonia y precios que cambian.",
+   "autor": "Investigación Gighopp",
+   "obra": "Google Reviews · The Courthouse Wedding Chapel, Houston (4.3★, 216 reseñas)",
+   "url": "https://www.google.com/maps/place/The+Courthouse+Wedding+Chapel/@29.9385815,-95.3997309,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "cargos",
+    "lo que odian"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "medio",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-odian-oficiantes-frios-o-groseros-que-arruinan-el-",
+   "tipo": "voz",
+   "clase": "odian",
+   "nicho": "Boda + inmigración",
+   "texto": "Oficiantes fríos o groseros que arruinan el día.",
+   "autor": "Investigación Gighopp",
+   "obra": "Google Reviews · The Courthouse Wedding Chapel, Houston (4.3★, 216 reseñas)",
+   "url": "https://www.google.com/maps/place/The+Courthouse+Wedding+Chapel/@29.9385815,-95.3997309,17z",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "trato",
+    "ceremonia",
+    "lo que odian"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Casi todas las reseñas de 1★ de la capilla son por el trato del oficiante.",
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-palabra-arreglar-papeles-arreglar-por-medio-de-mi-",
+   "tipo": "voz",
+   "clase": "palabra",
+   "nicho": "Boda + inmigración",
+   "texto": "\"arreglar papeles\" / \"arreglar por medio de mi esposo\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "vocabulario",
+    "cómo lo dicen"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-palabra-la-residencia-la-green-card-la-mica",
+   "tipo": "voz",
+   "clase": "palabra",
+   "nicho": "Boda + inmigración",
+   "texto": "\"la residencia\" / \"la green card\" / \"la mica\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "vocabulario",
+    "cómo lo dicen"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-palabra-la-peticion-me-pidio-mi-esposo",
+   "tipo": "voz",
+   "clase": "palabra",
+   "nicho": "Boda + inmigración",
+   "texto": "\"la petición\" / \"me pidió mi esposo\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "vocabulario",
+    "cómo lo dicen"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-palabra-el-permiso-de-trabajo",
+   "tipo": "voz",
+   "clase": "palabra",
+   "nicho": "Boda + inmigración",
+   "texto": "\"el permiso de trabajo\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "vocabulario",
+    "cómo lo dicen"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-palabra-la-entrevista",
+   "tipo": "voz",
+   "clase": "palabra",
+   "nicho": "Boda + inmigración",
+   "texto": "\"la entrevista\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "vocabulario",
+    "cómo lo dicen"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-palabra-casarnos-por-el-civil-boda-civil",
+   "tipo": "voz",
+   "clase": "palabra",
+   "nicho": "Boda + inmigración",
+   "texto": "\"casarnos por el civil\" / \"boda civil\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "vocabulario",
+    "cómo lo dicen"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-palabra-el-juez-el-ministro-el-oficiante",
+   "tipo": "voz",
+   "clase": "palabra",
+   "nicho": "Boda + inmigración",
+   "texto": "\"el juez\" / \"el ministro\" / \"el oficiante\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "vocabulario",
+    "cómo lo dicen"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-palabra-casada-con-ciudadano",
+   "tipo": "voz",
+   "clase": "palabra",
+   "nicho": "Boda + inmigración",
+   "texto": "\"casada con ciudadano\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "vocabulario",
+    "cómo lo dicen"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-palabra-valio-la-pena-la-espera",
+   "tipo": "voz",
+   "clase": "palabra",
+   "nicho": "Boda + inmigración",
+   "texto": "\"valió la pena la espera\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "vocabulario",
+    "cómo lo dicen"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-palabra-me-explico-todo",
+   "tipo": "voz",
+   "clase": "palabra",
+   "nicho": "Boda + inmigración",
+   "texto": "\"me explicó todo\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "vocabulario",
+    "cómo lo dicen"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-angulo-del-si-acepto-a-la-peticion-familiar-en-una",
+   "tipo": "voz",
+   "clase": "angulo",
+   "nicho": "Boda + inmigración",
+   "texto": "Del \"sí, acepto\" a la petición familiar, en una sola mano.",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "ángulo",
+    "ángulo para copy"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "La promesa central: todo coordinado por una persona.",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-angulo-una-boda-bonita-en-espanol-y-sin-pagar-tres",
+   "tipo": "voz",
+   "clase": "angulo",
+   "nicho": "Boda + inmigración",
+   "texto": "Una boda bonita, en español y sin pagar tres servicios por separado.",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "ángulo",
+    "ángulo para copy"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Ahorro + familia + idioma.",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-angulo-no-mas-vueltas-licencia-ceremonia-y-formula",
+   "tipo": "voz",
+   "clase": "angulo",
+   "nicho": "Boda + inmigración",
+   "texto": "No más vueltas: licencia, ceremonia y formularios, coordinados por la misma persona.",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "ángulo",
+    "ángulo para copy"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Ataca el dolor de ir de un lado a otro.",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-angulo-te-explicamos-todo-desde-el-primer-dia-que-",
+   "tipo": "voz",
+   "clase": "angulo",
+   "nicho": "Boda + inmigración",
+   "texto": "Te explicamos todo desde el primer día: qué sigue, cuánto cuesta y qué documentos juntar.",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "ángulo",
+    "ángulo para copy"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Contra la consulta de 6 minutos.",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-angulo-en-nuestro-salon-o-donde-ustedes-lo-suenen-",
+   "tipo": "voz",
+   "clase": "angulo",
+   "nicho": "Boda + inmigración",
+   "texto": "En nuestro salón o donde ustedes lo sueñen: nosotros vamos.",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "ángulo",
+    "ángulo para copy"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Flexibilidad del lugar: su propio espacio o el de la pareja.",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-boda-angulo-llega-a-tu-entrevista-tranquilo-te-ayudamos",
+   "tipo": "voz",
+   "clase": "angulo",
+   "nicho": "Boda + inmigración",
+   "texto": "Llega a tu entrevista tranquilo: te ayudamos a ordenar las pruebas de tu matrimonio.",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "boda",
+    "matrimonio",
+    "inmigración",
+    "petición familiar",
+    "residencia",
+    "green card",
+    "voz del cliente",
+    "ángulo",
+    "ángulo para copy"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Solo si el cliente ofrece preparación para la entrevista.",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
   }
  ]
 }
