@@ -27,6 +27,36 @@
  ],
  "entradas": [
   {
+   "id": "luis-intercambio-de-ignorancias",
+   "tipo": "frase",
+   "texto": "Esto no es una clase: es un intercambio de ignorancias. Yo pongo lo que no sé, tú pones lo que no sabes, y entre los dos salimos sabiendo un poco más.",
+   "autor": "Expresión popular (versión de Luis)",
+   "cat": [
+    "Verdad",
+    "Humor e ironía",
+    "Persuasión"
+   ],
+   "tags": [
+    "humildad",
+    "conversación",
+    "ideas",
+    "aprender",
+    "charla",
+    "podcast",
+    "reunión",
+    "intercambio de ignorancias"
+   ],
+   "usos": [
+    "discurso",
+    "reel",
+    "anuncio"
+   ],
+   "figura": "Ironía humilde (inversión de \"intercambio de conocimientos\")",
+   "nota": "Da vuelta a \"intercambio de conocimientos\" para bajar el ego y abrir la conversación. Para abrir un podcast, una charla, un taller o una reunión. Versión corta: \"Hoy hacemos un intercambio de ignorancias.\"",
+   "origen": "luis",
+   "agregado": "2026-12-12"
+  },
+  {
    "id": "luis-este-espacio-es-una-almohada",
    "tipo": "frase",
    "texto": "Este espacio es una almohada: entras cansado y el cuerpo entiende, sin que nadie se lo diga, que ya puede soltar.",
