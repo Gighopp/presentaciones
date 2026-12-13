@@ -32,9 +32,9 @@
   // ---------- vocab ----------
   const TIPOS = [
     ['frase', 'Frases'], ['refran', 'Refranes'], ['figura', 'Figuras retóricas'],
-    ['estructura', 'Estructuras de copy'], ['narrativa', 'Estructuras narrativas'], ['gancho', 'Ganchos']
+    ['regla', 'Reglas de los clásicos'], ['estructura', 'Estructuras de copy'], ['narrativa', 'Estructuras narrativas'], ['gancho', 'Ganchos']
   ];
-  const TIPO_LBL = { frase: 'Frase', refran: 'Refrán', figura: 'Figura retórica', estructura: 'Estructura de copy', narrativa: 'Estructura narrativa', gancho: 'Gancho' };
+  const TIPO_LBL = { frase: 'Frase', refran: 'Refrán', figura: 'Figura retórica', estructura: 'Estructura de copy', narrativa: 'Estructura narrativa', gancho: 'Gancho', regla: 'Regla de los clásicos' };
   const USOS = [['anuncio', 'Anuncio'], ['relato', 'Relato'], ['carta', 'Carta'], ['discurso', 'Discurso'], ['reel', 'Reel']];
   const STOP = new Set('de del la las el los un una unos unas para por sobre que y o en a al mi mis tu su con sin como quiero escribir escribe hacer algo me te se lo le es son frase frases'.split(' '));
 
@@ -236,11 +236,11 @@
       el('div', { class: 'kind' }, el('span', { class: 'track-label' }, TIPO_LBL[e.tipo])),
       el('h3', {}, e.titulo),
       !hook ? el('p', { class: 'desc' }, e.texto) : null,
-      e.plantilla ? el('div', { class: 'tpl' }, el('b', {}, 'Plantilla'), e.plantilla) : null,
+      e.plantilla ? el('div', { class: 'tpl' }, el('b', {}, e.tipo === 'regla' ? 'Pregúntate' : 'Plantilla'), e.plantilla) : null,
       (e.ejemplos || []).length ? el('ul', { class: 'ex' }, e.ejemplos.map(x => el('li', {}, el('i', {}, x.nicho), x.texto))) : null,
       e.autor ? el('p', { class: 'src' }, e.autor) : null,
       el('div', { class: 'acts' },
-        el('button', { class: 'act', type: 'button', onclick: () => copy(e.plantilla || e.texto, 'Plantilla copiada') }, 'Copiar plantilla'),
+        el('button', { class: 'act', type: 'button', onclick: () => copy(e.tipo === 'regla' ? e.titulo + ': ' + e.texto : (e.plantilla || e.texto), 'Copiado') }, e.tipo === 'regla' ? 'Copiar regla' : 'Copiar plantilla'),
         favBtn(e))
     );
   }
@@ -465,7 +465,7 @@
     const n = t => DATA.filter(e => e.tipo === t).length;
     const autores = new Set(DATA.filter(e => e.autor && e.autor !== 'Refrán popular').map(e => e.autor.replace(/\s*\(idea\)/, '').replace(/\s+\d.*$/, ''))).size;
     $('#stats').replaceChildren(
-      ...[[n('frase') + n('refran'), 'frases'], [n('figura'), 'figuras'], [n('estructura') + n('narrativa'), 'estructuras'], [n('gancho'), 'ganchos'], [autores, 'autores']]
+      ...[[n('frase') + n('refran'), 'frases'], [n('figura'), 'figuras'], [n('estructura') + n('narrativa'), 'estructuras'], [n('gancho'), 'ganchos'], [n('regla'), 'reglas'], [autores, 'autores']]
         .map(([v, l]) => el('div', { class: 'stat' }, el('b', {}, String(v)), el('span', { class: 'track-label' }, l))));
   }
 

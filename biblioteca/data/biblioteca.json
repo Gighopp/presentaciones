@@ -11495,6 +11495,1941 @@
     }
    ],
    "origen": "semilla"
+  },
+  {
+   "id": "regla-el-copy-no-crea-el-deseo-lo-canaliza",
+   "tipo": "regla",
+   "titulo": "El copy no crea el deseo: lo canaliza",
+   "texto": "El deseo ya existe en el mercado. Tu trabajo es encontrar el deseo más fuerte que el producto puede satisfacer y apuntarlo hacia la oferta.",
+   "autor": "Eugene Schwartz",
+   "obra": "Breakthrough Advertising (1966)",
+   "plantilla": "¿Qué deseo que el cliente YA tiene estoy canalizando?",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "No vendas \"techos de calidad\": canaliza el deseo de dormir tranquilo cuando llueve."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "investigación",
+    "deseo masivo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "investigación",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-escribe-con-las-palabras-del-cliente",
+   "tipo": "regla",
+   "titulo": "Escribe con las palabras del cliente",
+   "texto": "Lee reseñas, comentarios y mensajes de clientes reales y copia sus frases exactas. El cliente se reconoce en su propio idioma, no en el tuyo.",
+   "autor": "Joanna Wiebe",
+   "obra": "Copyhackers (método de voz del cliente)",
+   "plantilla": "¿Hay al menos una frase que un cliente real diría tal cual?",
+   "ejemplos": [
+    {
+     "nicho": "Filtros de agua",
+     "texto": "Un cliente escribió \"ya me cansé de cargar garrafones\": esa frase es mejor titular que cualquiera inventado."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "investigación",
+    "voz del cliente",
+    "reseñas"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "investigación",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-entra-en-la-conversacion-que-ya-tiene-en-la-cabeza",
+   "tipo": "regla",
+   "titulo": "Entra en la conversación que ya tiene en la cabeza",
+   "texto": "Empieza por lo que el cliente está pensando hoy (su problema, su queja, la temporada) y desde ahí lleva la conversación hacia tu oferta.",
+   "autor": "Robert Collier",
+   "obra": "The Robert Collier Letter Book (1937)",
+   "plantilla": "¿El inicio conecta con algo que el cliente ya está pensando hoy?",
+   "ejemplos": [
+    {
+     "nicho": "Aire acondicionado",
+     "texto": "\"¿Otra noche durmiendo con el ventilador en la cara?\" entra en lo que ya le está pasando en agosto."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "investigación",
+    "conversación",
+    "contexto"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "investigación",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-primero-el-mercado-despues-el-copy",
+   "tipo": "regla",
+   "titulo": "Primero el mercado, después el copy",
+   "texto": "La mayor ventaja no es la mejor frase sino un público con hambre de lo que vendes. Elige bien a quién le hablas antes de escribir.",
+   "autor": "Gary Halbert",
+   "obra": "The Boron Letters (1984)",
+   "plantilla": "¿Le estoy hablando a gente que ya necesita esto ahora?",
+   "ejemplos": [
+    {
+     "nicho": "Seguros",
+     "texto": "Mejor un anuncio simple para padres recién estrenados que uno brillante para todo el mundo."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "investigación",
+    "multitud hambrienta",
+    "público"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "investigación",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-conoce-el-nivel-de-conciencia-del-cliente",
+   "tipo": "regla",
+   "titulo": "Conoce el nivel de conciencia del cliente",
+   "texto": "El cliente puede no saber que tiene el problema, saber el problema, conocer soluciones, conocer tu producto o estar listo para comprar. Cada nivel pide un anuncio distinto.",
+   "autor": "Eugene Schwartz",
+   "obra": "Breakthrough Advertising (1966)",
+   "plantilla": "¿El anuncio empieza en el nivel de conciencia correcto?",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "Si no sabe que su techo está mal: empieza por la mancha en el techo de la sala. Si ya busca techero: empieza por la oferta."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "investigación",
+    "nivel de conciencia",
+    "awareness"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "investigación",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-si-el-mercado-esta-saturado-cambia-el-mecanismo",
+   "tipo": "regla",
+   "titulo": "Si el mercado está saturado, cambia el mecanismo",
+   "texto": "Cuando todos prometen lo mismo, la gente ya no cree la promesa. Gana quien explica un mecanismo nuevo: cómo y por qué funciona lo suyo.",
+   "autor": "Eugene Schwartz",
+   "obra": "Breakthrough Advertising (1966)",
+   "plantilla": "¿Digo algo que la competencia no dice, o repito sus promesas?",
+   "ejemplos": [
+    {
+     "nicho": "Postoperatorio",
+     "texto": "Todos dicen \"recuperación rápida\"; explica qué hace el drenaje con el líquido acumulado."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "investigación",
+    "sofisticación",
+    "mecanismo único"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "investigación",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-copia-la-estructura-de-lo-que-ya-gano",
+   "tipo": "regla",
+   "titulo": "Copia la estructura de lo que ya ganó",
+   "texto": "Antes de escribir, busca anuncios que llevan meses corriendo: esos funcionan. Adapta su estructura a tu oferta en vez de empezar de cero.",
+   "autor": "Gighopp",
+   "obra": "Práctica en Meta Ads",
+   "plantilla": "¿Me basé en un ganador probado o en una intuición?",
+   "ejemplos": [
+    {
+     "nicho": "Cualquier nicho",
+     "texto": "Si un anuncio de techos lleva 6 meses activo con \"3 señales de que…\", usa esa estructura con tu oferta."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "investigación",
+    "ganadores",
+    "swipe"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "investigación",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-une-ethos-pathos-y-logos",
+   "tipo": "regla",
+   "titulo": "Une ethos, pathos y logos",
+   "texto": "Persuade quien es creíble (ethos), toca la emoción (pathos) y da razones (logos). Un anuncio con solo una de las tres se cae.",
+   "autor": "Aristóteles",
+   "obra": "Retórica (s. IV a. C.)",
+   "plantilla": "¿Hay credibilidad, emoción y una razón lógica?",
+   "ejemplos": [
+    {
+     "nicho": "Seguros",
+     "texto": "Ethos: 12 años asegurando familias en Katy. Pathos: la escena de tus hijos. Logos: menos de lo que pagas de Netflix al mes."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "investigación",
+    "retórica"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "investigación",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-habla-en-el-momento-oportuno",
+   "tipo": "regla",
+   "titulo": "Habla en el momento oportuno",
+   "texto": "El mismo mensaje funciona o fracasa según el momento. Ata el anuncio a la temporada, la noticia o el evento que el cliente está viviendo.",
+   "autor": "Aristóteles",
+   "obra": "Retórica (s. IV a. C.)",
+   "plantilla": "¿El anuncio encaja con la temporada y el contexto de hoy?",
+   "ejemplos": [
+    {
+     "nicho": "Aire acondicionado",
+     "texto": "En diciembre no vendas \"aguanta el calor\": vende la revisión antes del verano o la calefacción."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "investigación",
+    "kairós",
+    "temporada"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "investigación",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-el-titular-es-el-80-del-anuncio",
+   "tipo": "regla",
+   "titulo": "El titular es el 80 % del anuncio",
+   "texto": "Cinco veces más gente lee el titular que el texto. Si el titular no vende, el resto no importa: invierte ahí la mayor parte del tiempo.",
+   "autor": "David Ogilvy",
+   "obra": "Confesiones de un publicitario (1963) / Ogilvy on Advertising (1983)",
+   "plantilla": "¿Escribí al menos 10 titulares antes de elegir uno?",
+   "ejemplos": [
+    {
+     "nicho": "Cualquier nicho",
+     "texto": "Escribe 20 titulares para la misma oferta y quédate con los 3 mejores para probar."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "titular",
+    "titular"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "titular",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-interes-propio-primero",
+   "tipo": "regla",
+   "titulo": "Interés propio primero",
+   "texto": "El mejor titular le promete al lector algo que él quiere. Antes que curiosidad o ingenio, el titular debe responder \"¿qué gano yo?\".",
+   "autor": "John Caples",
+   "obra": "Métodos publicitarios probados (1932)",
+   "plantilla": "¿El titular dice qué gana el lector?",
+   "ejemplos": [
+    {
+     "nicho": "Ventanas",
+     "texto": "\"Baja tu factura de luz este verano con ventanas nuevas\" gana a \"La revolución de las ventanas\"."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "titular",
+    "beneficio"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "titular",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-noticia-vende",
+   "tipo": "regla",
+   "titulo": "Noticia vende",
+   "texto": "Los titulares que anuncian algo nuevo (un producto, una oferta, un cambio) atraen porque la gente busca novedades. Usa palabras como \"nuevo\", \"ahora\", \"por fin\".",
+   "autor": "John Caples",
+   "obra": "Métodos publicitarios probados (1932)",
+   "plantilla": "¿Hay algo nuevo o de ahora en el titular?",
+   "ejemplos": [
+    {
+     "nicho": "Solar",
+     "texto": "\"Ahora puedes poner paneles solares sin pagar nada al inicio\"."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "titular",
+    "novedad"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "titular",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-la-curiosidad-sola-no-basta",
+   "tipo": "regla",
+   "titulo": "La curiosidad sola no basta",
+   "texto": "Un titular solo curioso atrae curiosos, no compradores. Combina la curiosidad con un beneficio para que haga clic quien de verdad quiere el resultado.",
+   "autor": "John Caples",
+   "obra": "Métodos publicitarios probados (1932)",
+   "plantilla": "¿Mi titular curioso también insinúa un beneficio?",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "\"La señal en tu techo que te ahorra 8 mil dólares\" (curiosidad + beneficio) gana a \"No vas a creer lo que vimos en este techo\"."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "titular",
+    "curiosidad"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "titular",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-selecciona-a-tu-lector-en-el-titular",
+   "tipo": "regla",
+   "titulo": "Selecciona a tu lector en el titular",
+   "texto": "Nombra al público o su situación en el titular para que se sienta llamado y para que los demás no pierdan tiempo.",
+   "autor": "Victor Schwab",
+   "obra": "How to Write a Good Advertisement (1962)",
+   "plantilla": "¿El titular nombra a quién va dirigido?",
+   "ejemplos": [
+    {
+     "nicho": "Seguros",
+     "texto": "\"Padres de Houston con hijos menores de 10 años:\"."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "titular",
+    "calificador"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "titular",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-se-especifico-numeros-plazos-lugares",
+   "tipo": "regla",
+   "titulo": "Sé específico: números, plazos, lugares",
+   "texto": "Una cifra exacta parece verdad; una redonda parece inventada. \"En 9 horas\" vende más que \"rápido\".",
+   "autor": "Claude Hopkins",
+   "obra": "Publicidad científica (1923)",
+   "plantilla": "¿Hay un número, un plazo o un lugar concreto?",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "\"Techo nuevo en 1 día, sin que te mudes\" gana a \"Instalación rápida\"."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "titular",
+    "especificidad"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "titular",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-prueba-formulas-que-ya-probaron",
+   "tipo": "regla",
+   "titulo": "Prueba fórmulas que ya probaron",
+   "texto": "Hay estructuras de titular que funcionan desde hace un siglo: \"Cómo…\", \"Por qué…\", \"¿Cometes estos errores…?\", \"Se rieron cuando…\", \"Se busca…\". Úsalas como punto de partida.",
+   "autor": "Victor Schwab",
+   "obra": "How to Write a Good Advertisement (1962)",
+   "plantilla": "¿Usé al menos una fórmula probada?",
+   "ejemplos": [
+    {
+     "nicho": "Impuestos",
+     "texto": "\"¿Cometes estos 3 errores en tu declaración de impuestos?\"."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "titular",
+    "fórmulas"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "titular",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-las-4u-util-urgente-unico-ultra-especifico",
+   "tipo": "regla",
+   "titulo": "Las 4U: útil, urgente, único, ultra-específico",
+   "texto": "Revisa cada titular: ¿sirve para algo?, ¿hay razón para actuar hoy?, ¿solo tú lo puedes decir?, ¿es concreto? Cuantas más U, mejor.",
+   "autor": [
+    "Michael Masterson",
+    "American Writers & Artists Institute"
+   ],
+   "obra": "¿Cuántas de las 4U cumple el titular?",
+   "plantilla": "Techos",
+   "ejemplos": [
+    {
+     "nicho": "\"Inspección de techo gratis en Katy: 20 cupos antes de la temporada de huracanes\" (4 de 4).",
+     "texto": "4U"
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "titular"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "titular",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-que-el-titular-se-entienda-solo",
+   "tipo": "regla",
+   "titulo": "Que el titular se entienda solo",
+   "texto": "Mucha gente solo lee el titular. Debe tener sentido completo sin la imagen ni el texto: nada de juegos de palabras que requieran contexto.",
+   "autor": "David Ogilvy",
+   "obra": "Confesiones de un publicitario (1963) / Ogilvy on Advertising (1983)",
+   "plantilla": "¿Alguien que solo lea el titular entiende la oferta?",
+   "ejemplos": [
+    {
+     "nicho": "Salón",
+     "texto": "\"Keratina que dura 4 meses, en Katy\" se entiende solo; \"Dale vida a tu historia\" no."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "titular",
+    "claridad"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "titular",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-usa-las-palabras-que-venden",
+   "tipo": "regla",
+   "titulo": "Usa las palabras que venden",
+   "texto": "Algunas palabras tienen fuerza comprobada: gratis, nuevo, ahora, cómo, por fin, descubre, tú. Úsalas sin abusar.",
+   "autor": "David Ogilvy",
+   "obra": "Confesiones de un publicitario (1963) / Ogilvy on Advertising (1983)",
+   "plantilla": "¿Hay alguna palabra de poder (gratis, nuevo, cómo, tú)?",
+   "ejemplos": [
+    {
+     "nicho": "Filtros de agua",
+     "texto": "\"Prueba de agua gratis: descubre qué sale de tu llave\"."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "titular",
+    "palabras de poder"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "titular",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-la-primera-linea-solo-sirve-para-que-lean-la-segunda",
+   "tipo": "regla",
+   "titulo": "La primera línea solo sirve para que lean la segunda",
+   "texto": "El trabajo de cada frase es que lean la siguiente. La primera debe ser corta, fácil y con un tirón que obligue a seguir.",
+   "autor": "Joseph Sugarman",
+   "obra": "The Adweek Copywriting Handbook (2006)",
+   "plantilla": "¿La primera línea tiene menos de 10 palabras y obliga a seguir?",
+   "ejemplos": [
+    {
+     "nicho": "Cualquier nicho",
+     "texto": "\"Esto me pasó el martes.\" → el lector necesita saber qué pasó."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "gancho",
+    "tobogán resbaladizo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "gancho",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-siembra-semillas-de-curiosidad",
+   "tipo": "regla",
+   "titulo": "Siembra semillas de curiosidad",
+   "texto": "Al final de cada bloque deja una puerta abierta (\"pero eso no fue lo peor…\", \"y aquí viene lo importante\") para que el lector baje al siguiente.",
+   "autor": "Joseph Sugarman",
+   "obra": "The Adweek Copywriting Handbook (2006)",
+   "plantilla": "¿Cada bloque termina con un motivo para seguir leyendo?",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "\"Pensamos que era solo una gotera. Hasta que subimos al ático.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "gancho",
+    "curiosidad",
+    "bucle abierto"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "gancho",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-deten-el-pulgar-en-el-primer-segundo",
+   "tipo": "regla",
+   "titulo": "Detén el pulgar en el primer segundo",
+   "texto": "En Meta compites con el scroll. Lo primero que se ve y se oye debe ser una cara, un movimiento, una contradicción o una pregunta que corte el piloto automático.",
+   "autor": "Gighopp",
+   "obra": "Práctica en Meta Ads",
+   "plantilla": "¿Qué ve y oye el cliente en el primer segundo?",
+   "ejemplos": [
+    {
+     "nicho": "Reel",
+     "texto": "Abrir con el balde lleno bajo la gotera y la voz: \"Esto es lo que pagas por esperar.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "gancho",
+    "thumb-stop",
+    "reel"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "gancho",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-los-primeros-125-caracteres-hacen-el-trabajo",
+   "tipo": "regla",
+   "titulo": "Los primeros 125 caracteres hacen el trabajo",
+   "texto": "En Meta el texto se corta en \"Ver más\". Lo que quede arriba del corte debe tener el gancho y la promesa completos.",
+   "autor": "Gighopp",
+   "obra": "Práctica en Meta Ads",
+   "plantilla": "¿Las primeras dos líneas funcionan solas antes del \"Ver más\"?",
+   "ejemplos": [
+    {
+     "nicho": "Cualquier nicho",
+     "texto": "Línea 1: \"¿Compras garrafones cada semana?\" Línea 2: \"Hay una forma más barata de tener agua limpia en casa.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "gancho",
+    "meta",
+    "primer texto"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "gancho",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-abre-con-el-problema-que-siente-no-con-tu-empresa",
+   "tipo": "regla",
+   "titulo": "Abre con el problema que siente, no con tu empresa",
+   "texto": "Nadie se detiene por tu nombre. Se detiene por su problema. Tu marca aparece después, como la solución.",
+   "autor": "Drayton Bird",
+   "obra": "Commonsense Direct Marketing (1982)",
+   "plantilla": "¿La primera línea habla del cliente o de mi empresa?",
+   "ejemplos": [
+    {
+     "nicho": "Aire acondicionado",
+     "texto": "No: \"Somos ABC Cooling, 15 años de experiencia\". Sí: \"Tu aire prende y no enfría. Esto es lo que suele ser.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "gancho",
+    "problema"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "gancho",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-cuenta-una-historia-desde-la-primera-linea",
+   "tipo": "regla",
+   "titulo": "Cuenta una historia desde la primera línea",
+   "texto": "Las historias se leen solas. Empezar en medio de una escena (\"La llamada llegó a las 2 de la mañana\") retiene más que cualquier promesa.",
+   "autor": "Gary Halbert",
+   "obra": "The Boron Letters (1984)",
+   "plantilla": "¿El gancho abre una escena con alguien concreto?",
+   "ejemplos": [
+    {
+     "nicho": "Seguros",
+     "texto": "\"María tenía 34 años cuando su esposo no volvió del trabajo.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "gancho",
+    "historia"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "gancho",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-dale-una-razon-por-cada-afirmacion",
+   "tipo": "regla",
+   "titulo": "Dale una razón por cada afirmación",
+   "texto": "La publicidad es vender por escrito. Un vendedor explica por qué; el anuncio también: cada promesa necesita su \"porque\".",
+   "autor": "John E. Kennedy",
+   "obra": "Reason Why Advertising (1904)",
+   "plantilla": "¿Cada promesa importante tiene su \"porque\"?",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "\"Duramos más porque usamos teja de 50 años y clavamos 6 clavos por teja, no 4.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "cuerpo",
+    "reason why"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "cuerpo",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-vende-el-beneficio-demuestra-con-la-caracteristica",
+   "tipo": "regla",
+   "titulo": "Vende el beneficio, demuestra con la característica",
+   "texto": "La característica es lo que el producto tiene; el beneficio es lo que cambia en la vida del cliente. Lidera con el beneficio y usa la característica como prueba.",
+   "autor": "Drayton Bird",
+   "obra": "Commonsense Direct Marketing (1982)",
+   "plantilla": "¿Cada característica está traducida a un beneficio?",
+   "ejemplos": [
+    {
+     "nicho": "Ventanas",
+     "texto": "\"Doble panel (característica) = la sala sigue fresca aunque afuera haya 38 °C (beneficio).\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "cuerpo",
+    "beneficios"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "cuerpo",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-una-sola-promesa-unica",
+   "tipo": "regla",
+   "titulo": "Una sola promesa única",
+   "texto": "Cada anuncio debe hacer una propuesta: compra esto y obtendrás este beneficio específico, que la competencia no ofrece y que mueve a millones.",
+   "autor": "Rosser Reeves",
+   "obra": "Reality in Advertising (1961)",
+   "plantilla": "¿Cuál es LA promesa? ¿Cabe en una frase?",
+   "ejemplos": [
+    {
+     "nicho": "Postoperatorio",
+     "texto": "\"La única estética en Katy que manda los masajes a tu casa durante la primera semana.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "cuerpo",
+    "USP",
+    "propuesta única"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "cuerpo",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-intensifica-haz-que-lo-vea",
+   "tipo": "regla",
+   "titulo": "Intensifica: haz que lo vea",
+   "texto": "No digas que algo es bueno: haz que el lector lo vea, lo sienta y lo viva. Describe la escena antes y después con detalle sensorial.",
+   "autor": "Eugene Schwartz",
+   "obra": "Breakthrough Advertising (1966)",
+   "plantilla": "¿El lector puede imaginar la escena concreta?",
+   "ejemplos": [
+    {
+     "nicho": "Restaurantes",
+     "texto": "No \"comida deliciosa\": \"la arepa crujiendo cuando la abres y el queso estirándose\"."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "cuerpo",
+    "intensificación"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "cuerpo",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-haz-que-se-identifique",
+   "tipo": "regla",
+   "titulo": "Haz que se identifique",
+   "texto": "El cliente compra lo que confirma quién es o quién quiere ser. Muestra el tipo de persona que usa el producto.",
+   "autor": "Eugene Schwartz",
+   "obra": "Breakthrough Advertising (1966)",
+   "plantilla": "¿El lector puede decir \"esa persona soy yo\"?",
+   "ejemplos": [
+    {
+     "nicho": "Salón",
+     "texto": "\"Para la mujer que cuida a todos y por fin se toma dos horas para ella.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "cuerpo",
+    "identificación"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "cuerpo",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-escala-las-afirmaciones-poco-a-poco",
+   "tipo": "regla",
+   "titulo": "Escala las afirmaciones poco a poco",
+   "texto": "Empieza por algo que el lector ya cree y sube paso a paso hacia lo que quieres que crea. Saltar directo a la gran promesa genera rechazo.",
+   "autor": "Eugene Schwartz",
+   "obra": "Breakthrough Advertising (1966)",
+   "plantilla": "¿Empiezo por algo que el lector ya acepta?",
+   "ejemplos": [
+    {
+     "nicho": "Filtros de agua",
+     "texto": "1) Ya sabes que la tetera tiene costra. 2) Eso es sarro. 3) El sarro pasa por tus tuberías. 4) Un filtro lo detiene."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "cuerpo",
+    "gradualización"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "cuerpo",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-habla-de-tu-nunca-de-nosotros",
+   "tipo": "regla",
+   "titulo": "Habla de \"tú\", nunca de \"nosotros\"",
+   "texto": "Cuenta cuántas veces dices \"tú\" frente a \"nosotros\". El cliente solo lee lo que habla de él.",
+   "autor": "Dan Kennedy",
+   "obra": "The Ultimate Sales Letter (1990)",
+   "plantilla": "¿Hay más \"tú\" que \"nosotros\"?",
+   "ejemplos": [
+    {
+     "nicho": "Cualquier nicho",
+     "texto": "No: \"Nosotros instalamos con los mejores materiales\". Sí: \"Tu techo queda listo en un día y tú no mueves nada.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "cuerpo",
+    "enfoque en el cliente"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "cuerpo",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-el-cliente-es-el-heroe-tu-eres-el-guia",
+   "tipo": "regla",
+   "titulo": "El cliente es el héroe, tú eres el guía",
+   "texto": "Tu marca no es la protagonista. El cliente es el héroe con un problema; tú eres el guía con un plan y la experiencia para ayudarlo.",
+   "autor": "Donald Miller",
+   "obra": "Building a StoryBrand (2017)",
+   "plantilla": "¿El protagonista del anuncio es el cliente?",
+   "ejemplos": [
+    {
+     "nicho": "Marketing",
+     "texto": "\"Rosa quería llenar su agenda. Le dimos un plan de 3 pasos.\" (Rosa es la heroína)."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "cuerpo",
+    "storybrand"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "cuerpo",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-dale-un-plan-simple",
+   "tipo": "regla",
+   "titulo": "Dale un plan simple",
+   "texto": "La gente no compra si no sabe qué pasa después. Explica el proceso en tres pasos claros.",
+   "autor": "Donald Miller",
+   "obra": "Building a StoryBrand (2017)",
+   "plantilla": "¿El cliente sabe exactamente qué pasa después del formulario?",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "1. Llenas el formulario. 2. Revisamos tu techo gratis. 3. Te damos el precio exacto, sin compromiso."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "cuerpo",
+    "plan"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "cuerpo",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-muestra-lo-que-pierde-si-no-actua",
+   "tipo": "regla",
+   "titulo": "Muestra lo que pierde si no actúa",
+   "texto": "Las personas sienten más dolor por perder que alegría por ganar. Muestra el costo de no hacer nada.",
+   "autor": [
+    "Daniel Kahneman",
+    "aversión a la pérdida (Pensar rápido, pensar despacio, 2011)"
+   ],
+   "obra": "¿Está claro qué pierde el cliente si no hace nada?",
+   "plantilla": "Techos",
+   "ejemplos": [
+    {
+     "nicho": "\"Cada mes con esa gotera es humedad que se mete en la madera y sube el precio del arreglo.\"",
+     "texto": "aversión a la pérdida"
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "cuerpo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "cuerpo",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-escribe-como-hablas",
+   "tipo": "regla",
+   "titulo": "Escribe como hablas",
+   "texto": "El buen copy suena a una persona hablándole a otra. Léelo en voz alta: si suena a folleto, reescríbelo.",
+   "autor": "Gary Halbert",
+   "obra": "The Boron Letters (1984)",
+   "plantilla": "¿Suena natural leído en voz alta?",
+   "ejemplos": [
+    {
+     "nicho": "Cualquier nicho",
+     "texto": "No: \"Ofrecemos soluciones integrales de climatización\". Sí: \"Te arreglamos el aire hoy mismo.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "cuerpo",
+    "tono conversacional"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "cuerpo",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-una-idea-por-frase-frases-cortas",
+   "tipo": "regla",
+   "titulo": "Una idea por frase, frases cortas",
+   "texto": "Frases cortas, palabras simples, párrafos de una o dos líneas. El lector de celular lee en diagonal.",
+   "autor": "Joseph Sugarman",
+   "obra": "The Adweek Copywriting Handbook (2006)",
+   "plantilla": "¿Hay frases de más de 20 palabras o párrafos de más de 2 líneas?",
+   "ejemplos": [
+    {
+     "nicho": "Cualquier nicho",
+     "texto": "Corta \"Nuestro equipo de expertos con años de experiencia está listo para ayudarte con…\" en dos frases."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "cuerpo",
+    "legibilidad"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "cuerpo",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-lo-largo-vende-si-es-interesante",
+   "tipo": "regla",
+   "titulo": "Lo largo vende si es interesante",
+   "texto": "El texto largo no es el problema; el texto aburrido sí. Si cada línea aporta, el lector interesado leerá todo.",
+   "autor": "David Ogilvy",
+   "obra": "Confesiones de un publicitario (1963) / Ogilvy on Advertising (1983)",
+   "plantilla": "¿Cada línea aporta algo nuevo o hay relleno?",
+   "ejemplos": [
+    {
+     "nicho": "Seguros",
+     "texto": "Un IUL necesita explicación: un texto largo bien escrito convierte mejor que uno corto vago."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "cuerpo",
+    "longitud"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "cuerpo",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-usa-el-gatillo-de-pertenencia",
+   "tipo": "regla",
+   "titulo": "Usa el gatillo de pertenencia",
+   "texto": "Las personas compran para pertenecer a un grupo que admiran. Muestra al cliente rodeado de su gente o parte de una comunidad.",
+   "autor": "Joseph Sugarman",
+   "obra": "The Adweek Copywriting Handbook (2006)",
+   "plantilla": "¿El anuncio muestra a qué grupo pertenecerá?",
+   "ejemplos": [
+    {
+     "nicho": "Autos",
+     "texto": "\"Más de 300 familias latinas en Houston ya compraron su carro en subasta con nosotros.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "cuerpo",
+    "pertenencia"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "cuerpo",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-se-honesto-la-verdad-bien-contada-convence",
+   "tipo": "regla",
+   "titulo": "Sé honesto: la verdad bien contada convence",
+   "texto": "La publicidad más fuerte dice la verdad de forma fascinante. Admitir un límite hace creíble todo lo demás.",
+   "autor": "Bill Bernbach",
+   "obra": "principios de DDB (años 60)",
+   "plantilla": "¿Hay algo honesto que haga creíble el resto?",
+   "ejemplos": [
+    {
+     "nicho": "Restaurantes",
+     "texto": "\"No somos rápidos: cada arepa se hace cuando la pides.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "cuerpo",
+    "honestidad"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "cuerpo",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-respeta-la-inteligencia-del-cliente",
+   "tipo": "regla",
+   "titulo": "Respeta la inteligencia del cliente",
+   "texto": "El consumidor no es tonto. Nada de exageraciones vacías ni signos de exclamación: datos, detalles y respeto.",
+   "autor": "David Ogilvy",
+   "obra": "Confesiones de un publicitario (1963) / Ogilvy on Advertising (1983)",
+   "plantilla": "¿Hay exageraciones o signos de exclamación de relleno?",
+   "ejemplos": [
+    {
+     "nicho": "Cualquier nicho",
+     "texto": "Quita \"¡¡¡INCREÍBLE OFERTA!!!\" y pon \"40 % menos este mes, porque es temporada baja\"."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "cuerpo",
+    "respeto"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "cuerpo",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-la-ecuacion-del-valor",
+   "tipo": "regla",
+   "titulo": "La ecuación del valor",
+   "texto": "El valor percibido sube con el resultado soñado y la probabilidad de lograrlo, y baja con el tiempo de espera y el esfuerzo. Mejora la oferta moviendo esas cuatro palancas.",
+   "autor": "Alex Hormozi",
+   "obra": "$100M Offers (2021)",
+   "plantilla": "¿La oferta muestra resultado, certeza, rapidez y poco esfuerzo?",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "Resultado: techo nuevo. Certeza: garantía de 25 años. Rapidez: 1 día. Esfuerzo: nosotros tramitamos el seguro."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "oferta",
+    "oferta",
+    "valor"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "oferta",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-haz-una-oferta-que-de-pena-rechazar",
+   "tipo": "regla",
+   "titulo": "Haz una oferta que dé pena rechazar",
+   "texto": "Apila beneficios, bonos y garantías hasta que decir que no parezca tonto. La oferta vende más que el texto.",
+   "autor": "Alex Hormozi",
+   "obra": "$100M Offers (2021)",
+   "plantilla": "¿La oferta es tan buena que rechazarla parece un error?",
+   "ejemplos": [
+    {
+     "nicho": "Spa",
+     "texto": "Paquete de 6 masajes postoperatorios + faja de regalo + valoración gratis + cita a domicilio la primera semana."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "oferta",
+    "oferta irresistible"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "oferta",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-quita-el-riesgo",
+   "tipo": "regla",
+   "titulo": "Quita el riesgo",
+   "texto": "El cliente teme equivocarse. Una garantía fuerte (o una prueba gratis) traslada el riesgo a ti y destraba la decisión.",
+   "autor": "Alex Hormozi",
+   "obra": "$100M Offers (2021)",
+   "plantilla": "¿Qué garantía o prueba quita el miedo a equivocarse?",
+   "ejemplos": [
+    {
+     "nicho": "Marketing",
+     "texto": "\"Si en 30 días no tienes citas, el siguiente mes no lo pagas.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "oferta",
+    "garantía",
+    "inversión del riesgo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "oferta",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-explica-por-que-la-oferta-existe",
+   "tipo": "regla",
+   "titulo": "Explica por qué la oferta existe",
+   "texto": "Un descuento sin razón parece trampa. Di por qué la haces: temporada baja, inauguración, cupos libres.",
+   "autor": "Claude Hopkins",
+   "obra": "Publicidad científica (1923)",
+   "plantilla": "¿Dije por qué existe el descuento o lo gratis?",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "\"Damos la inspección gratis en invierno porque tenemos cuadrillas libres.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "oferta",
+    "reason why",
+    "oferta"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "oferta",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-pon-un-limite-real",
+   "tipo": "regla",
+   "titulo": "Pon un límite real",
+   "texto": "Sin fecha ni cupos, la gente lo deja para después. Una urgencia real (cupos, temporada, precio que sube) mueve a actuar; una falsa destruye la confianza.",
+   "autor": "Dan Kennedy",
+   "obra": "The Ultimate Sales Letter (1990)",
+   "plantilla": "¿Hay una razón real para actuar ahora?",
+   "ejemplos": [
+    {
+     "nicho": "Aire acondicionado",
+     "texto": "\"Solo 15 revisiones a este precio antes de mayo, cuando empieza la temporada alta.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "oferta",
+    "urgencia",
+    "escasez"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "oferta",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-compara-el-precio-con-algo-cotidiano",
+   "tipo": "regla",
+   "titulo": "Compara el precio con algo cotidiano",
+   "texto": "El precio solo parece caro sin referencia. Compáralo con un gasto diario o con el costo de no resolver el problema.",
+   "autor": "Drayton Bird",
+   "obra": "Commonsense Direct Marketing (1982)",
+   "plantilla": "¿El precio tiene una referencia que lo haga pequeño?",
+   "ejemplos": [
+    {
+     "nicho": "Filtros de agua",
+     "texto": "\"Menos de lo que gastas en garrafones al mes.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "oferta",
+    "anclaje de precio"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "oferta",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-lo-escaso-se-desea-mas",
+   "tipo": "regla",
+   "titulo": "Lo escaso se desea más",
+   "texto": "Lo que es limitado o puede perderse parece más valioso. Usa cupos, ediciones o fechas, siempre reales.",
+   "autor": "Robert Cialdini",
+   "obra": "Influencia (1984)",
+   "plantilla": "¿Hay algo limitado de verdad?",
+   "ejemplos": [
+    {
+     "nicho": "Eventos",
+     "texto": "\"Solo tomamos 4 bodas por mes para cuidar cada detalle.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "oferta",
+    "escasez"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "oferta",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-da-algo-primero",
+   "tipo": "regla",
+   "titulo": "Da algo primero",
+   "texto": "Quien recibe algo de valor siente ganas de devolver el favor. Una guía, una revisión o un consejo gratis abren la puerta.",
+   "autor": "Robert Cialdini",
+   "obra": "Influencia (1984)",
+   "plantilla": "¿Ofrezco algo de valor antes de pedir?",
+   "ejemplos": [
+    {
+     "nicho": "Impuestos",
+     "texto": "\"Descarga gratis la lista de 12 deducciones que casi nadie usa.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "oferta",
+    "reciprocidad"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "oferta",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-muestra-no-digas",
+   "tipo": "regla",
+   "titulo": "Muestra, no digas",
+   "texto": "Una demostración vale más que mil adjetivos. Si puedes mostrar el antes y después, la prueba en vivo o el resultado, hazlo.",
+   "autor": "David Ogilvy",
+   "obra": "Confesiones de un publicitario (1963) / Ogilvy on Advertising (1983)",
+   "plantilla": "¿Hay una demostración visual o concreta?",
+   "ejemplos": [
+    {
+     "nicho": "Filtros de agua",
+     "texto": "El vaso de agua de la llave junto al vaso filtrado, con la prueba de cloro cambiando de color."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "prueba",
+    "demostración"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "prueba",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-los-testimonios-con-detalle-venden",
+   "tipo": "regla",
+   "titulo": "Los testimonios con detalle venden",
+   "texto": "Un testimonio genérico (\"excelente servicio\") no convence. Uno con nombre, lugar, problema y resultado sí.",
+   "autor": "John Caples",
+   "obra": "Métodos publicitarios probados (1932)",
+   "plantilla": "¿El testimonio tiene nombre, lugar, problema y resultado?",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "\"Carlos, de Cypress: tenía goteras hace 2 años; desde el cambio no ha caído ni una gota.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "prueba",
+    "testimonios"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "prueba",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-la-gente-sigue-a-la-gente",
+   "tipo": "regla",
+   "titulo": "La gente sigue a la gente",
+   "texto": "Cuando no está seguro, el cliente mira lo que hacen otros como él. Números de clientes, reseñas y fotos reales reducen la duda.",
+   "autor": "Robert Cialdini",
+   "obra": "Influencia (1984)",
+   "plantilla": "¿Hay prueba social de gente parecida al cliente?",
+   "ejemplos": [
+    {
+     "nicho": "Salón",
+     "texto": "\"Más de 1.200 clientas en Katy, 4,9 estrellas en Google.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "prueba",
+    "prueba social"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "prueba",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-la-autoridad-tranquiliza",
+   "tipo": "regla",
+   "titulo": "La autoridad tranquiliza",
+   "texto": "Certificaciones, años de experiencia, premios o aparecer en medios hacen que el cliente confíe sin conocerte.",
+   "autor": "Robert Cialdini",
+   "obra": "Influencia (1984)",
+   "plantilla": "¿Hay una señal de autoridad creíble?",
+   "ejemplos": [
+    {
+     "nicho": "Spa",
+     "texto": "\"Especialistas certificadas en drenaje linfático postoperatorio.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "prueba",
+    "autoridad"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "prueba",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-prueba-mide-y-quedate-con-el-ganador",
+   "tipo": "regla",
+   "titulo": "Prueba, mide y quédate con el ganador",
+   "texto": "Nunca adivines qué funciona: prueba varias versiones y deja que los números decidan. Cambia una sola cosa por prueba.",
+   "autor": "Claude Hopkins",
+   "obra": "Publicidad científica (1923)",
+   "plantilla": "¿Tengo al menos 3 variantes para probar?",
+   "ejemplos": [
+    {
+     "nicho": "Cualquier nicho",
+     "texto": "Mismo anuncio con 3 titulares distintos; a la semana, apaga los dos que perdieron."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "prueba",
+    "pruebas A/B"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "prueba",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-responde-la-objecion-antes-de-que-la-diga",
+   "tipo": "regla",
+   "titulo": "Responde la objeción antes de que la diga",
+   "texto": "Haz una lista de las razones por las que el cliente diría que no y respóndelas dentro del anuncio.",
+   "autor": "Joseph Sugarman",
+   "obra": "The Adweek Copywriting Handbook (2006)",
+   "plantilla": "¿Respondí la objeción principal (precio, confianza, tiempo)?",
+   "ejemplos": [
+    {
+     "nicho": "Postoperatorio",
+     "texto": "\"¿Te da miedo que duela? Usamos presión suave los primeros días; tú nos dices si paramos.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "objeción",
+    "objeciones"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "objeción",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-admite-el-defecto-antes-que-nadie",
+   "tipo": "regla",
+   "titulo": "Admite el defecto antes que nadie",
+   "texto": "Si el producto tiene un punto débil evidente, dilo primero y conviértelo en ventaja.",
+   "autor": "Joseph Sugarman",
+   "obra": "The Adweek Copywriting Handbook (2006)",
+   "plantilla": "¿Hay un \"sí, pero\" que convierta un defecto en virtud?",
+   "ejemplos": [
+    {
+     "nicho": "Restaurantes",
+     "texto": "\"Sí, hay que esperar 20 minutos. Porque aquí nada viene congelado.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "objeción",
+    "defecto",
+    "honestidad"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "objeción",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-pide-un-si-pequeno-primero",
+   "tipo": "regla",
+   "titulo": "Pide un sí pequeño primero",
+   "texto": "Quien dice sí a algo pequeño tiende a decir sí a algo mayor. Pide primero un paso fácil: una pregunta, una prueba, un formulario corto.",
+   "autor": "Robert Cialdini",
+   "obra": "Influencia (1984)",
+   "plantilla": "¿El primer paso es pequeño y fácil?",
+   "ejemplos": [
+    {
+     "nicho": "Seguros",
+     "texto": "\"Responde 4 preguntas y te decimos cuánto costaría proteger a tu familia.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "objeción",
+    "compromiso"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "objeción",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-di-exactamente-que-hacer",
+   "tipo": "regla",
+   "titulo": "Di exactamente qué hacer",
+   "texto": "Termina con una sola instrucción clara. Si el lector tiene que pensar qué hacer, no hace nada.",
+   "autor": "Dan Kennedy",
+   "obra": "The Ultimate Sales Letter (1990)",
+   "plantilla": "¿Hay una sola acción y es clara?",
+   "ejemplos": [
+    {
+     "nicho": "Cualquier nicho",
+     "texto": "\"Toca el botón y llena el formulario de abajo. Te llamamos hoy.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "cta",
+    "cta"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "cta",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-haz-que-el-siguiente-paso-parezca-facil",
+   "tipo": "regla",
+   "titulo": "Haz que el siguiente paso parezca fácil",
+   "texto": "Quita fricción: cuánto tarda, qué pasa después, que no hay compromiso. Lo fácil se hace.",
+   "autor": "Drayton Bird",
+   "obra": "Commonsense Direct Marketing (1982)",
+   "plantilla": "¿Dije cuánto tarda y que no hay compromiso?",
+   "ejemplos": [
+    {
+     "nicho": "Techos",
+     "texto": "\"Toma 30 segundos. Sin compromiso: solo te damos el precio.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "cta",
+    "fricción"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "cta",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-repite-la-oferta-en-el-cierre",
+   "tipo": "regla",
+   "titulo": "Repite la oferta en el cierre",
+   "texto": "Justo antes del botón, recuerda qué recibe y por qué ahora. El que bajó hasta el final quiere el resumen.",
+   "autor": "Gary Halbert",
+   "obra": "The Boron Letters (1984)",
+   "plantilla": "¿El cierre repite oferta y razón para actuar hoy?",
+   "ejemplos": [
+    {
+     "nicho": "Spa",
+     "texto": "\"Valoración gratis + faja de regalo, solo esta semana. Llena el formulario de abajo.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "cta",
+    "cierre"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "cta",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-el-cta-de-gighopp-es-el-formulario",
+   "tipo": "regla",
+   "titulo": "El CTA de Gighopp es el formulario",
+   "texto": "En anuncios de clientes, el llamado es siempre a llenar el formulario de abajo, nunca a llamar por teléfono.",
+   "autor": "Gighopp",
+   "obra": "Práctica en Meta Ads",
+   "plantilla": "¿El CTA lleva al formulario y no al teléfono?",
+   "ejemplos": [
+    {
+     "nicho": "Cualquier nicho",
+     "texto": "\"Llena el formulario de abajo y un asesor te escribe hoy.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "cta",
+    "cta",
+    "formulario"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "cta",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-corta-todo-lo-que-no-vende",
+   "tipo": "regla",
+   "titulo": "Corta todo lo que no vende",
+   "texto": "Escribe largo, edita corto. Cada palabra que no ayuda a vender estorba.",
+   "autor": "Drayton Bird",
+   "obra": "Commonsense Direct Marketing (1982)",
+   "plantilla": "¿Puedo quitar una frase sin que el anuncio pierda fuerza?",
+   "ejemplos": [
+    {
+     "nicho": "Cualquier nicho",
+     "texto": "Quita \"En nuestra empresa nos preocupamos por ti\": no dice nada."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "edición",
+    "edición"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "edición",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-mata-los-cliches",
+   "tipo": "regla",
+   "titulo": "Mata los clichés",
+   "texto": "Frases como \"calidad garantizada\", \"los mejores precios\" o \"no esperes más\" son invisibles: el lector las salta. Cámbialas por un hecho concreto.",
+   "autor": "David Ogilvy",
+   "obra": "Confesiones de un publicitario (1963) / Ogilvy on Advertising (1983)",
+   "plantilla": "¿Hay algún cliché que pueda cambiar por un dato?",
+   "ejemplos": [
+    {
+     "nicho": "Cualquier nicho",
+     "texto": "No: \"calidad garantizada\". Sí: \"garantía de 10 años por escrito\"."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "edición",
+    "clichés"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "edición",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-escribe-para-un-nino-de-12-anos",
+   "tipo": "regla",
+   "titulo": "Escribe para un niño de 12 años",
+   "texto": "Lenguaje simple no es lenguaje tonto. Palabras cortas y conocidas se entienden en el celular mientras se camina.",
+   "autor": "Gary Halbert",
+   "obra": "The Boron Letters (1984)",
+   "plantilla": "¿Hay palabras técnicas que un cliente no usaría?",
+   "ejemplos": [
+    {
+     "nicho": "Aire acondicionado",
+     "texto": "No: \"optimización de eficiencia SEER\". Sí: \"gasta menos luz y enfría más rápido\"."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "edición",
+    "legibilidad"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "edición",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-leelo-en-voz-alta",
+   "tipo": "regla",
+   "titulo": "Léelo en voz alta",
+   "texto": "Donde tropiezas al leer, el cliente abandona. Leer en voz alta revela frases largas, rimas torpes y ritmo roto.",
+   "autor": "Gary Halbert",
+   "obra": "The Boron Letters (1984)",
+   "plantilla": "¿Lo leí en voz alta sin tropezar?",
+   "ejemplos": [
+    {
+     "nicho": "Reel",
+     "texto": "Si la voz en off se traba en una frase, esa frase hay que reescribirla."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "edición",
+    "voz alta"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "edición",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "regla-cumple-las-reglas-de-la-plataforma",
+   "tipo": "regla",
+   "titulo": "Cumple las reglas de la plataforma",
+   "texto": "Meta castiga anuncios que señalan atributos personales (\"¿Tienes sobrepeso?\") o prometen resultados de salud. Habla de la situación, no de la persona.",
+   "autor": "Gighopp",
+   "obra": "Práctica en Meta Ads",
+   "plantilla": "¿Evité señalar atributos personales y promesas de salud?",
+   "ejemplos": [
+    {
+     "nicho": "Postoperatorio",
+     "texto": "No: \"¿Te quedó fibrosis?\". Sí: \"Después de una cirugía, el cuerpo necesita ayuda para drenar.\""
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "edición",
+    "políticas meta"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "fase": "edición",
+   "origen": "semilla",
+   "agregado": "2026-12-13"
   }
  ]
 }
