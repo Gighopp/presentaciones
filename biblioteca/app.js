@@ -40,9 +40,9 @@
 
   // Nichos: palabra → ángulos emocionales, etiquetas y temas a buscar
   const NICHOS = [
-    { k: ['techo', 'techos', 'roof', 'roofing', 'tejas', 'teja', 'gotera', 'goteras', 'impermeabilizacion', 'techero', 'shingles'], n: 'Techos',
-      ang: [['Protección', 'Lo único entre tu familia y la tormenta.'], ['Prevención', 'Lo que no ves hoy lo pagas mañana.'], ['Hogar', 'Dormir tranquilo cuando llueve.'], ['Urgencia', 'La temporada de huracanes no espera.']],
-      tags: ['techo', 'casa', 'lluvia', 'tormenta', 'agua', 'gotera', 'prevención', 'protección', 'huracán', 'humedad', 'cimientos', 'hogar', 'familia'], cat: ['Protección', 'Prevención', 'Hogar y familia'] },
+    { k: ['techo', 'techos', 'roof', 'roofing', 'tejas', 'teja', 'gotera', 'goteras', 'impermeabilizacion', 'techero', 'shingles', 'granizo', 'aseguranza', 'roofer'], n: 'Techos', p: 2, contexto: 'Clientes de techos en Katy/Houston (RJ Brothers Contractors and Roof; Level Up Roofing & Construction): reemplazo de techos, ayuda con el reclamo al seguro, inspección gratis, financiamiento, instalación en un día, garantía. Público latino y anglo. En Texas el techero NO puede pagar, exentar ni absorber el deducible, ni actuar como ajustador público: nunca prometas "no pagas nada" ni "nosotros negociamos tu reclamo como ajustador".',
+      ang: [['Te ayudamos con el seguro', 'Te acompañamos con tu aseguranza, paso a paso y en español.'], ['Tus vecinos ya cambiaron el techo', '¿Y el tuyo? Inspección gratis para saberlo.'], ['Te lo negaron una vez', 'Una negación no siempre es la última palabra.'], ['Un día y ni un clavo', 'Techo nuevo en un día, todo limpio.'], ['Sin depósito ni presión', 'Primero la inspección, después decides.'], ['Protección', 'Lo único entre tu familia y la tormenta.'], ['Prevención', 'El daño de granizo no se ve desde abajo.']],
+      tags: ['techo', 'casa', 'lluvia', 'tormenta', 'agua', 'gotera', 'prevención', 'protección', 'huracán', 'humedad', 'hogar', 'familia', 'seguro', 'granizo', 'deducible', 'vecinos', 'techos'], cat: ['Protección', 'Prevención', 'Hogar y familia'] },
     { k: ['ventana', 'ventanas', 'windows', 'puertas', 'impacto'], n: 'Ventanas',
       ang: [['Ahorro', 'La factura de luz baja cada mes.'], ['Silencio', 'La casa por fin en calma.'], ['Seguridad', 'Resisten lo que venga.'], ['Belleza', 'La casa se ve nueva desde la calle.']],
       tags: ['ventanas', 'casa', 'ahorro', 'tormenta', 'protección', 'hogar', 'remodelación', 'huracán'], cat: ['Hogar y familia', 'Protección', 'Dinero y valor'] },
