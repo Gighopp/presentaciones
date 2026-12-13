@@ -15583,6 +15583,526 @@
    "fase": "edición",
    "origen": "semilla",
    "agregado": "2026-12-13"
+  },
+  {
+   "id": "gancho-precio-contra-precio",
+   "tipo": "gancho",
+   "titulo": "Precio contra precio",
+   "texto": "Contraste de dos cifras: el cerebro hace la resta solo.",
+   "plantilla": "[Producto] en [lugar caro]: $X. El mismo, en [tu solución]: $Y.",
+   "ejemplos": [
+    {
+     "nicho": "Autos en subasta",
+     "texto": "Esta Tacoma en el dealer: $31,000. La misma, en subasta: $19,400."
+    },
+    {
+     "nicho": "Filtros de agua",
+     "texto": "Garrafones en un año: $780. Este filtro: menos de la mitad."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "contraste",
+    "precio",
+    "número",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "gancho-lo-que-el-enemigo-no-te-dice",
+   "tipo": "gancho",
+   "titulo": "Lo que el [enemigo] no te dice",
+   "texto": "Enemigo común + secreto: curiosidad con villano.",
+   "plantilla": "Lo que el [dealer / contratista / vendedor] no quiere que sepas sobre ___.",
+   "ejemplos": [
+    {
+     "nicho": "Autos en subasta",
+     "texto": "Lo que el dealer no te dice: ese carro lo compró en la misma subasta que tú puedes usar."
+    },
+    {
+     "nicho": "Techos",
+     "texto": "Lo que el techero no te dice cuando te da precio por teléfono."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "enemigo",
+    "secreto",
+    "curiosidad",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "gancho-deja-de-error",
+   "tipo": "gancho",
+   "titulo": "Deja de [error]",
+   "texto": "Orden directa + calificador: se detiene quien se reconoce.",
+   "plantilla": "Si [situación], deja de [error común] ya.",
+   "ejemplos": [
+    {
+     "nicho": "Autos en subasta",
+     "texto": "Si no tienes crédito, deja de pedirle carro al dealer."
+    },
+    {
+     "nicho": "Aire acondicionado",
+     "texto": "Si tu aire hace este ruido, apágalo ya."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "orden",
+    "calificador",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "gancho-asi-se-ve-cifra",
+   "tipo": "gancho",
+   "titulo": "Así se ve [cifra]",
+   "texto": "Promesa visual concreta: obliga a mirar.",
+   "plantilla": "Así se ve un [producto] de $X.",
+   "ejemplos": [
+    {
+     "nicho": "Autos en subasta",
+     "texto": "Así se ve un carro de $8,000 comprado en subasta."
+    },
+    {
+     "nicho": "Salón",
+     "texto": "Así se ve una keratina de 4 meses en el mes 4."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "visual",
+    "número",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "gancho-contradiccion",
+   "tipo": "gancho",
+   "titulo": "Contradicción",
+   "texto": "Rompe lo que el público cree: tensión inmediata.",
+   "plantilla": "[Creencia común]. Falso.",
+   "ejemplos": [
+    {
+     "nicho": "Autos en subasta",
+     "texto": "\"Los carros de subasta son chatarra.\" Mira este."
+    },
+    {
+     "nicho": "Seguros",
+     "texto": "\"El seguro de vida es para viejos.\" Falso."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "contradicción",
+    "mito",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "gancho-el-error-de-cifra",
+   "tipo": "gancho",
+   "titulo": "El error de [cifra]",
+   "texto": "Pérdida concreta + identificación.",
+   "plantilla": "Este error le costó $X a [persona como tú].",
+   "ejemplos": [
+    {
+     "nicho": "Autos en subasta",
+     "texto": "Este error le costó $3,200 a un señor en Houston: no leyó el título."
+    },
+    {
+     "nicho": "Techos",
+     "texto": "Esta gotera de $0 terminó costando $11,000."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "pérdida",
+    "número",
+    "historia",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "gancho-pregunta-de-si-obvio",
+   "tipo": "gancho",
+   "titulo": "Pregunta de sí obvio",
+   "texto": "La respuesta interna es \"sí\": empieza el acuerdo.",
+   "plantilla": "¿[Deseo obvio] sin [dolor obvio]?",
+   "ejemplos": [
+    {
+     "nicho": "Autos en subasta",
+     "texto": "¿Carro de subasta sin licencia de dealer y en español?"
+    },
+    {
+     "nicho": "Spa",
+     "texto": "¿Recuperarte de tu cirugía sin salir de tu casa la primera semana?"
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "pregunta",
+    "deseo",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "gancho-en-medio-de-la-escena",
+   "tipo": "gancho",
+   "titulo": "En medio de la escena",
+   "texto": "Empieza en plena acción: el cerebro necesita el final.",
+   "plantilla": "[Acción en curso con un detalle], y entonces ___.",
+   "ejemplos": [
+    {
+     "nicho": "Autos en subasta",
+     "texto": "Faltaban 40 segundos para que cerrara la subasta y la Silverado seguía en $14,000."
+    },
+    {
+     "nicho": "Techos",
+     "texto": "Eran las 3 de la mañana y el balde ya estaba lleno."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "historia",
+    "in medias res",
+    "tensión",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "gancho-pov",
+   "tipo": "gancho",
+   "titulo": "POV",
+   "texto": "Formato nativo de TikTok/Reels: el espectador se pone en la escena.",
+   "plantilla": "POV: [situación exacta que vive el cliente].",
+   "ejemplos": [
+    {
+     "nicho": "Autos en subasta",
+     "texto": "POV: el dealer te dice que tu interés es del 24 %."
+    },
+    {
+     "nicho": "Filtros de agua",
+     "texto": "POV: subes el quinto garrafón de la semana."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "pov",
+    "reel",
+    "identificación",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "gancho-hice-x-para-que-tu-no",
+   "tipo": "gancho",
+   "titulo": "Hice X para que tú no",
+   "texto": "Esfuerzo ajeno = atajo para el espectador.",
+   "plantilla": "Revisé [cantidad] [cosas] para que tú no tengas que hacerlo.",
+   "ejemplos": [
+    {
+     "nicho": "Autos en subasta",
+     "texto": "Revisé 200 carros en Copart esta semana. Estos 3 valen la pena."
+    },
+    {
+     "nicho": "Salón",
+     "texto": "Probé 6 keratinas. Esta es la única que no te deja el pelo tieso."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "esfuerzo",
+    "lista",
+    "curaduría",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "gancho-senales",
+   "tipo": "gancho",
+   "titulo": "Señales",
+   "texto": "Lista + bucle abierto en la última.",
+   "plantilla": "[Número] señales de que [problema] (la [número] casi nadie la ve).",
+   "ejemplos": [
+    {
+     "nicho": "Autos en subasta",
+     "texto": "3 señales de que un carro de subasta estuvo inundado (la última no sale en las fotos)."
+    },
+    {
+     "nicho": "Techos",
+     "texto": "4 señales de que tu techo no aguanta otro huracán."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "lista",
+    "señales",
+    "bucle abierto",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "gancho-no-compres-hasta",
+   "tipo": "gancho",
+   "titulo": "No compres hasta",
+   "texto": "Advertencia antes de la decisión: urgencia sin vender.",
+   "plantilla": "No [acción de compra] hasta ver esto.",
+   "ejemplos": [
+    {
+     "nicho": "Autos en subasta",
+     "texto": "No firmes con un dealer hasta ver lo que cuesta ese carro en subasta."
+    },
+    {
+     "nicho": "Techos",
+     "texto": "No firmes con un techero hasta ver esto."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "advertencia",
+    "decisión",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "gancho-le-pregunte-a",
+   "tipo": "gancho",
+   "titulo": "Le pregunté a",
+   "texto": "Autoridad + curiosidad.",
+   "plantilla": "Le pregunté a [experto] qué [pregunta que todos tienen].",
+   "ejemplos": [
+    {
+     "nicho": "Autos en subasta",
+     "texto": "Le pregunté a un broker cuánto se ahorra de verdad comprando en subasta."
+    },
+    {
+     "nicho": "Impuestos",
+     "texto": "Le pregunté a un contador qué deducción casi nadie usa."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autoridad",
+    "entrevista",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "gancho-antes-y-ahora",
+   "tipo": "gancho",
+   "titulo": "Antes y ahora",
+   "texto": "Transformación visible + promesa de explicar.",
+   "plantilla": "Antes [situación dolorosa]. Ahora [resultado]. Esto cambió.",
+   "ejemplos": [
+    {
+     "nicho": "Autos en subasta",
+     "texto": "Antes pagaba $640 al mes por un carro del dealer. Ahora no debo nada."
+    },
+    {
+     "nicho": "Salón",
+     "texto": "Antes me recogía el pelo todos los días. Ahora ni lo peino."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "transformación",
+    "antes después",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "gancho-nadie-habla-de",
+   "tipo": "gancho",
+   "titulo": "Nadie habla de",
+   "texto": "Revela lo invisible: autoridad por conocimiento.",
+   "plantilla": "Nadie habla de [costo o detalle oculto] cuando [compras / haces X].",
+   "ejemplos": [
+    {
+     "nicho": "Autos en subasta",
+     "texto": "Nadie habla de las tarifas de almacenaje cuando compras en subasta."
+    },
+    {
+     "nicho": "Aire acondicionado",
+     "texto": "Nadie habla de lo que gasta un aire de 15 años."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "oculto",
+    "curiosidad",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "origen": "semilla",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "gancho-reto-al-espectador",
+   "tipo": "gancho",
+   "titulo": "Reto al espectador",
+   "texto": "Participación: el espectador se queda para saber si acertó.",
+   "plantilla": "Adivina cuánto pagamos por este [producto].",
+   "ejemplos": [
+    {
+     "nicho": "Autos en subasta",
+     "texto": "Adivina cuánto pagamos por este Camry 2021 en subasta."
+    },
+    {
+     "nicho": "Restaurantes",
+     "texto": "Adivina cuántas arepas sale de esta masa."
+    }
+   ],
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "reto",
+    "participación",
+    "número",
+    "gancho",
+    "hook"
+   ],
+   "usos": [
+    "reel",
+    "anuncio"
+   ],
+   "origen": "semilla",
+   "agregado": "2026-12-13"
   }
  ]
 }
