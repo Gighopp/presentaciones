@@ -11497,6 +11497,2163 @@
    "origen": "semilla"
   },
   {
+   "id": "voz-subasta-frase-real-fee-for-this-fee-for-that-these-people-",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "fee for this, fee for that, these people know how to extract every penny",
+   "autor": "Cliente real",
+   "obra": "Trustpilot · Copart (EE. UU.)",
+   "url": "https://www.trustpilot.com/review/copart.com",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "tarifas",
+    "cargos ocultos",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-copart-lost-the-vehicle-s-title-and-i-d",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "Copart lost the vehicle’s title, and I didn’t even find out about it until TWO MONTHS later.",
+   "autor": "Cliente real",
+   "obra": "Trustpilot · Copart (EE. UU.)",
+   "url": "https://www.trustpilot.com/review/copart.com",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "título",
+    "papeles",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-it-had-been-in-a-severe-accident-and-th",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "It had been in a severe accident and then patched up.",
+   "autor": "Cliente real",
+   "obra": "Trustpilot · Copart (EE. UU.)",
+   "url": "https://www.trustpilot.com/review/copart.com",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "daño oculto",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-i-paid-21-000-for-a-vehicle-and-i-have-",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "I paid $21,000 for a vehicle, and I have not been able to legally drive it this entire time",
+   "autor": "Cliente real",
+   "obra": "Trustpilot · Copart (EE. UU.)",
+   "url": "https://www.trustpilot.com/review/copart.com",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "título",
+    "no puedo manejar",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-each-time-a-representative-told-me-the-",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "Each time, a representative told me the vehicle would arrive \"tomorrow.\"",
+   "autor": "Cliente real",
+   "obra": "Trustpilot · Copart (EE. UU.)",
+   "url": "https://www.trustpilot.com/review/copart.com",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "retrasos",
+    "promesas",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-think-twice-before-buying-a-vehicle-thr",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "Think twice before buying a vehicle through Copart.",
+   "autor": "Cliente real",
+   "obra": "Trustpilot · Copart (EE. UU.)",
+   "url": "https://www.trustpilot.com/review/copart.com",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "desconfianza",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-me-viene-sin-llaves-hecho-que-no-dicen-",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "me viene sin llaves, hecho que no dicen en el anuncio del vehículo",
+   "autor": "Cliente real",
+   "obra": "Trustpilot · Copart (español)",
+   "url": "https://es.trustpilot.com/review/copart.com?page=2",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "sorpresas",
+    "llaves",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-me-vendieron-un-coche-que-resulta-que-n",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "Me vendieron un coche que resulta que no se puede cambiar de nombre.",
+   "autor": "Cliente real",
+   "obra": "Trustpilot · Copart (español)",
+   "url": "https://es.trustpilot.com/review/copart.com?page=2",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "título",
+    "papeles",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-desmantelan-los-autos-despues-de-la-fot",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "Desmantelan los autos después de la foto de venta.",
+   "autor": "Cliente real",
+   "obra": "Trustpilot · Copart (español)",
+   "url": "https://es.trustpilot.com/review/copart.com?page=2",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "fotos engañosas",
+    "piezas",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-al-llegar-el-vehiculo-al-taller-le-falt",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "Al llegar el vehículo al taller le falta el parachoques trasero.",
+   "autor": "Cliente real",
+   "obra": "Trustpilot · Copart (español)",
+   "url": "https://es.trustpilot.com/review/copart.com?page=2",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "sorpresas",
+    "daño",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-these-major-problems-were-not-disclosed",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "These major problems were not disclosed at all in the auction listing.",
+   "autor": "Cliente real",
+   "obra": "BBB · quejas de AutoBidMaster",
+   "url": "https://prod.bbb.org/us/or/portland/profile/auto-auction/autobidmaster-llc-1296-22511580/complaints",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "daño oculto",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-days-later-they-placed-storage-and-late",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "Days later they placed storage and late fees.",
+   "autor": "Cliente real",
+   "obra": "BBB · quejas de AutoBidMaster",
+   "url": "https://prod.bbb.org/us/or/portland/profile/auto-auction/autobidmaster-llc-1296-22511580/complaints",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "tarifas",
+    "almacenaje",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-now-they-won-t-give-me-the-title-statin",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "now they won’t give me the title, stating the title is non transferable",
+   "autor": "Cliente real",
+   "obra": "BBB · quejas de AutoBidMaster",
+   "url": "https://prod.bbb.org/us/or/portland/profile/auto-auction/autobidmaster-llc-1296-22511580/complaints",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "título",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-i-am-now-being-unfairly-charged-for-som",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "I am now being unfairly charged for something that is not my fault.",
+   "autor": "Cliente real",
+   "obra": "BBB · quejas de AutoBidMaster",
+   "url": "https://prod.bbb.org/us/or/portland/profile/auto-auction/autobidmaster-llc-1296-22511580/complaints",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "cargos",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-i-was-a-little-nervous-about-using-a-br",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "I was a little nervous about using a broker but these people have been great.",
+   "autor": "Cliente real",
+   "obra": "Reseñas de SalvageReseller (español/inglés)",
+   "url": "https://www.salvagereseller.com/es/reviews",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "nervios",
+    "confianza en broker",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-first-time-buyer-at-auctions-not-experi",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "First-time buyer at auctions, not experienced and unsure of how to proceed or expect.",
+   "autor": "Cliente real",
+   "obra": "Reseñas de SalvageReseller (español/inglés)",
+   "url": "https://www.salvagereseller.com/es/reviews",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "primera vez",
+    "inexperiencia",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-ante-no-tener-experiencia-en-la-compra-",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "Ante no tener experiencia en la compra de carro…",
+   "autor": "Cliente real",
+   "obra": "Reseñas de SalvageReseller (español/inglés)",
+   "url": "https://www.salvagereseller.com/es/reviews",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "primera vez",
+    "inexperiencia",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-todos-han-sido-exactamente-tal-y-como-s",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "Todos han sido exactamente tal y como se describen en la página. Es lo mejor de lo mejor.",
+   "autor": "Cliente real",
+   "obra": "Reseñas de SalvageReseller (español/inglés)",
+   "url": "https://www.salvagereseller.com/es/reviews",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "confianza",
+    "transparencia",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-fast-and-easy-i-have-bought-six-cars-an",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "Fast and easy! I have bought six cars, and I have never had any issues.",
+   "autor": "Cliente real",
+   "obra": "Reseñas de SalvageReseller (español/inglés)",
+   "url": "https://www.salvagereseller.com/es/reviews",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "facilidad",
+    "recompra",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-shady-listing-unlisted-water-damage",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "shady listing, unlisted water damage",
+   "autor": "Cliente real",
+   "obra": "Foro Grassroots Motorsports · ¿vale la pena Copart?",
+   "url": "https://grassrootsmotorsports.com/forum/off-topic-discussion/teach-me-about-copart-auctions-worthwhile-or-for-suckers/145488/page1",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "daño por agua",
+    "inundado",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-a-fuse-being-replaced-and-driving-away-",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "a fuse being replaced and driving away a \"totalled\" car",
+   "autor": "Cliente real",
+   "obra": "Foro Grassroots Motorsports · ¿vale la pena Copart?",
+   "url": "https://grassrootsmotorsports.com/forum/off-topic-discussion/teach-me-about-copart-auctions-worthwhile-or-for-suckers/145488/page1",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "ganga",
+    "totalizado",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-understand-the-fees-see-inspect-the-car",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "Understand the FEES. See/Inspect the cars before bidding.",
+   "autor": "Cliente real",
+   "obra": "Foro Grassroots Motorsports · ¿vale la pena Copart?",
+   "url": "https://grassrootsmotorsports.com/forum/off-topic-discussion/teach-me-about-copart-auctions-worthwhile-or-for-suckers/145488/page1",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "tarifas",
+    "inspección",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-most-insurance-companies-will-only-offe",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "Most insurance companies will only offer you liability insurance for that kind of titled vehicle.",
+   "autor": "Cliente real",
+   "obra": "Foro Bob Is The Oil Guy · Texas rebuilt title",
+   "url": "https://bobistheoilguy.com/forums/threads/texas-rebuilt-title.362823/",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "seguro",
+    "título salvage",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-frase-real-texas-does-separate-flood-titles-which-",
+   "tipo": "voz",
+   "clase": "frase_real",
+   "nicho": "Autos en subasta",
+   "texto": "Texas does separate flood titles which I wouldn’t touch with a ten-foot pole.",
+   "autor": "Cliente real",
+   "obra": "Foro Bob Is The Oil Guy · Texas rebuilt title",
+   "url": "https://bobistheoilguy.com/forums/threads/texas-rebuilt-title.362823/",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "inundado",
+    "flood title",
+    "frase real"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "en",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-dolor-los-cargos-que-nadie-te-dijo-tarifa-del-comp",
+   "tipo": "voz",
+   "clase": "dolor",
+   "nicho": "Autos en subasta",
+   "texto": "Los cargos que nadie te dijo: tarifa del comprador, de internet, de almacenaje por día, de transporte. El precio de la puja no es lo que terminas pagando.",
+   "autor": "Investigación Gighopp",
+   "obra": "Trustpilot · Copart (EE. UU.)",
+   "url": "https://www.trustpilot.com/review/copart.com",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "tarifas",
+    "precio final",
+    "dolor"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Aparece en casi todas las quejas de Copart y AutoBidMaster.",
+   "peso": "muy alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-dolor-pagar-el-carro-y-no-poder-manejarlo-el-titul",
+   "tipo": "voz",
+   "clase": "dolor",
+   "nicho": "Autos en subasta",
+   "texto": "Pagar el carro y no poder manejarlo: el título se pierde, se retrasa semanas o resulta que no se puede pasar a tu nombre.",
+   "autor": "Investigación Gighopp",
+   "obra": "BBB · quejas de AutoBidMaster",
+   "url": "https://prod.bbb.org/us/or/portland/profile/auto-auction/autobidmaster-llc-1296-22511580/complaints",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "título",
+    "papeles",
+    "dolor"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Queja recurrente en BBB y Trustpilot.",
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-dolor-las-fotos-no-muestran-todo-danos-escondidos-",
+   "tipo": "voz",
+   "clase": "dolor",
+   "nicho": "Autos en subasta",
+   "texto": "Las fotos no muestran todo: daños escondidos, piezas que desaparecen después de la foto, carros que llegan sin llaves o sin arrancar.",
+   "autor": "Investigación Gighopp",
+   "obra": "Trustpilot · Copart (español)",
+   "url": "https://es.trustpilot.com/review/copart.com?page=2",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "fotos engañosas",
+    "daño oculto",
+    "dolor"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-dolor-nadie-te-contesta-promesas-de-manana-llega-r",
+   "tipo": "voz",
+   "clase": "dolor",
+   "nicho": "Autos en subasta",
+   "texto": "Nadie te contesta: promesas de \"mañana llega\", representantes que dan información falsa para colgar el teléfono.",
+   "autor": "Investigación Gighopp",
+   "obra": "Trustpilot · Copart (EE. UU.)",
+   "url": "https://www.trustpilot.com/review/copart.com",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "servicio",
+    "comunicación",
+    "dolor"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "medio",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-dolor-comprar-en-el-dealer-con-mal-credito-o-sin-p",
+   "tipo": "voz",
+   "clase": "dolor",
+   "nicho": "Autos en subasta",
+   "texto": "Comprar en el dealer con mal crédito o sin papeles: intereses de 20 % o más, extras financiados y plazos de 72–84 meses. Un carro de $12,000 puede costar $8,700 solo en intereses.",
+   "autor": "Investigación Gighopp",
+   "obra": "Univision Dallas · comprar auto sin papeles o con mal crédito",
+   "url": "https://www.univision.com/local/dallas-kuvn/comprar-auto-sin-papeles-mal-credito-estados-unidos-fotos",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "dealer",
+    "intereses",
+    "crédito",
+    "buy here pay here",
+    "dolor"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Dolor del público latino que empuja a buscar la subasta.",
+   "peso": "muy alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-dolor-los-trucos-del-dealer-firmar-el-carro-y-que-",
+   "tipo": "voz",
+   "clase": "dolor",
+   "nicho": "Autos en subasta",
+   "texto": "Los trucos del dealer: firmar el carro y que después te llamen a firmar peores términos (entrega \"yo-yo\"), corta-corriente o GPS en el carro, embargo exprés.",
+   "autor": "Investigación Gighopp",
+   "obra": "Univision Dallas · comprar auto sin papeles o con mal crédito",
+   "url": "https://www.univision.com/local/dallas-kuvn/comprar-auto-sin-papeles-mal-credito-estados-unidos-fotos",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "dealer",
+    "trampas",
+    "dolor"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-dolor-pagar-en-dos-dias-por-transferencia-si-no-pa",
+   "tipo": "voz",
+   "clase": "dolor",
+   "nicho": "Autos en subasta",
+   "texto": "Pagar en dos días por transferencia: si no pagas a tiempo, te cobran recargos o pierdes el carro.",
+   "autor": "Investigación Gighopp",
+   "obra": "Foro Grassroots Motorsports · ¿vale la pena Copart?",
+   "url": "https://grassrootsmotorsports.com/forum/off-topic-discussion/teach-me-about-copart-auctions-worthwhile-or-for-suckers/145488/page1",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "pago",
+    "plazos",
+    "dolor"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "medio",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-dolor-el-seguro-solo-te-da-cobertura-basica-liabil",
+   "tipo": "voz",
+   "clase": "dolor",
+   "nicho": "Autos en subasta",
+   "texto": "El seguro solo te da cobertura básica (liability) y el banco no te financia un carro con título salvage.",
+   "autor": "Investigación Gighopp",
+   "obra": "Foro Bob Is The Oil Guy · Texas rebuilt title",
+   "url": "https://bobistheoilguy.com/forums/threads/texas-rebuilt-title.362823/",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "seguro",
+    "financiamiento",
+    "título salvage",
+    "dolor"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "medio",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-miedo-comprar-un-carro-inundado-sin-saberlo-en-tex",
+   "tipo": "voz",
+   "clase": "miedo",
+   "nicho": "Autos en subasta",
+   "texto": "Comprar un carro inundado sin saberlo. En Texas y Houston, después de cada huracán, es el miedo número uno.",
+   "autor": "Investigación Gighopp",
+   "obra": "Departamento de Seguros de Texas · autos inundados",
+   "url": "https://tdi.texas.gov/tips/buyer-beware-flooded-vehicles.html",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "inundado",
+    "huracán",
+    "flood",
+    "miedo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Señales: olor a humedad o a desinfectante fuerte, óxido, lodo bajo las alfombras.",
+   "peso": "muy alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-miedo-que-me-estafen-no-conozco-a-nadie-que-haya-c",
+   "tipo": "voz",
+   "clase": "miedo",
+   "nicho": "Autos en subasta",
+   "texto": "Que me estafen: no conozco a nadie que haya comprado en subasta y todo lo que leo son historias de horror.",
+   "autor": "Investigación Gighopp",
+   "obra": "Trustpilot · Copart (EE. UU.)",
+   "url": "https://www.trustpilot.com/review/copart.com",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "estafa",
+    "confianza",
+    "miedo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "muy alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-miedo-es-mi-primera-vez-y-no-se-ni-como-empezar-no",
+   "tipo": "voz",
+   "clase": "miedo",
+   "nicho": "Autos en subasta",
+   "texto": "Es mi primera vez y no sé ni cómo empezar: no sé pujar, no sé qué significan los títulos, no sé cuánto voy a pagar al final.",
+   "autor": "Investigación Gighopp",
+   "obra": "Reseñas de SalvageReseller (español/inglés)",
+   "url": "https://www.salvagereseller.com/es/reviews",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "primera vez",
+    "inexperiencia",
+    "miedo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-miedo-que-el-carro-tenga-un-dano-de-motor-o-de-est",
+   "tipo": "voz",
+   "clase": "miedo",
+   "nicho": "Autos en subasta",
+   "texto": "Que el carro tenga un daño de motor o de estructura que no se ve en las fotos y que el \"carro barato\" me salga carísimo.",
+   "autor": "Investigación Gighopp",
+   "obra": "Foro Grassroots Motorsports · ¿vale la pena Copart?",
+   "url": "https://grassrootsmotorsports.com/forum/off-topic-discussion/teach-me-about-copart-auctions-worthwhile-or-for-suckers/145488/page1",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "daño oculto",
+    "mecánica",
+    "miedo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-miedo-quedarme-con-un-carro-que-no-puedo-registrar",
+   "tipo": "voz",
+   "clase": "miedo",
+   "nicho": "Autos en subasta",
+   "texto": "Quedarme con un carro que no puedo registrar, asegurar ni vender después.",
+   "autor": "Investigación Gighopp",
+   "obra": "Foro Bob Is The Oil Guy · Texas rebuilt title",
+   "url": "https://bobistheoilguy.com/forums/threads/texas-rebuilt-title.362823/",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "título",
+    "reventa",
+    "miedo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-objecion-eso-de-la-subasta-es-solo-para-dealers-no",
+   "tipo": "voz",
+   "clase": "objecion",
+   "nicho": "Autos en subasta",
+   "texto": "\"Eso de la subasta es solo para dealers.\" (No: con un broker no necesitas licencia de dealer.)",
+   "autor": "Investigación Gighopp",
+   "obra": "Telemundo 51 · comprar carro en subasta",
+   "url": "https://www.telemundo51.com/noticias/local/comprar-tu-carro-en-una-subasta-puede-ser-mas-facil-de-lo-que-imaginas/2779791/",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "licencia de dealer",
+    "broker",
+    "objeción"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-objecion-los-carros-de-subasta-son-chatarra-o-choc",
+   "tipo": "voz",
+   "clase": "objecion",
+   "nicho": "Autos en subasta",
+   "texto": "\"Los carros de subasta son chatarra o chocados.\" (Hay carros con título limpio, devueltos de renta, de flotas o financieramente totalizados con daños menores.)",
+   "autor": "Investigación Gighopp",
+   "obra": "Foro Grassroots Motorsports · ¿vale la pena Copart?",
+   "url": "https://grassrootsmotorsports.com/forum/off-topic-discussion/teach-me-about-copart-auctions-worthwhile-or-for-suckers/145488/page1",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "título limpio",
+    "chatarra",
+    "objeción"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-objecion-con-todas-las-tarifas-no-se-ahorra-nada",
+   "tipo": "voz",
+   "clase": "objecion",
+   "nicho": "Autos en subasta",
+   "texto": "\"Con todas las tarifas no se ahorra nada.\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Foro Grassroots Motorsports · ¿vale la pena Copart?",
+   "url": "https://grassrootsmotorsports.com/forum/off-topic-discussion/teach-me-about-copart-auctions-worthwhile-or-for-suckers/145488/page1",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "tarifas",
+    "ahorro",
+    "objeción"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Respuesta: mostrar el precio final todo incluido antes de pujar.",
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-objecion-si-no-lo-veo-en-persona-no-lo-compro",
+   "tipo": "voz",
+   "clase": "objecion",
+   "nicho": "Autos en subasta",
+   "texto": "\"Si no lo veo en persona no lo compro.\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Foro Grassroots Motorsports · ¿vale la pena Copart?",
+   "url": "https://grassrootsmotorsports.com/forum/off-topic-discussion/teach-me-about-copart-auctions-worthwhile-or-for-suckers/145488/page1",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "inspección",
+    "confianza",
+    "objeción"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Respuesta: inspección, reporte de historial (VIN) y video del carro antes de pujar.",
+   "peso": "medio",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-objecion-no-hablo-bien-ingles-y-me-da-pena-pregunt",
+   "tipo": "voz",
+   "clase": "objecion",
+   "nicho": "Autos en subasta",
+   "texto": "\"No hablo bien inglés y me da pena preguntar.\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Reseñas de SalvageReseller (español/inglés)",
+   "url": "https://www.salvagereseller.com/es/reviews",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "idioma",
+    "español",
+    "atención",
+    "objeción"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Las reseñas en español agradecen que les \"despejaran todas las dudas\".",
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-deseo-tener-el-carro-que-quiero-pagando-mucho-meno",
+   "tipo": "voz",
+   "clase": "deseo",
+   "nicho": "Autos en subasta",
+   "texto": "Tener el carro que quiero pagando mucho menos que en el dealer, sin que me exprima con intereses.",
+   "autor": "Investigación Gighopp",
+   "obra": "Univision Dallas · comprar auto sin papeles o con mal crédito",
+   "url": "https://www.univision.com/local/dallas-kuvn/comprar-auto-sin-papeles-mal-credito-estados-unidos-fotos",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "ahorro",
+    "dealer",
+    "deseo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "muy alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-deseo-que-alguien-de-confianza-que-hable-mi-idioma",
+   "tipo": "voz",
+   "clase": "deseo",
+   "nicho": "Autos en subasta",
+   "texto": "Que alguien de confianza, que hable mi idioma, me guíe paso a paso y me diga la verdad del carro antes de pujar.",
+   "autor": "Investigación Gighopp",
+   "obra": "Reseñas de SalvageReseller (español/inglés)",
+   "url": "https://www.salvagereseller.com/es/reviews",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "guía",
+    "español",
+    "confianza",
+    "deseo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "muy alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-deseo-saber-el-precio-final-todo-incluido-antes-de",
+   "tipo": "voz",
+   "clase": "deseo",
+   "nicho": "Autos en subasta",
+   "texto": "Saber el precio final, todo incluido, antes de comprometerme.",
+   "autor": "Investigación Gighopp",
+   "obra": "Trustpilot · Copart (EE. UU.)",
+   "url": "https://www.trustpilot.com/review/copart.com",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "transparencia",
+    "precio final",
+    "deseo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-deseo-que-el-carro-llegue-tal-cual-como-en-las-fot",
+   "tipo": "voz",
+   "clase": "deseo",
+   "nicho": "Autos en subasta",
+   "texto": "Que el carro llegue tal cual como en las fotos, con sus papeles en regla y a mi nombre.",
+   "autor": "Investigación Gighopp",
+   "obra": "Reseñas de SalvageReseller (español/inglés)",
+   "url": "https://www.salvagereseller.com/es/reviews",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "título",
+    "transparencia",
+    "deseo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-deseo-la-ganga-el-carro-totalizado-que-solo-necesi",
+   "tipo": "voz",
+   "clase": "deseo",
+   "nicho": "Autos en subasta",
+   "texto": "La ganga: el carro \"totalizado\" que solo necesitaba un fusible o un parachoques.",
+   "autor": "Investigación Gighopp",
+   "obra": "Foro Grassroots Motorsports · ¿vale la pena Copart?",
+   "url": "https://grassrootsmotorsports.com/forum/off-topic-discussion/teach-me-about-copart-auctions-worthwhile-or-for-suckers/145488/page1",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "ganga",
+    "reparación",
+    "deseo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "medio",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-deseo-comprar-varios-carros-con-la-misma-gente-por",
+   "tipo": "voz",
+   "clase": "deseo",
+   "nicho": "Autos en subasta",
+   "texto": "Comprar varios carros con la misma gente porque ya confío en ellos.",
+   "autor": "Investigación Gighopp",
+   "obra": "Reseñas de SalvageReseller (español/inglés)",
+   "url": "https://www.salvagereseller.com/es/reviews",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "recompra",
+    "lealtad",
+    "deseo"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "medio",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-odian-que-la-subasta-o-el-broker-no-se-haga-respon",
+   "tipo": "voz",
+   "clase": "odian",
+   "nicho": "Autos en subasta",
+   "texto": "Que la subasta o el broker \"no se haga responsable\" cuando el carro llega dañado o distinto a las fotos.",
+   "autor": "Investigación Gighopp",
+   "obra": "Trustpilot · Copart (EE. UU.)",
+   "url": "https://www.trustpilot.com/review/copart.com",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "responsabilidad",
+    "lo que odian"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-odian-las-amenazas-de-cobranza-y-los-cargos-que-no",
+   "tipo": "voz",
+   "clase": "odian",
+   "nicho": "Autos en subasta",
+   "texto": "Las amenazas de cobranza y los cargos que no aceptaron.",
+   "autor": "Investigación Gighopp",
+   "obra": "BBB · quejas de AutoBidMaster",
+   "url": "https://prod.bbb.org/us/or/portland/profile/auto-auction/autobidmaster-llc-1296-22511580/complaints",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "cobranza",
+    "cargos",
+    "lo que odian"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "medio",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-odian-los-dealers-que-venden-facil-a-quien-no-tien",
+   "tipo": "voz",
+   "clase": "odian",
+   "nicho": "Autos en subasta",
+   "texto": "Los dealers que venden \"fácil\" a quien no tiene crédito y luego lo ahorcan con intereses y embargos.",
+   "autor": "Investigación Gighopp",
+   "obra": "Univision Dallas · comprar auto sin papeles o con mal crédito",
+   "url": "https://www.univision.com/local/dallas-kuvn/comprar-auto-sin-papeles-mal-credito-estados-unidos-fotos",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "dealer",
+    "buy here pay here",
+    "lo que odian"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "peso": "alto",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-palabra-fees-las-tarifas-los-cargos-escondidos",
+   "tipo": "voz",
+   "clase": "palabra",
+   "nicho": "Autos en subasta",
+   "texto": "\"fees\" / \"las tarifas\" / \"los cargos escondidos\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "vocabulario",
+    "cómo lo dicen"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-palabra-titulo-limpio-vs-titulo-salvage-rebuilt-fl",
+   "tipo": "voz",
+   "clase": "palabra",
+   "nicho": "Autos en subasta",
+   "texto": "\"título limpio\" vs. \"título salvage\" / \"rebuilt\" / \"flood\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "vocabulario",
+    "cómo lo dicen"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-palabra-me-lo-pintaron-bonito-en-las-fotos",
+   "tipo": "voz",
+   "clase": "palabra",
+   "nicho": "Autos en subasta",
+   "texto": "\"me lo pintaron bonito en las fotos\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "vocabulario",
+    "cómo lo dicen"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-palabra-el-carro-llego-sin-llaves-no-prende",
+   "tipo": "voz",
+   "clase": "palabra",
+   "nicho": "Autos en subasta",
+   "texto": "\"el carro llegó sin llaves\" / \"no prende\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "vocabulario",
+    "cómo lo dicen"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-palabra-pujar-ganar-la-subasta-el-broker",
+   "tipo": "voz",
+   "clase": "palabra",
+   "nicho": "Autos en subasta",
+   "texto": "\"pujar\" / \"ganar la subasta\" / \"el broker\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "vocabulario",
+    "cómo lo dicen"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-palabra-me-quieren-cobrar-el-almacenaje",
+   "tipo": "voz",
+   "clase": "palabra",
+   "nicho": "Autos en subasta",
+   "texto": "\"me quieren cobrar el almacenaje\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "vocabulario",
+    "cómo lo dicen"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-palabra-el-dealer-me-iba-a-cobrar-el-doble",
+   "tipo": "voz",
+   "clase": "palabra",
+   "nicho": "Autos en subasta",
+   "texto": "\"el dealer me iba a cobrar el doble\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "vocabulario",
+    "cómo lo dicen"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-palabra-sin-papeles-con-itin-sin-credito",
+   "tipo": "voz",
+   "clase": "palabra",
+   "nicho": "Autos en subasta",
+   "texto": "\"sin papeles\" / \"con ITIN\" / \"sin crédito\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "vocabulario",
+    "cómo lo dicen"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-angulo-precio-final-todo-incluido-antes-de-pujar-l",
+   "tipo": "voz",
+   "clase": "angulo",
+   "nicho": "Autos en subasta",
+   "texto": "Precio final todo incluido antes de pujar: \"Lo que ves es lo que pagas.\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "ángulo",
+    "ángulo para copy"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Desactiva el dolor número uno: las tarifas escondidas.",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-angulo-el-guia-latino-te-acompanamos-en-espanol-de",
+   "tipo": "voz",
+   "clase": "angulo",
+   "nicho": "Autos en subasta",
+   "texto": "El guía latino: \"Te acompañamos en español desde la búsqueda hasta que el carro está a tu nombre.\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "ángulo",
+    "ángulo para copy"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Ataca miedo a la estafa, inexperiencia e idioma.",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-angulo-revisamos-el-carro-antes-que-tu-historial-v",
+   "tipo": "voz",
+   "clase": "angulo",
+   "nicho": "Autos en subasta",
+   "texto": "Revisamos el carro antes que tú: historial VIN, señales de inundación y video real, no solo las fotos.",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "ángulo",
+    "ángulo para copy"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Ataca el miedo a daño oculto e inundado.",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-angulo-papeles-en-regla-o-no-compras-si-el-titulo-",
+   "tipo": "voz",
+   "clase": "angulo",
+   "nicho": "Autos en subasta",
+   "texto": "Papeles en regla o no compras: \"Si el título no se puede pasar a tu nombre, te lo decimos antes.\"",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "ángulo",
+    "ángulo para copy"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Ataca el dolor de pagar y no poder manejar.",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-angulo-escapa-de-los-intereses-del-dealer-compara-",
+   "tipo": "voz",
+   "clase": "angulo",
+   "nicho": "Autos en subasta",
+   "texto": "Escapa de los intereses del dealer: compara lo que pagarías en 72 meses vs. el precio de subasta.",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "ángulo",
+    "ángulo para copy"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Usa el dolor del buy here pay here.",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "voz-subasta-angulo-no-necesitas-licencia-de-dealer-nosotros-pu",
+   "tipo": "voz",
+   "clase": "angulo",
+   "nicho": "Autos en subasta",
+   "texto": "No necesitas licencia de dealer: nosotros pujamos por ti.",
+   "autor": "Investigación Gighopp",
+   "obra": "Investigación Gighopp (síntesis de las fuentes)",
+   "cat": [
+    "Persuasión"
+   ],
+   "tags": [
+    "autos en subasta",
+    "subasta",
+    "subastas",
+    "copart",
+    "iaai",
+    "carro",
+    "autos",
+    "voz del cliente",
+    "ángulo",
+    "ángulo para copy"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Responde la objeción más común.",
+   "idioma": "es",
+   "origen": "investigacion",
+   "agregado": "2026-12-13"
+  },
+  {
    "id": "regla-el-copy-no-crea-el-deseo-lo-canaliza",
    "tipo": "regla",
    "titulo": "El copy no crea el deseo: lo canaliza",
@@ -11972,23 +14129,21 @@
    "tipo": "regla",
    "titulo": "Las 4U: útil, urgente, único, ultra-específico",
    "texto": "Revisa cada titular: ¿sirve para algo?, ¿hay razón para actuar hoy?, ¿solo tú lo puedes decir?, ¿es concreto? Cuantas más U, mejor.",
-   "autor": [
-    "Michael Masterson",
-    "American Writers & Artists Institute"
-   ],
-   "obra": "¿Cuántas de las 4U cumple el titular?",
-   "plantilla": "Techos",
+   "autor": "Michael Masterson",
+   "obra": "American Writers & Artists Institute",
+   "plantilla": "¿Cuántas de las 4U cumple el titular?",
    "ejemplos": [
     {
-     "nicho": "\"Inspección de techo gratis en Katy: 20 cupos antes de la temporada de huracanes\" (4 de 4).",
-     "texto": "4U"
+     "nicho": "Techos",
+     "texto": "\"Inspección de techo gratis en Katy: 20 cupos antes de la temporada de huracanes\" (4 de 4)."
     }
    ],
    "cat": [
     "Persuasión"
    ],
    "tags": [
-    "titular"
+    "titular",
+    "4U"
    ],
    "usos": [
     "anuncio",
@@ -12500,23 +14655,21 @@
    "tipo": "regla",
    "titulo": "Muestra lo que pierde si no actúa",
    "texto": "Las personas sienten más dolor por perder que alegría por ganar. Muestra el costo de no hacer nada.",
-   "autor": [
-    "Daniel Kahneman",
-    "aversión a la pérdida (Pensar rápido, pensar despacio, 2011)"
-   ],
-   "obra": "¿Está claro qué pierde el cliente si no hace nada?",
-   "plantilla": "Techos",
+   "autor": "Daniel Kahneman",
+   "obra": "aversión a la pérdida (Pensar rápido, pensar despacio, 2011)",
+   "plantilla": "¿Está claro qué pierde el cliente si no hace nada?",
    "ejemplos": [
     {
-     "nicho": "\"Cada mes con esa gotera es humedad que se mete en la madera y sube el precio del arreglo.\"",
-     "texto": "aversión a la pérdida"
+     "nicho": "Techos",
+     "texto": "\"Cada mes con esa gotera es humedad que se mete en la madera y sube el precio del arreglo.\""
     }
    ],
    "cat": [
     "Persuasión"
    ],
    "tags": [
-    "cuerpo"
+    "cuerpo",
+    "aversión a la pérdida"
    ],
    "usos": [
     "anuncio",

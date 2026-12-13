@@ -32,9 +32,9 @@
   // ---------- vocab ----------
   const TIPOS = [
     ['frase', 'Frases'], ['refran', 'Refranes'], ['figura', 'Figuras retóricas'],
-    ['regla', 'Reglas de los clásicos'], ['estructura', 'Estructuras de copy'], ['narrativa', 'Estructuras narrativas'], ['gancho', 'Ganchos']
+    ['regla', 'Reglas de los clásicos'], ['voz', 'Voz del cliente'], ['estructura', 'Estructuras de copy'], ['narrativa', 'Estructuras narrativas'], ['gancho', 'Ganchos']
   ];
-  const TIPO_LBL = { frase: 'Frase', refran: 'Refrán', figura: 'Figura retórica', estructura: 'Estructura de copy', narrativa: 'Estructura narrativa', gancho: 'Gancho', regla: 'Regla de los clásicos' };
+  const TIPO_LBL = { frase: 'Frase', refran: 'Refrán', figura: 'Figura retórica', estructura: 'Estructura de copy', narrativa: 'Estructura narrativa', gancho: 'Gancho', regla: 'Regla de los clásicos', voz: 'Voz del cliente' };
   const USOS = [['anuncio', 'Anuncio'], ['relato', 'Relato'], ['carta', 'Carta'], ['discurso', 'Discurso'], ['reel', 'Reel']];
   const STOP = new Set('de del la las el los un una unos unas para por sobre que y o en a al mi mis tu su con sin como quiero escribir escribe hacer algo me te se lo le es son frase frases'.split(' '));
 
@@ -70,6 +70,9 @@
     { k: ['restaurante', 'comida', 'arepa', 'arepas', 'tacos', 'carnitas', 'pizza', 'postre', 'brasa', 'parrilla', 'cafe', 'menu', 'antojo'], n: 'Restaurantes',
       ang: [['Placer', 'El antojo que ya no puedes resistir.'], ['Familia', 'La mesa donde todos se juntan.'], ['Nostalgia', 'El sabor de casa.'], ['Celebración', 'Cualquier día es buen motivo.']],
       tags: ['comida', 'restaurante', 'tentación', 'antojo', 'postre', 'familia', 'placer'], cat: ['Placer', 'Hogar y familia', 'Nostalgia', 'Humor e ironía'] },
+    { k: ['subasta', 'subastas', 'copart', 'iaai', 'salvage', 'salvamento', 'broker', 'pujar', 'puja'], n: 'Autos en subasta', p: 2, contexto: 'El cliente es un broker: ayuda a personas sin licencia de dealer a comprar en las grandes subastas de autos (Copart, IAAI), pujando por ellas con su licencia. Su público principal son latinos en EE. UU.',
+      ang: [['Precio final claro', 'Lo que ves es lo que pagas: sin tarifas escondidas.'], ['Broker de confianza', 'Pujamos con nuestra licencia por ti, en español.'], ['El carro tal cual', 'Historial, señales de inundación y video antes de pujar.'], ['Papeles en regla', 'Que el título pase a tu nombre, sin sorpresas.'], ['Adiós intereses del dealer', 'Paga el carro, no 72 meses de intereses.'], ['Primera vez sin miedo', 'Te guiamos paso a paso aunque nunca hayas pujado.']],
+      tags: ['subasta', 'copart', 'tarifas', 'título', 'inundado', 'dealer', 'intereses', 'confianza', 'primera vez', 'ahorro', 'broker', 'autos en subasta'], cat: ['Dinero y valor', 'Prevención', 'Verdad'] },
     { k: ['carro', 'carros', 'auto', 'autos', 'subasta', 'mecanico', 'taller', 'vehiculo', 'troca'], n: 'Autos',
       ang: [['Libertad', 'Ir a donde quieras.'], ['Logro', 'Las llaves que te ganaste.'], ['Confianza', 'Que no te dejen botado.']],
       tags: ['libertad', 'logro', 'éxito', 'decisión', 'confianza'], cat: ['Libertad', 'Éxito y esfuerzo', 'Dinero y valor'] },
@@ -211,17 +214,19 @@
   function card(e) {
     const isMine = e.origen === 'mia';
     const del = isMine ? el('button', { class: 'act', type: 'button', onclick: () => { if (!confirmDel(e)) return; mias = mias.filter(m => m.id !== e.id); saveMias(); render(); } }, 'Borrar') : null;
-    if (e.tipo === 'frase' || e.tipo === 'refran' || !e.tipo) {
+    if (e.tipo === 'frase' || e.tipo === 'refran' || e.tipo === 'voz' || !e.tipo) {
       let origShown = false;
       const orig = e.original ? el('p', { class: 'orig', hidden: true }, e.original) : null;
       return el('article', { class: 'card' },
-        el('div', { class: 'kind' }, el('span', { class: 'track-label' }, TIPO_LBL[e.tipo] || 'Frase', (e.cat || []).length ? ' · ' + e.cat.slice(0, 2).join(' · ') : ''), isMine ? el('span', { class: 'mine-badge' }, e.fuente === 'kindle' ? 'Kindle' : 'Tuya') : null),
+        el('div', { class: 'kind' }, el('span', { class: 'track-label' }, TIPO_LBL[e.tipo] || 'Frase', e.tipo === 'voz' ? ' · ' + (e.nicho || '') + ' · ' + ({frase_real:'Frase real',dolor:'Dolor',miedo:'Miedo',objecion:'Objeción',deseo:'Deseo',odian:'Lo que odian',palabra:'Cómo lo dicen',angulo:'Ángulo'}[e.clase] || '') : ((e.cat || []).length ? ' · ' + e.cat.slice(0, 2).join(' · ') : '')), isMine ? el('span', { class: 'mine-badge' }, e.fuente === 'kindle' ? 'Kindle' : 'Tuya') : null),
         el('p', { class: 'q' }, e.texto),
         orig,
         (e.autor || e.obra) ? el('p', { class: 'who' },
           e.autor ? el('button', { type: 'button', onclick: () => byAuthor(e.autor) }, e.autor) : null,
           e.obra ? el('span', {}, (e.autor ? ' · ' : '') + e.obra + (e.anio && !String(e.obra).includes(String(e.anio)) ? ' (' + fmtYear(e.anio) + ')' : '')) : (e.anio ? el('span', {}, ' (' + fmtYear(e.anio) + ')') : null)) : null,
         e.figura ? el('span', { class: 'fig' }, 'Figura: ' + e.figura) : null,
+        e.peso ? el('span', { class: 'fig' }, 'Frecuencia: ' + e.peso) : null,
+        e.url && /^https:\/\//.test(e.url) ? el('p', { class: 'who' }, el('a', { href: e.url, target: '_blank', rel: 'noopener' }, 'Ver fuente')) : null,
         e.nota ? el('p', { class: 'nota' }, e.nota) : null,
         tagChips(e),
         el('div', { class: 'acts' },
