@@ -21279,6 +21279,39 @@
    "idioma": "es",
    "origen": "investigacion",
    "agregado": "2026-12-13"
+  },
+  {
+   "id": "zyman-vender-mas-cosas",
+   "texto": "El marketing tenía una sola meta: vender más cosas, a más gente, más veces y por más dinero.",
+   "tipo": "frase",
+   "autor": "Sergio Zyman",
+   "obra": "El final del marketing que conocemos (The End of Marketing as We Know It)",
+   "anio": 1999,
+   "cat": [
+    "Ventas y negocios",
+    "Dinero y valor",
+    "Persuasión"
+   ],
+   "tags": [
+    "marketing",
+    "ventas",
+    "resultados",
+    "crecimiento",
+    "negocio",
+    "agencia",
+    "enumeración",
+    "Coca-Cola",
+    "publicidad"
+   ],
+   "usos": [
+    "anuncio",
+    "reel",
+    "discurso"
+   ],
+   "figura": "Enumeración en cuatro tiempos (más… más… más… más)",
+   "nota": "Zyman fue director de marketing de Coca-Cola. Frase ideal para la marca de Gighopp: el marketing se mide en ventas, no en likes. Original: \"to sell more stuff to more people more often for more money\". Plantilla: \"___ tiene una sola meta: ___, ___, ___ y ___.\"",
+   "origen": "luis",
+   "agregado": "2026-12-13"
   }
  ]
 }
