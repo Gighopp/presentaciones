@@ -21312,6 +21312,126 @@
    "nota": "Zyman fue director de marketing de Coca-Cola. Frase ideal para la marca de Gighopp: el marketing se mide en ventas, no en likes. Original: \"to sell more stuff to more people more often for more money\". Plantilla: \"___ tiene una sola meta: ___, ___, ___ y ___.\"",
    "origen": "luis",
    "agregado": "2026-12-13"
+  },
+  {
+   "id": "gancho-100hooks-insider",
+   "tipo": "gancho",
+   "titulo": "Fórmula de gancho · El que sabe por dentro (Insider)",
+   "texto": "Revela lo que el gremio esconde: el experto rompe filas y cuenta el secreto. Genera curiosidad y autoridad.",
+   "plantilla": "1. La mayoría de los [X] no te lo va a decir, pero…\n2. Esto es lo que tu [X] espera que nunca descubras sobre [dolor].\n3. Lo número uno que todo [X] trata de esconder cuando estás sufriendo [dolor].\n4. Si un [X] te dice [Y] mientras lidias con [dolor], vete de ahí.\n5. El secreto sucio que la industria de [X] esconde sobre [dolor 1] y [dolor 2].\n6. La mayoría de los [X] te cobra miles por [Y], pero esto es lo que de verdad cuesta resolver [dolor].\n7. Llevo 10 años como [X], y esto es lo que nadie más admite sobre [dolor].\n8. ¿Cuál es la mentira más grande que te dicen los [X] cuando preguntas por [dolor]?\n9. Por qué el 90 % de los [X] hace [Y] mal y te deja con [dolor].\n10. No contrates a un [X] hasta que le hagas esta pregunta sobre [dolor].\n11. Por esto tu [X] actual te tiene atrapado con [dolor 1] y [dolor 2].\n12. Lo que ningún [X] quiere admitir sobre resolver [dolor] en menos de [Y].\n13. La razón exacta por la que la mayoría de los [X] no resuelve [dolor].\n14. Antes de pagarle otro dólar a un [X] por [Y], tienes que escuchar esto.\n15. La verdad escondida sobre [dolor] que todo [X] finge que no existe.\n16. Lo que tu [X] hace a puerta cerrada cuando te quejas de [dolor].\n17. Cómo la mayoría de los [X] se aprovecha de la gente con [dolor 1] y [dolor 2].\n18. La verdadera razón por la que tu [X] todavía no ha resuelto [dolor].\n19. Lo único que todo [X] honesto quisiera que supieras sobre [Y].\n20. Por qué pagarle a un [X] por [Y] casi siempre te deja con [dolor].\n21. La razón impactante por la que los [X] nunca te dicen la verdad sobre [dolor].\n22. ¿Qué pasa cuando un [X] resuelve [dolor 1] sin causarte [dolor 2]?\n23. El atajo número uno que todo [X] con experiencia usa para eliminar [dolor].\n24. Por qué la mayoría de los [X] te cobra de más a propósito por [Y].\n25. Si tu [X] no te está hablando de [Y], estás quemando dinero en [dolor].",
+   "nota": "Ideal para el experto a cámara (abogado, techero, especialista). Cuidado con acusar a la competencia de mentir sin pruebas: mejor \"lo que nadie te explica\" que \"te están estafando\".",
+   "autor": "Plantillas para Meta Ads (servicios)",
+   "obra": "100 Video Ad Hooks for Meta (Service Businesses)",
+   "url": "https://docs.google.com/document/d/1rBXtzeU4I2aJ-yXkNYQDxF33zt0D-MCwXAvi5zWvrSc/mobilebasic",
+   "cat": [
+    "Persuasión",
+    "Ventas y negocios"
+   ],
+   "tags": [
+    "gancho",
+    "hook",
+    "meta ads",
+    "video",
+    "servicios",
+    "insider",
+    "plantilla"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "origen": "luis",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "gancho-100hooks-callout",
+   "tipo": "gancho",
+   "titulo": "Fórmula de gancho · El llamado directo (Call-Out)",
+   "texto": "Le habla directo a quien tiene el dolor: \"si te pasa esto, esto es para ti\". Filtra y detiene al que se reconoce.",
+   "plantilla": "1. Si llevas tiempo lidiando con [dolor], escucha esto.\n2. ¿Estás harto de lidiar con [dolor 1] y [dolor 2] todos los días?\n3. Si eres [X] y te cuesta conseguir [Y], deja de deslizar ahora mismo.\n4. ¿Todavía estás tratando de resolver [dolor] tú solo?\n5. Si [dolor] te está arruinando [Y], este video es para ti.\n6. Para todo el que ya no aguanta [dolor 1] y [dolor 2]…\n7. Si ya probaste de todo para resolver [dolor] y nada funcionó, escucha bien.\n8. ¿Estás perdiendo [Y] constantemente por culpa de [dolor]?\n9. Si estás pagando de más por [dolor], tienes que ver esto.\n10. Si [dolor] no te deja dormir, esta es la solución exacta.\n11. Atención, [X]: ¿ya se cansaron de [dolor 1] y [dolor 2]?\n12. ¿Sigues perdiendo horas tratando de manejar [dolor] sin [Y]?\n13. Si eres [X] y [dolor] te tiene agotado, escúchame.\n14. Para todo dueño de negocio que está lidiando con [dolor 1] y [dolor 2]…\n15. ¿Te preocupa que [dolor] te arruine [Y]?\n16. Si tienes [dolor 1] y no logras [Y], deja de deslizar.\n17. ¿Te sientes abrumado por [dolor 1] y [dolor 2]?\n18. Si tu dolor de cabeza más grande ahora mismo es [dolor], esto es para ti.\n19. ¿Cansado de echarle dinero a [dolor] sin ver [Y]?\n20. Para el que hoy siente vergüenza por [dolor] frente a [X]…\n21. Si ya estás listo para dejar atrás [dolor] y lograr [Y], escucha esto.\n22. ¿Sigues aceptando [dolor 1] como algo normal de [Y]?\n23. Si eres [X] y estás cansado de [dolor] constante, deja de deslizar.\n24. ¿Vives estresado por [dolor 1] y [dolor 2]?\n25. Para el que está pasando por [dolor] ahora mismo: esto es lo que tienes que hacer.",
+   "nota": "En Meta no afirmes ni insinúes atributos personales de quien ve el anuncio (salud, estatus migratorio, deudas, etc.): habla de la situación (\"si se van a casar…\"), no de la persona (\"¿no tienes papeles?\").",
+   "autor": "Plantillas para Meta Ads (servicios)",
+   "obra": "100 Video Ad Hooks for Meta (Service Businesses)",
+   "url": "https://docs.google.com/document/d/1rBXtzeU4I2aJ-yXkNYQDxF33zt0D-MCwXAvi5zWvrSc/mobilebasic",
+   "cat": [
+    "Persuasión",
+    "Ventas y negocios"
+   ],
+   "tags": [
+    "gancho",
+    "hook",
+    "meta ads",
+    "video",
+    "servicios",
+    "callout",
+    "plantilla"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "origen": "luis",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "gancho-100hooks-promesa",
+   "tipo": "gancho",
+   "titulo": "Fórmula de gancho · La promesa (Promise)",
+   "texto": "Abre con el resultado, el plazo y, si existe, la garantía: \"te damos X en Y o no pagas\". Solo funciona si la promesa es real.",
+   "plantilla": "1. Te conseguimos [X] en [Y], o no pagas ni un centavo.\n2. Cómo eliminar [dolor] en menos de [Y] sin gastar una fortuna.\n3. Resolvemos [dolor 1] y [dolor 2] en [Y], garantizado.\n4. Deja de esperar meses para resolver [dolor]: te entregamos [X] en solo [Y].\n5. Así te conseguimos [X] a tu medida en menos de [Y].\n6. Nos encargamos de todo tu proceso de [X] en [Y], para que nunca tengas que lidiar con [dolor].\n7. Cómo eliminamos [dolor 1] y [dolor 2] para siempre en menos de [Y].\n8. Te garantizamos que verás [X] en [Y] días. Punto.\n9. Así dejamos tu [X] como nuevo en solo [Y] horas.\n10. Cómo convertir [dolor] en [X] en menos de [Y] días.\n11. Duplicamos tu [X] en [Y] sin que tengas que lidiar con [dolor].\n12. Este es el sistema exacto que usamos para resolver [dolor] y darte [X] en [Y].\n13. Cómo ayudamos a [X] a lograr [Y] en menos de 30 días, garantizado.\n14. Te prometemos acabar con [dolor] y entregarte [X] en solo [Y].\n15. Cómo lograr [X] en [Y] sin pasar por [dolor 1] ni [dolor 2].\n16. Te garantizamos sacar [dolor] de tu negocio en menos de [Y].\n17. Así te entregamos [X] en menos de [Y] días.\n18. Resolvemos tu [dolor] y te garantizamos [X] en [Y] semanas.\n19. Cómo pasas de sufrir [dolor] a disfrutar [X] en [Y] días.\n20. Te garantizamos llevar tu [X] a [Y] sin sumarte más [dolor].\n21. Así te quitas [dolor] de encima y consigues [X] en solo [Y].\n22. Te prometemos arreglar tu [X] en menos de [Y], o el servicio sale gratis.\n23. Cómo automatizamos todo tu [X] en [Y] para que nunca vuelvas a sufrir [dolor].\n24. Te garantizamos eliminar [dolor] y entregarte [X] en [Y].\n25. Así consigues [X] en [Y] sin mover un dedo.",
+   "nota": "Solo con promesas reales y verificables del cliente. Nunca en nichos donde el resultado no depende del negocio (inmigración, salud, seguros): ahí promete el servicio (rapidez, una sola persona, precio), no el resultado.",
+   "autor": "Plantillas para Meta Ads (servicios)",
+   "obra": "100 Video Ad Hooks for Meta (Service Businesses)",
+   "url": "https://docs.google.com/document/d/1rBXtzeU4I2aJ-yXkNYQDxF33zt0D-MCwXAvi5zWvrSc/mobilebasic",
+   "cat": [
+    "Persuasión",
+    "Ventas y negocios"
+   ],
+   "tags": [
+    "gancho",
+    "hook",
+    "meta ads",
+    "video",
+    "servicios",
+    "promesa",
+    "plantilla"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "origen": "luis",
+   "agregado": "2026-12-13"
+  },
+  {
+   "id": "gancho-100hooks-negativo",
+   "tipo": "gancho",
+   "titulo": "Fórmula de gancho · El negativo (Negative)",
+   "texto": "Rechaza al cliente que no conviene: \"esto NO es para ti si…\". Da estatus, filtra curiosos y el que se queda llega más decidido.",
+   "plantilla": "1. Esto NO es para [X] que están cómodos viviendo con [dolor].\n2. No nos contrates si solo buscas un arreglo barato para [dolor].\n3. Si buscas un curita rápido para [dolor 1] y [dolor 2], este video NO es para ti.\n4. Este servicio no es para [X] que no están listos para resolver [dolor].\n5. Deja de ver este video si estás bien con [dolor] todos los días.\n6. Advertencia: NO uses nuestro servicio si prefieres [dolor] antes que [Y].\n7. Esto es solo para [X]. Si estás bien con [dolor], sigue deslizando.\n8. Si buscas la cotización más barata para [X], NO somos para ti.\n9. A menos que estés listo para resolver [dolor 1] y [dolor 2] de una vez, no toques este anuncio.\n10. Esto NO es para [X] que esperan [Y] de la noche a la mañana sin poner de su parte.\n11. NO contrates a un [X] si no estás listo para resolver [dolor] para siempre.\n12. Esto NO es para gente que quiere seguir poniendo excusas sobre [dolor].\n13. Por favor no nos escribas si estás bien con que [dolor 1] arruine tu [Y].\n14. Si estás contento con tu [X] actual aunque tengas [dolor], sigue deslizando.\n15. Esta solución NO es para [X] que no van en serio con [dolor].\n16. NO compres este servicio si buscas un alivio temporal para [dolor].\n17. Esto NO es para [X] que se niegan a invertir en resolver [dolor 1] y [dolor 2].\n18. Sigue deslizando si estás bien con perder [X] por culpa de [dolor].\n19. Este mensaje NO es para [X] que se conforman con un [Y] promedio.\n20. NO trabajes con nosotros si no estás preparado para quitarte [dolor] de encima.\n21. Si solo quieres un parche para [dolor] y no una solución real, esto NO es para ti.\n22. Esto NO es para [X] que no están dispuestos a resolver [dolor] para lograr [Y].\n23. NO toques este anuncio si estás bien con que [dolor] te robe tiempo y dinero.\n24. Este servicio NO es para [X] que buscan precios de remate para [Y].\n25. Si no estás listo para transformar tu [X] y eliminar [dolor], por favor sigue deslizando.",
+   "nota": "Funciona muy bien con ofertas premium o de calidad; da autoridad. Combínalo con el dolor real de la voz del cliente para que el \"no es para ti\" duela.",
+   "autor": "Plantillas para Meta Ads (servicios)",
+   "obra": "100 Video Ad Hooks for Meta (Service Businesses)",
+   "url": "https://docs.google.com/document/d/1rBXtzeU4I2aJ-yXkNYQDxF33zt0D-MCwXAvi5zWvrSc/mobilebasic",
+   "cat": [
+    "Persuasión",
+    "Ventas y negocios"
+   ],
+   "tags": [
+    "gancho",
+    "hook",
+    "meta ads",
+    "video",
+    "servicios",
+    "negativo",
+    "plantilla"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "origen": "luis",
+   "agregado": "2026-12-13"
   }
  ]
 }
