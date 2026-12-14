@@ -21432,6 +21432,35 @@
    ],
    "origen": "luis",
    "agregado": "2026-12-13"
+  },
+  {
+   "id": "luis-mundo-mas-bonito-desde-que-llegaste",
+   "texto": "El mundo se puso más bonito desde que llegaste tú.",
+   "tipo": "frase",
+   "cat": [
+    "Amor",
+    "Ternura"
+   ],
+   "tags": [
+    "amor",
+    "pareja",
+    "hijo",
+    "llegada",
+    "bebé",
+    "gratitud",
+    "carta",
+    "declaración",
+    "antes y después"
+   ],
+   "usos": [
+    "carta",
+    "reel",
+    "relato"
+   ],
+   "figura": "Antes y después (hipérbole tierna)",
+   "nota": "Frase de Luis. Sirve para cartas de amor, el nacimiento de un hijo o un aniversario. Plantilla: \"___ se puso más ___ desde que llegaste tú.\"",
+   "origen": "luis",
+   "agregado": "2026-12-14"
   }
  ]
 }
