@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Comunícalo · Asesoría con Luis Ostos</title>
+<meta name="description" content="Construye la estrategia de comunicación de tu marca en 12 semanas, conmigo. Sesión individual o programa completo.">
+<meta property="og:title" content="Comunícalo · Asesoría con Luis Ostos">
+<meta property="og:description" content="Tu marca ya existe. Ahora, que se escuche. Programa de 12 semanas o sesión individual de 90 minutos.">
+<meta property="og:image" content="https://presentaciones.gighoppmarketing.com/asesoria/a/luis.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0D0B08;--black2:#17130E;--cream:#F6ECD9;--cream2:#FEEBA6;--amber:#FDB646;--ink:#17130E;--muted:#6B6256;--line:rgba(23,19,14,.14);
+  --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"Roboto","Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{background:var(--cream);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.narrow{max-width:760px}
+section{position:relative;overflow:hidden}
+.dark{background:var(--black);color:var(--cream)}
+.amber{background:var(--amber);color:var(--black)}
+.paper{background:var(--cream);background-image:radial-gradient(rgba(23,19,14,.045) 1px,transparent 1.3px);background-size:6px 6px}
+h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.02em;line-height:1.02;margin:0}
+.tag{display:inline-block;font-family:var(--body);font-weight:700;font-size:12px;letter-spacing:.32em;text-transform:uppercase;padding:8px 14px;background:var(--black);color:var(--cream)}
+.dark .tag{background:var(--amber);color:var(--black)}
+.amber .tag{background:var(--black);color:var(--amber)}
+.hl{color:var(--amber)}
+.amber .hl{color:var(--black);text-decoration:underline;text-decoration-thickness:6px;text-underline-offset:6px}
+.lead{font-size:clamp(19px,2.2vw,23px);line-height:1.55;color:inherit;opacity:.88;margin:0}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--body);font-weight:700;font-size:17px;text-decoration:none;padding:18px 30px;border-radius:999px;background:var(--amber);color:var(--black);border:2px solid var(--amber);transition:transform .2s ease,background .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.btn.dark-btn{background:var(--black);color:var(--cream);border-color:var(--black)}
+
+/* waves */
+.waves{position:absolute;pointer-events:none;opacity:.5}
+.waves circle{fill:none;stroke:var(--amber);stroke-width:1.2}
+
+/* hero */
+.hero{min-height:100svh;display:flex;align-items:center;padding:96px 0 72px}
+.hero .waves{right:-260px;top:50%;transform:translateY(-50%);width:820px;height:820px}
+.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:48px;align-items:center;position:relative}
+.hero h1{font-size:clamp(46px,8vw,104px);margin:22px 0 26px}
+.hero .lead{max-width:600px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.portrait{width:100%;max-width:340px;aspect-ratio:1;border-radius:50%;background:var(--amber);overflow:hidden;justify-self:end;display:flex;align-items:flex-end;justify-content:center;box-shadow:0 0 0 10px var(--black),0 0 0 12px var(--amber)}
+.portrait img{width:92%;margin-bottom:-4%}
+.sig{margin-top:18px;text-align:center;font-size:12px;letter-spacing:.42em;text-transform:uppercase;color:var(--amber);font-weight:700}
+.hero-side{justify-self:end;text-align:center}
+
+/* statement sections */
+.statement{padding:clamp(96px,14vw,170px) 0}
+.statement h2{font-size:clamp(38px,6.4vw,82px)}
+.statement p.lead{margin-top:28px;max-width:720px}
+
+/* problem list */
+.pains{list-style:none;padding:0;margin:56px 0 0;display:grid;gap:0;border-top:2px solid var(--ink)}
+.pains li{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:26px 0;border-bottom:1px solid var(--line);font-size:clamp(19px,2.2vw,24px);font-family:var(--display);font-weight:600;line-height:1.25}
+.pains li span{font-family:var(--body);font-weight:700;font-size:14px;letter-spacing:.2em;color:var(--muted);padding-top:6px}
+
+/* triad */
+.triad{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:40px;font-family:var(--display);font-weight:800;font-size:clamp(34px,6vw,76px);line-height:1}
+.triad span:nth-child(3){color:var(--amber)}
+
+/* numbers */
+.numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:64px;border-top:1px solid rgba(246,236,217,.25)}
+.num{padding:36px 24px 0 0}
+.num b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(72px,11vw,150px);line-height:.9;color:var(--amber);letter-spacing:-.04em}
+.num small{display:block;margin-top:14px;font-size:17px;opacity:.85;line-height:1.45}
+
+/* pillars */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+.pillar{background:var(--black);color:var(--cream);padding:34px 28px 32px;position:relative}
+.pillar .n{font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.2em;color:var(--amber)}
+.pillar h3{font-size:28px;margin:14px 0 12px}
+.pillar p{margin:0;font-size:16.5px;opacity:.85;line-height:1.55}
+
+/* loop */
+.loop{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;counter-reset:step}
+.step{padding:28px 22px 28px 0;border-top:3px solid var(--black);position:relative}
+.step::before{counter-increment:step;content:"0" counter(step);font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.16em}
+.step h3{font-size:26px;margin:10px 0 8px}
+.step p{margin:0;font-size:16px;line-height:1.5}
+.loop-note{margin-top:28px;font-weight:500;font-size:17px}
+
+/* journey */
+.journey{padding:clamp(96px,12vw,150px) 0}
+.phase{display:grid;grid-template-columns:260px 1fr;gap:40px;padding:48px 0;border-top:1px solid rgba(246,236,217,.22)}
+.phase:first-of-type{margin-top:56px}
+.phase-head .kicker{font-size:13px;letter-spacing:.3em;text-transform:uppercase;font-weight:700;color:var(--amber)}
+.phase-head h3{font-size:40px;margin:12px 0 8px}
+.phase-head p{margin:0;opacity:.75;font-size:16px}
+.weeks{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.weeks li{display:grid;grid-template-columns:86px 1fr;gap:18px;align-items:baseline;padding:18px 20px;background:var(--black2);border-left:3px solid var(--amber)}
+.weeks li b{font-family:var(--display);font-size:15px;letter-spacing:.12em;color:var(--amber);font-weight:800;text-transform:uppercase}
+.weeks li div strong{display:block;font-family:var(--display);font-size:21px;font-weight:700;line-height:1.2;margin-bottom:4px}
+.weeks li div span{font-size:15.5px;opacity:.78;line-height:1.5}
+
+/* deliverables */
+.deliver{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:56px;background:var(--black);border:2px solid var(--black)}
+.item{background:var(--cream);padding:30px 26px}
+.item .ico{width:44px;height:44px;border-radius:50%;background:var(--amber);display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:18px}
+.item h3{font-size:23px;margin:18px 0 8px;line-height:1.15}
+.item p{margin:0;font-size:16px;color:var(--muted);line-height:1.5}
+
+/* fit */
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:52px}
+.fit-col{padding:34px 30px;border:2px solid var(--black)}
+.fit-col.yes{background:var(--black);color:var(--cream)}
+.fit-col h3{font-size:26px;margin-bottom:18px}
+.fit-col ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.fit-col li{padding-left:30px;position:relative;font-size:17px;line-height:1.45}
+.fit-col li::before{content:"";position:absolute;left:0;top:9px;width:14px;height:14px;border-radius:50%;background:var(--amber)}
+.fit-col.no li::before{background:transparent;border:2px solid var(--black)}
+
+/* story */
+.story-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
+.story-photo{aspect-ratio:1;border-radius:50%;background:var(--black);overflow:hidden;display:flex;align-items:flex-end;justify-content:center;max-width:380px}
+.story-photo img{width:92%;margin-bottom:-4%}
+.story h2{font-size:clamp(34px,5vw,58px);margin:20px 0 24px}
+.story p{margin:0 0 16px;font-size:18px}
+.creds{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.creds span{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:8px 12px;border:1.5px solid var(--black)}
+
+/* pricing */
+.pricing{padding:clamp(96px,12vw,150px) 0}
+.plans{display:grid;grid-template-columns:.85fr 1.15fr;gap:24px;margin-top:56px;align-items:stretch}
+.plan{padding:40px 34px;display:flex;flex-direction:column;border:2px solid rgba(246,236,217,.25);position:relative}
+.plan.star{background:var(--cream);color:var(--black);border-color:var(--amber);box-shadow:12px 12px 0 var(--amber)}
+.plan .badge{position:absolute;top:-16px;left:34px;background:var(--amber);color:var(--black);font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;padding:7px 12px}
+.plan .kind{font-size:13px;letter-spacing:.28em;text-transform:uppercase;font-weight:700;color:var(--amber)}
+.plan.star .kind{color:var(--muted)}
+.plan h3{font-size:36px;margin:12px 0 6px}
+.plan .sub{opacity:.8;font-size:16px;margin:0}
+.price{margin:28px 0 6px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.price b{font-family:var(--display);font-weight:800;font-size:68px;line-height:1;letter-spacing:-.03em}
+.price s{font-size:24px;opacity:.55;font-family:var(--display);font-weight:600}
+.price-note{font-size:15px;opacity:.8;margin:0 0 26px}
+.plan ul{list-style:none;margin:0 0 32px;padding:0;display:grid;gap:12px}
+.plan li{padding-left:28px;position:relative;font-size:16.5px;line-height:1.45}
+.plan li::before{content:"";position:absolute;left:0;top:6px;width:16px;height:16px;border-radius:50%;background:var(--amber)}
+.plan .btn{margin-top:auto;justify-content:center}
+.secure{margin-top:14px;font-size:13px;opacity:.65;text-align:center}
+
+/* faq */
+.faq{margin-top:48px;border-top:2px solid var(--black)}
+.faq details{border-bottom:1px solid var(--line);padding:22px 0}
+.faq summary{cursor:pointer;list-style:none;font-family:var(--display);font-weight:700;font-size:22px;display:flex;justify-content:space-between;gap:20px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:28px;line-height:1;color:var(--black)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:14px 0 0;color:var(--muted);font-size:17px;max-width:760px}
+
+/* final */
+.final{padding:clamp(110px,15vw,190px) 0;text-align:center}
+.final .waves{left:50%;top:50%;transform:translate(-50%,-50%);width:1000px;height:1000px;opacity:.35}
+.final h2{font-size:clamp(44px,8vw,110px);position:relative}
+.final p{position:relative}
+.final .hero-ctas{justify-content:center;position:relative}
+footer{background:var(--black);color:var(--cream);padding:34px 0;font-size:13px;letter-spacing:.2em;text-transform:uppercase;border-top:1px solid rgba(246,236,217,.12)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;opacity:.7}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (max-width:900px){
+  .hero-grid,.story-grid{grid-template-columns:1fr}
+  .hero-side{justify-self:start;order:-1}
+  .portrait{width:170px;justify-self:start;box-shadow:0 0 0 6px var(--black),0 0 0 8px var(--amber)}
+  .sig{text-align:left}
+  .pillars,.deliver{grid-template-columns:1fr}
+  .loop{grid-template-columns:1fr 1fr}
+  .phase{grid-template-columns:1fr;gap:24px}
+  .plans,.fit{grid-template-columns:1fr}
+  .story-photo{max-width:240px}
+  .numbers{grid-template-columns:1fr}
+  .num{padding:28px 0 0}
+}
+@media (max-width:560px){
+  body{font-size:17px}
+  .wrap{padding:0 18px}
+  .loop{grid-template-columns:1fr}
+  .weeks li{grid-template-columns:1fr;gap:6px}
+  .pains li{grid-template-columns:44px 1fr}
+  .plan{padding:34px 22px}
+  .plan.star{box-shadow:8px 8px 0 var(--amber)}
+  .price b{font-size:56px}
+  .btn{width:100%;justify-content:center}
+  .hero{padding-top:64px}
+  .hero .waves{opacity:.16;right:-480px;top:130px;transform:none}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<!-- HERO -->
+<section class="hero dark">
+  <svg class="waves" viewBox="0 0 800 800" aria-hidden="true"><circle cx="400" cy="400" r="110"/><circle cx="400" cy="400" r="170"/><circle cx="400" cy="400" r="230"/><circle cx="400" cy="400" r="290"/><circle cx="400" cy="400" r="350"/><circle cx="400" cy="400" r="395"/></svg>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="tag">Make It Exist · Asesoría</span>
+        <h1>Tu marca ya existe.<br><span class="hl">Ahora, que se escuche.</span></h1>
+        <p class="lead">Un programa de 12 semanas para construir, conmigo y no por ti, la estrategia de comunicación de tu marca: qué dices, cómo lo cuentas y dónde lo pones para que venda.</p>
+        <div class="hero-ctas">
+          <a class="btn" href="#inversion">Ver opciones</a>
+          <a class="btn ghost" href="#programa">Cómo funciona</a>
+        </div>
+      </div>
+      <div class="hero-side">
+        <div class="portrait"><img src="a/luis.png" alt="Luis Ostos"></div>
+        <div class="sig">Luis Ostos</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="statement paper">
+  <div class="wrap narrow">
+    <span class="tag rv">El problema</span>
+    <h2 class="rv" style="margin-top:22px">La mayoría de las marcas no tienen un problema de producto.<br>Tienen un problema de comunicación.</h2>
+    <ul class="pains">
+      <li class="rv"><span>01</span>Publican todos los días, pero sin una estrategia detrás.</li>
+      <li class="rv"><span>02</span>El mensaje cambia cada semana, y nadie recuerda qué los hace distintos.</li>
+      <li class="rv"><span>03</span>Tienen un gran producto, pero no saben contar su historia.</li>
+      <li class="rv"><span>04</span>Invierten en anuncios que gastan, pero no venden.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- REVEAL -->
+<section class="statement dark">
+  <div class="wrap">
+    <span class="tag rv">La respuesta</span>
+    <div class="triad rv"><span>Imagina.</span><span>Construye.</span><span>Comunícalo.</span></div>
+    <p class="lead rv">Tu marca ya pasó por las dos primeras. <strong class="hl">Comunícalo</strong> es el programa para la tercera: la que convierte un buen producto en una marca que la gente entiende, recuerda y compra.</p>
+    <div class="numbers">
+      <div class="num rv"><b>12</b><small>semanas construyendo tu estrategia, paso a paso.</small></div>
+      <div class="num rv"><b>12</b><small>sesiones 1:1 conmigo, una cada semana.</small></div>
+      <div class="num rv"><b>1</b><small>estrategia de comunicación que es tuya, y que sabes aplicar sin depender de nadie.</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW: PILLARS -->
+<section class="statement paper" id="programa">
+  <div class="wrap">
+    <span class="tag rv">Cómo funciona</span>
+    <h2 class="rv" style="margin-top:22px">No te entrego un plan.<br>Lo construimos <span style="background:var(--amber);padding:0 .12em">juntos.</span></h2>
+    <p class="lead rv">Así aprendí yo: un consultor me acompañó semana a semana durante tres meses, y salí con una estrategia que entendía y podía usar. Este programa funciona igual, con tres piezas trabajando a la vez.</p>
+    <div class="pillars">
+      <div class="pillar rv"><div class="n">01 · MÉTODO</div><h3>Mi metodología, en plantillas de IA</h3><p>Herramientas entrenadas con mi método para que construyas tu propuesta de valor, tus narrativas, tus guiones y tus anuncios. Tú produces; el método te guía.</p></div>
+      <div class="pillar rv"><div class="n">02 · SESIONES</div><h3>Sesiones 1:1 conmigo</h3><p>Cada semana te explico el concepto, lo aplicamos a tu marca en vivo y decidimos juntos. Nada genérico: todo sobre tu negocio.</p></div>
+      <div class="pillar rv"><div class="n">03 · FEEDBACK</div><h3>Corrección de lo que produces</h3><p>Haces la tarea de la semana y te la devuelvo corregida en 48 horas: qué está bien, qué cambiar y por qué. Así aprendes el criterio, no solo la respuesta.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- LOOP -->
+<section class="statement amber">
+  <div class="wrap">
+    <span class="tag rv">Tu semana</span>
+    <h2 class="rv" style="margin-top:22px">Un ritmo simple.<br>Repetido 12 veces.</h2>
+    <div class="loop">
+      <div class="step rv"><h3>Aprende</h3><p>En la sesión te explico el concepto de la semana y por qué funciona.</p></div>
+      <div class="step rv"><h3>Aplica</h3><p>Lo aterrizamos juntos a tu marca, en vivo, en la misma sesión.</p></div>
+      <div class="step rv"><h3>Produce</h3><p>Durante la semana desarrollas tu tarea con las plantillas de IA.</p></div>
+      <div class="step rv"><h3>Corrige</h3><p>Te devuelvo feedback y la siguiente sesión arranca desde ahí.</p></div>
+    </div>
+    <p class="loop-note rv">Sesiones de 60 a 75 minutos, en línea. Feedback por escrito o audio en 48 horas.</p>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section class="journey dark">
+  <div class="wrap">
+    <span class="tag rv">El recorrido</span>
+    <h2 class="rv" style="margin-top:22px;font-size:clamp(38px,6.4vw,82px)">12 semanas.<br><span class="hl">3 fases.</span></h2>
+
+    <div class="phase rv">
+      <div class="phase-head"><div class="kicker">Fase 1 · Semanas 1–4</div><h3>Fundamentos</h3><p>Qué eres, para quién y por qué tú.</p></div>
+      <ul class="weeks">
+        <li><b>Sem 1</b><div><strong>Diagnóstico</strong><span>Dónde está tu marca hoy, qué comunica, qué no, y a dónde quieres llevarla.</span></div></li>
+        <li><b>Sem 2</b><div><strong>Tu cliente y tu mercado</strong><span>Quién te compra de verdad, qué desea, qué teme y cómo habla.</span></div></li>
+        <li><b>Sem 3</b><div><strong>Propuesta única de valor y método</strong><span>Qué prometes y qué mecanismo le da fuerza a esa promesa.</span></div></li>
+        <li><b>Sem 4</b><div><strong>Estrategia de comunicación disruptiva</strong><span>Tu gran idea, tu posicionamiento y tu tono: lo que te hace distinto de todo lo que hay en el mercado.</span></div></li>
+      </ul>
+    </div>
+
+    <div class="phase rv">
+      <div class="phase-head"><div class="kicker">Fase 2 · Semanas 5–8</div><h3>Narrativa y contenido</h3><p>Cómo lo cuentas para que se quede.</p></div>
+      <ul class="weeks">
+        <li><b>Sem 5</b><div><strong>Narrativas de marca</strong><span>La historia de tu marca, de su fundador y de su producto. Cómo se escriben historias que venden.</span></div></li>
+        <li><b>Sem 6</b><div><strong>Narrativas aplicadas a video</strong><span>Cómo meter tu propuesta de valor y tus historias dentro de un guion.</span></div></li>
+        <li><b>Sem 7</b><div><strong>Estructuras de contenido</strong><span>Las estructuras que funcionan, los ganchos y cuál usar según el objetivo.</span></div></li>
+        <li><b>Sem 8</b><div><strong>Tu plan de contenido</strong><span>Pilares, calendario y producción real de piezas, con mi feedback.</span></div></li>
+      </ul>
+    </div>
+
+    <div class="phase rv">
+      <div class="phase-head"><div class="kicker">Fase 3 · Semanas 9–12</div><h3>Distribución y anuncios</h3><p>Dónde lo pones y cómo lo haces rentable.</p></div>
+      <ul class="weeks">
+        <li><b>Sem 9</b><div><strong>Distribución por canal</strong><span>Qué va en cada red, en WhatsApp, con creadores, en eventos y en punto de venta.</span></div></li>
+        <li><b>Sem 10</b><div><strong>Anuncios rentables</strong><span>Cuándo sí y cuándo no, la matemática del margen y qué objetivo usar.</span></div></li>
+        <li><b>Sem 11</b><div><strong>Cómo escribir tus anuncios</strong><span>Estructuras, fórmulas, ganchos y un banco de ideas. Tú escribes, yo corrijo.</span></div></li>
+        <li><b>Sem 12</b><div><strong>Integración</strong><span>Armamos tu manual de comunicación final y tu plan de los próximos 90 días.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- DELIVERABLES -->
+<section class="statement paper">
+  <div class="wrap">
+    <span class="tag rv">Al terminar</span>
+    <h2 class="rv" style="margin-top:22px">Con qué te quedas.</h2>
+    <p class="lead rv">No es un documento que guardas en una carpeta. Es un sistema que ya sabes usar.</p>
+    <div class="deliver rv">
+      <div class="item"><div class="ico">1</div><h3>Manual de comunicación de tu marca</h3><p>Propuesta de valor, método, mensajes clave, tono y narrativas, todo en un solo lugar.</p></div>
+      <div class="item"><div class="ico">2</div><h3>Banco de historias</h3><p>Las narrativas de tu marca, listas para usar en videos, posts y anuncios.</p></div>
+      <div class="item"><div class="ico">3</div><h3>Plan de contenido de 90 días</h3><p>Qué publicar, cuándo y con qué estructura, para seguir después del programa.</p></div>
+      <div class="item"><div class="ico">4</div><h3>Tus plantillas de IA</h3><p>Alimentadas con la información de tu marca, para seguir produciendo por tu cuenta.</p></div>
+      <div class="item"><div class="ico">5</div><h3>Playbook de anuncios</h3><p>Estructuras, fórmulas y criterios para que cada dólar en publicidad tenga una razón.</p></div>
+      <div class="item"><div class="ico">6</div><h3>Las piezas que creaste</h3><p>Guiones, posts y anuncios producidos y corregidos durante las 12 semanas.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FIT -->
+<section class="statement amber">
+  <div class="wrap">
+    <span class="tag rv">¿Es para ti?</span>
+    <h2 class="rv" style="margin-top:22px">Seamos honestos.</h2>
+    <div class="fit">
+      <div class="fit-col yes rv">
+        <h3>Es para ti si…</h3>
+        <ul>
+          <li>Ya tienes un producto o servicio que funciona.</li>
+          <li>Quieres entender tu comunicación, no solo delegarla.</li>
+          <li>Tienes tiempo cada semana para aplicar lo que trabajamos.</li>
+          <li>Quieres una marca con una voz propia, no una copia de la competencia.</li>
+        </ul>
+      </div>
+      <div class="fit-col no rv">
+        <h3>No es para ti si…</h3>
+        <ul>
+          <li>Buscas que alguien haga todo por ti sin involucrarte.</li>
+          <li>Esperas resultados mágicos sin trabajo de tu lado.</li>
+          <li>Todavía no tienes claro qué vas a vender.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="statement paper story">
+  <div class="wrap">
+    <div class="story-grid">
+      <div class="story-photo rv"><img src="a/luis.png" alt="Luis Ostos"></div>
+      <div>
+        <span class="tag rv">Quién te acompaña</span>
+        <h2 class="rv">Soy Luis Ostos.<br>Ingeniero de formación. Creativo de oficio.</h2>
+        <p class="rv">Fundé Gighopp, una agencia de publicidad donde la creatividad y la ingeniería trabajan juntas: anuncios, sistemas de venta y automatización para negocios en Estados Unidos.</p>
+        <p class="rv">Estudié retórica porque creo que el arte de decir las cosas es la parte más subestimada del marketing. En Make It Exist enseño a convertir ideas en algo que existe, y a comunicarlo para que la gente lo quiera.</p>
+        <div class="creds rv"><span>Fundador de Gighopp</span><span>Retórica y copywriting</span><span>Storytelling</span><span>Meta Ads</span><span>Sistemas de venta</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing dark" id="inversion">
+  <div class="wrap">
+    <span class="tag rv">Inversión</span>
+    <h2 class="rv" style="margin-top:22px;font-size:clamp(38px,6.4vw,82px)">Elige cómo empezar.</h2>
+    <div class="plans">
+      <div class="plan rv">
+        <div class="kind">Para empezar</div>
+        <h3>Sesión Estratégica</h3>
+        <p class="sub">Una sesión individual de 90 minutos sobre tu marca.</p>
+        <div class="price"><b>$150</b></div>
+        <p class="price-note">USD · pago único · 90 minutos</p>
+        <ul>
+          <li>Reviso tu marca antes de la llamada.</li>
+          <li>90 minutos 1:1 conmigo, en línea.</li>
+          <li>Te digo qué cambiar y por dónde empezar.</li>
+          <li>Te quedas con un plan de acción por escrito.</li>
+        </ul>
+        <a class="btn ghost" href="https://buy.stripe.com/cNi8wQbg3aemdd73tndjO00" target="_blank" rel="noopener">Reservar sesión · $150</a>
+        <div class="secure">Pago seguro con Stripe</div>
+      </div>
+      <div class="plan star rv">
+        <div class="badge">El programa completo</div>
+        <div class="kind">12 semanas</div>
+        <h3>Programa Comunícalo</h3>
+        <p class="sub">Construimos juntos la estrategia de comunicación completa de tu marca.</p>
+        <div class="price"><s>$2,800</s><b>$2,450</b></div>
+        <p class="price-note">USD · pago único al inicio del programa</p>
+        <ul>
+          <li><strong>12 sesiones 1:1</strong> conmigo, una por semana.</li>
+          <li>Acceso a mis <strong>plantillas de IA</strong> con toda la metodología.</li>
+          <li><strong>Feedback semanal</strong> de lo que produces, en 48 horas.</li>
+          <li>Los 12 módulos: fundamentos, narrativa, contenido, distribución y anuncios.</li>
+          <li>Tu manual de comunicación, tu plan de contenido y tu playbook de anuncios.</li>
+        </ul>
+        <a class="btn dark-btn" href="https://buy.stripe.com/14AeVeck7cmu4GB3tndjO01" target="_blank" rel="noopener">Empezar el programa · $2,450</a>
+        <div class="secure">Pago seguro con Stripe · Tras el pago te escribimos para agendar tu primera sesión</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="statement paper">
+  <div class="wrap narrow">
+    <span class="tag rv">Preguntas</span>
+    <h2 class="rv" style="margin-top:22px">Lo que suelen preguntarme.</h2>
+    <div class="faq rv">
+      <details><summary>¿Las sesiones son en línea?</summary><p>Sí. Todas las sesiones son por videollamada, así que no importa en qué país estés. Agendamos un día y una hora fijos cada semana.</p></details>
+      <details><summary>¿Tú haces el contenido y los anuncios por mí?</summary><p>No en este programa. Aquí aprendes a construirlos tú, con mi método, mis plantillas y mi feedback. Si más adelante quieres que mi agencia lo ejecute, lo conversamos aparte.</p></details>
+      <details><summary>¿Necesito saber de inteligencia artificial?</summary><p>No. Las plantillas están hechas para que las uses desde el primer día, y en las sesiones te enseño cómo sacarles provecho.</p></details>
+      <details><summary>¿Cuánto tiempo necesito a la semana?</summary><p>La sesión de 60 a 75 minutos, más el tiempo de tu tarea con las plantillas. Calcula entre 2 y 4 horas por semana en total.</p></details>
+      <details><summary>¿Puedo empezar con la sesión y luego entrar al programa?</summary><p>Sí. Muchas personas empiezan con la Sesión Estratégica para conocer cómo trabajo y después deciden si entran al programa completo.</p></details>
+      <details><summary>¿Qué pasa después de pagar?</summary><p>Te escribimos por WhatsApp para agendar tu primera sesión y enviarte el formulario de diagnóstico, para llegar a la llamada con tu marca ya revisada.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="final dark">
+  <svg class="waves" viewBox="0 0 1000 1000" aria-hidden="true"><circle cx="500" cy="500" r="120"/><circle cx="500" cy="500" r="200"/><circle cx="500" cy="500" r="280"/><circle cx="500" cy="500" r="360"/><circle cx="500" cy="500" r="440"/><circle cx="500" cy="500" r="495"/></svg>
+  <div class="wrap">
+    <h2 class="rv">Hagamos que<br><span class="hl">se escuche.</span></h2>
+    <p class="lead rv" style="margin:26px auto 0;max-width:560px">Tu marca ya existe. En 12 semanas, va a tener algo que decir y la forma de decirlo.</p>
+    <div class="hero-ctas rv">
+      <a class="btn" href="https://buy.stripe.com/14AeVeck7cmu4GB3tndjO01" target="_blank" rel="noopener">Empezar el programa · $2,450</a>
+      <a class="btn ghost" href="https://buy.stripe.com/cNi8wQbg3aemdd73tndjO00" target="_blank" rel="noopener">Reservar sesión · $150</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>Luis Ostos · Make It Exist</span><span>Imagina. Construye. Comunícalo.</span></div></footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
