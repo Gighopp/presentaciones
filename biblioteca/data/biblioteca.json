@@ -21461,6 +21461,36 @@
    "nota": "Frase de Luis. Sirve para cartas de amor, el nacimiento de un hijo o un aniversario. Plantilla: \"___ se puso más ___ desde que llegaste tú.\"",
    "origen": "luis",
    "agregado": "2026-12-14"
+  },
+  {
+   "id": "olabuenaga-ropa-como-el-amor",
+   "texto": "La ropa, como el amor, nunca es suficiente.",
+   "tipo": "frase",
+   "autor": "Ana María Olabuenaga",
+   "cat": [
+    "Amor",
+    "Belleza",
+    "Humor e ironía"
+   ],
+   "tags": [
+    "ropa",
+    "moda",
+    "amor",
+    "deseo",
+    "compras",
+    "nunca suficiente",
+    "boutique",
+    "estética",
+    "comparación"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "figura": "Símil (A, como B, …)",
+   "nota": "Une un deseo frívolo con uno profundo y los iguala con humor. Muy útil para moda, belleza y salones. Plantilla: \"___, como el amor, nunca es suficiente.\"",
+   "origen": "luis",
+   "agregado": "2026-12-20"
   }
  ]
 }
