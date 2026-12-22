@@ -32,9 +32,9 @@
   // ---------- vocab ----------
   const TIPOS = [
     ['frase', 'Frases'], ['refran', 'Refranes'], ['figura', 'Figuras retóricas'],
-    ['regla', 'Reglas de los clásicos'], ['voz', 'Voz del cliente'], ['estructura', 'Estructuras de copy'], ['narrativa', 'Estructuras narrativas'], ['gancho', 'Ganchos']
+    ['regla', 'Reglas de los clásicos'], ['voz', 'Voz del cliente'], ['estructura', 'Estructuras de copy'], ['narrativa', 'Estructuras narrativas'], ['gancho', 'Ganchos'], ['eslogan', 'Eslóganes publicitarios']
   ];
-  const TIPO_LBL = { frase: 'Frase', refran: 'Refrán', figura: 'Figura retórica', estructura: 'Estructura de copy', narrativa: 'Estructura narrativa', gancho: 'Gancho', regla: 'Regla de los clásicos', voz: 'Voz del cliente' };
+  const TIPO_LBL = { frase: 'Frase', refran: 'Refrán', figura: 'Figura retórica', estructura: 'Estructura de copy', narrativa: 'Estructura narrativa', gancho: 'Gancho', regla: 'Regla de los clásicos', voz: 'Voz del cliente', eslogan: 'Eslogan' };
   const USOS = [['anuncio', 'Anuncio'], ['relato', 'Relato'], ['carta', 'Carta'], ['discurso', 'Discurso'], ['reel', 'Reel']];
   const STOP = new Set('de del la las el los un una unos unas para por sobre que y o en a al mi mis tu su con sin como quiero escribir escribe hacer algo me te se lo le es son frase frases'.split(' '));
 
@@ -217,17 +217,17 @@
   function card(e) {
     const isMine = e.origen === 'mia';
     const del = isMine ? el('button', { class: 'act', type: 'button', onclick: () => { if (!confirmDel(e)) return; mias = mias.filter(m => m.id !== e.id); saveMias(); render(); } }, 'Borrar') : null;
-    if (e.tipo === 'frase' || e.tipo === 'refran' || e.tipo === 'voz' || !e.tipo) {
+    if (e.tipo === 'frase' || e.tipo === 'refran' || e.tipo === 'voz' || e.tipo === 'eslogan' || !e.tipo) {
       let origShown = false;
       const orig = e.original ? el('p', { class: 'orig', hidden: true }, e.original) : null;
       return el('article', { class: 'card' },
-        el('div', { class: 'kind' }, el('span', { class: 'track-label' }, TIPO_LBL[e.tipo] || 'Frase', e.tipo === 'voz' ? ' · ' + (e.nicho || '') + ' · ' + ({frase_real:'Frase real',dolor:'Dolor',miedo:'Miedo',objecion:'Objeción',deseo:'Deseo',odian:'Lo que odian',palabra:'Cómo lo dicen',angulo:'Ángulo'}[e.clase] || '') : ((e.cat || []).length ? ' · ' + e.cat.slice(0, 2).join(' · ') : '')), isMine ? el('span', { class: 'mine-badge' }, e.fuente === 'kindle' ? 'Kindle' : 'Tuya') : null),
+        el('div', { class: 'kind' }, el('span', { class: 'track-label' }, TIPO_LBL[e.tipo] || 'Frase', e.tipo === 'voz' ? ' · ' + (e.nicho || '') + ' · ' + ({frase_real:'Frase real',dolor:'Dolor',miedo:'Miedo',objecion:'Objeción',deseo:'Deseo',odian:'Lo que odian',palabra:'Cómo lo dicen',angulo:'Ángulo'}[e.clase] || '') : (e.tipo === 'eslogan' ? [e.figura && e.figura.length < 20 ? e.figura : '', e.pais || ''].filter(Boolean).map(x => ' · ' + x).join('') : (e.cat || []).length ? ' · ' + e.cat.slice(0, 2).join(' · ') : '')), isMine ? el('span', { class: 'mine-badge' }, e.fuente === 'kindle' ? 'Kindle' : 'Tuya') : null),
         el('p', { class: 'q' }, e.texto),
         orig,
         (e.autor || e.obra) ? el('p', { class: 'who' },
           e.autor ? el('button', { type: 'button', onclick: () => byAuthor(e.autor) }, e.autor) : null,
           e.obra ? el('span', {}, (e.autor ? ' · ' : '') + e.obra + (e.anio && !String(e.obra).includes(String(e.anio)) ? ' (' + fmtYear(e.anio) + ')' : '')) : (e.anio ? el('span', {}, ' (' + fmtYear(e.anio) + ')') : null)) : null,
-        e.figura ? el('span', { class: 'fig' }, 'Figura: ' + e.figura) : null,
+        e.figura ? el('span', { class: 'fig' }, (e.tipo === 'eslogan' ? 'Recurso: ' : 'Figura: ') + e.figura) : null,
         e.peso ? el('span', { class: 'fig' }, 'Frecuencia: ' + e.peso) : null,
         e.url && /^https:\/\//.test(e.url) ? el('p', { class: 'who' }, el('a', { href: e.url, target: '_blank', rel: 'noopener' }, 'Ver fuente')) : null,
         e.nota ? el('p', { class: 'nota' }, e.nota) : null,
@@ -314,7 +314,7 @@
     tools.sort((a, b) => hasNicho(b, nichoNames) - hasNicho(a, nichoNames));
     tools = tools.slice(0, 6);
     // 3. frases
-    const frases = all().filter(e => e.tipo === 'frase' || e.tipo === 'refran')
+    const frases = all().filter(e => e.tipo === 'frase' || e.tipo === 'refran' || e.tipo === 'eslogan')
       .map(e => [e, score(e, P) * ((e.usos || []).includes(uso) ? 1.3 : 1)]).filter(x => x[1] > 0)
       .sort((a, b) => b[1] - a[1]).slice(0, 9).map(x => x[0]);
 
@@ -473,7 +473,7 @@
     const n = t => DATA.filter(e => e.tipo === t).length;
     const autores = new Set(DATA.filter(e => e.autor && e.autor !== 'Refrán popular').map(e => e.autor.replace(/\s*\(idea\)/, '').replace(/\s+\d.*$/, ''))).size;
     $('#stats').replaceChildren(
-      ...[[n('frase') + n('refran'), 'frases'], [n('figura'), 'figuras'], [n('estructura') + n('narrativa'), 'estructuras'], [n('gancho'), 'ganchos'], [n('regla'), 'reglas'], [autores, 'autores']]
+      ...[[n('frase') + n('refran'), 'frases'], [n('figura'), 'figuras'], [n('estructura') + n('narrativa'), 'estructuras'], [n('gancho'), 'ganchos'], [n('eslogan'), 'eslóganes'], [n('regla'), 'reglas'], [autores, 'autores']]
         .map(([v, l]) => el('div', { class: 'stat' }, el('b', {}, String(v)), el('span', { class: 'track-label' }, l))));
   }
 
