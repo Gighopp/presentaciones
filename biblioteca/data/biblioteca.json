@@ -21595,6 +21595,53 @@
    "origen": "luis",
    "agregado": "2026-12-22",
    "obra": "Caribe mágico (crónica)"
+  },
+  {
+   "id": "narrativa-regreso-desconcierto-gabo",
+   "tipo": "narrativa",
+   "titulo": "El regreso que desconcierta",
+   "texto": "Abres con el narrador volviendo a un lugar que ya conoce y confesando que, al llegar, creyó haberse equivocado de sitio. El lector entra por la sorpresa del narrador: algo cambió, y quiere saber qué. Así arranca García Márquez su crónica \"Caribe mágico\", al aterrizar otra vez en Paramaribo.",
+   "autor": "Gabriel García Márquez",
+   "obra": "Caribe mágico (crónica)",
+   "cat": [
+    "Nostalgia",
+    "Cambio",
+    "Tiempo"
+   ],
+   "tags": [
+    "inicio",
+    "arranque",
+    "crónica",
+    "viaje",
+    "regreso",
+    "antes y después",
+    "sorpresa",
+    "primera persona",
+    "primera impresión",
+    "cambio"
+   ],
+   "usos": [
+    "relato",
+    "reel",
+    "anuncio"
+   ],
+   "plantilla": "Ahora, [haciendo otra vez X], volví a [lugar/momento], y mi primera impresión fue que [me había equivocado / algo no cuadraba].",
+   "ejemplos": [
+    {
+     "nicho": "Relato personal",
+     "texto": "Ahora, manejando otra vez por la avenida donde crecí, volví a parar frente a la casa de mis abuelos, y mi primera impresión fue que me había equivocado de calle."
+    },
+    {
+     "nicho": "Salón y belleza",
+     "texto": "Ahora, sentada otra vez en la silla, volví a mirarme al espejo, y mi primera impresión fue que me habían cambiado el espejo."
+    },
+    {
+     "nicho": "Techos",
+     "texto": "Ahora, llegando otra vez del trabajo, volví a estacionar frente a mi casa, y mi primera impresión fue que me había equivocado de casa. Era el techo nuevo."
+    }
+   ],
+   "origen": "luis",
+   "agregado": "2026-12-22"
   }
  ]
 }
