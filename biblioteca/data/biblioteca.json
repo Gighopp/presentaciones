@@ -21526,6 +21526,40 @@
    "agregado": "2026-12-20",
    "obra": "El Palacio de Hierro",
    "pais": "México"
+  },
+  {
+   "id": "eslogan-similares-lo-mismo-pero-mas-barato",
+   "tipo": "eslogan",
+   "texto": "Lo mismo, pero más barato.",
+   "autor": "Víctor González Torres (Dr. Simi)",
+   "obra": "Farmacias Similares",
+   "pais": "México",
+   "figura": "Contraste (igualdad + ventaja)",
+   "cat": [
+    "Dinero y valor",
+    "Persuasión"
+   ],
+   "tags": [
+    "eslogan",
+    "publicidad",
+    "méxico",
+    "farmacia",
+    "genéricos",
+    "precio",
+    "ahorro",
+    "salud",
+    "descuento",
+    "comparación",
+    "competencia"
+   ],
+   "usos": [
+    "anuncio",
+    "reel"
+   ],
+   "nota": "Cinco palabras que contestan las dos dudas del cliente a la vez: \"¿es igual de bueno?\" (lo mismo) y \"¿por qué te compro a ti?\" (más barato). La primera mitad quita el miedo a la calidad; el \"pero\" gira y entrega la ventaja. No dice \"barato\" a secas, que suena a malo: dice más barato que lo que ya conoces, así que la comparación con la marca cara la hace el cliente en su cabeza. Sirve cuando tu producto iguala al líder y tu diferencia es el precio. Plantilla: \"Lo mismo que ___, pero ___.\" Ej. techos: \"El mismo techo, la mitad de los dolores de cabeza.\" Ej. salón: \"El mismo color de salón caro, pero a precio de barrio.\"",
+   "plantilla": "Lo mismo (que ___), pero más ___.",
+   "origen": "luis",
+   "agregado": "2026-12-22"
   }
  ]
 }
