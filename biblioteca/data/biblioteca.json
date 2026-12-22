@@ -21560,6 +21560,39 @@
    "plantilla": "Lo mismo (que ___), pero más ___.",
    "origen": "luis",
    "agregado": "2026-12-22"
+  },
+  {
+   "id": "garcia-marquez-feliz-agonia",
+   "tipo": "frase",
+   "texto": "Se emborrachaba a muerte y gritaba en su feliz agonía.",
+   "autor": "Gabriel García Márquez",
+   "cat": [
+    "Placer",
+    "Drama",
+    "Humor e ironía"
+   ],
+   "tags": [
+    "oxímoron",
+    "fiesta",
+    "borrachera",
+    "exceso",
+    "celebración",
+    "alegría",
+    "muerte",
+    "agonía",
+    "pasión",
+    "desenfreno"
+   ],
+   "usos": [
+    "relato",
+    "reel",
+    "anuncio"
+   ],
+   "figura": "Oxímoron (feliz agonía) + hipérbole (a muerte)",
+   "nota": "Junta dos cosas que no deberían ir juntas: \"feliz\" y \"agonía\". El choque obliga a releer y deja una imagen viva: alguien que sufre gozando, o goza sufriendo. \"A muerte\" exagera y prepara el terreno para la agonía. Sirve para describir un exceso que se disfruta. Plantilla: \"___ en su feliz ___\" (un adjetivo de alegría pegado a una palabra de dolor). Ej. relato: \"bailaba en su feliz cansancio\". Ej. restaurante: \"Comer hasta la feliz derrota del cinturón.\"",
+   "plantilla": "[verbo de exceso] a muerte y [verbo] en su feliz [palabra de dolor].",
+   "origen": "luis",
+   "agregado": "2026-12-22"
   }
  ]
 }
