@@ -109,9 +109,11 @@ h1,h2,h3{font-family:var(--display);font-weight:400;text-transform:uppercase;lin
 .final h2{font-size:clamp(52px,9vw,112px);position:relative}
 .final p{position:relative;max-width:560px;margin:22px auto 0;font-size:20px;color:var(--ink-2)}
 .final .btn{position:relative;margin-top:34px}
-.gallery{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:48px 0 0;text-align:left}
-.gallery figure{margin:0;background:var(--ink);border:3px solid var(--ink);border-radius:6px;overflow:hidden;box-shadow:6px 6px 0 var(--ink);aspect-ratio:4/5;display:flex;align-items:center;justify-content:center}
-.gallery img{width:100%;height:100%;object-fit:contain}
+.gallery{position:relative;columns:3;column-gap:16px;margin:48px 0 0;text-align:left}
+.gallery figure{margin:0 0 16px;break-inside:avoid;background:var(--ink);border:3px solid var(--ink);border-radius:6px;overflow:hidden;box-shadow:6px 6px 0 var(--ink);position:relative}
+.gallery img,.gallery video{display:block;width:100%;height:auto}
+.gallery video{cursor:pointer}
+.snd{position:absolute;right:8px;bottom:8px;width:34px;height:34px;display:grid;place-items:center;background:rgba(11,11,11,.8);font-size:16px;line-height:1;border-radius:50%;pointer-events:none}
 .gallery-note{position:relative;margin:26px auto 0 !important;font-size:15px !important;color:var(--ink-2)}
 footer{background:var(--ink);color:var(--cream);padding:30px 0}
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
@@ -123,7 +125,7 @@ footer span{font:500 12px/1 var(--body);letter-spacing:.28em;text-transform:uppe
   .steps{grid-template-columns:1fr 1fr;row-gap:34px}
   .price-wrap{grid-template-columns:1fr}
 }
-@media (max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:900px){.gallery{columns:2;column-gap:12px}.gallery figure{margin-bottom:12px}}
 @media (max-width:600px){
   body{font-size:17px}
   .wrap{padding:0 18px}
@@ -271,13 +273,30 @@ footer span{font:500 12px/1 var(--body);letter-spacing:.28em;text-transform:uppe
   <div class="wrap">
     <h2>Tu negocio merece verse así.</h2>
     <p>Así se ven los anuncios que creamos para negocios como el tuyo.</p>
-    <div class="gallery"><figure><img src="p/1.jpg" alt="Anuncio creado por Gighopp"></figure><figure><img src="p/2.jpg" alt="Anuncio creado por Gighopp"></figure><figure><img src="p/3.jpg" alt="Anuncio creado por Gighopp"></figure><figure><img src="p/4.jpg" alt="Anuncio creado por Gighopp"></figure><figure><img src="p/5.jpg" alt="Anuncio creado por Gighopp"></figure><figure><img src="p/6.jpg" alt="Anuncio creado por Gighopp"></figure><figure><img src="p/7.jpg" alt="Anuncio creado por Gighopp"></figure><figure><img src="p/8.jpg" alt="Anuncio creado por Gighopp"></figure></div>
-    <p class="gallery-note">Piezas reales hechas por nuestro equipo para clientes de Gighopp.</p>
+    <div class="gallery"><figure><video src="v/v1.mp4" poster="v/v1.jpg" muted loop playsinline preload="none" controlslist="nodownload noplaybackrate" disablepictureinpicture></video><span class="snd">🔇</span></figure><figure><img src="p/1.jpg" alt="Anuncio creado por Gighopp"></figure><figure><video src="v/v2.mp4" poster="v/v2.jpg" muted loop playsinline preload="none" controlslist="nodownload noplaybackrate" disablepictureinpicture></video><span class="snd">🔇</span></figure><figure><video src="v/v3.mp4" poster="v/v3.jpg" muted loop playsinline preload="none" controlslist="nodownload noplaybackrate" disablepictureinpicture></video><span class="snd">🔇</span></figure><figure><img src="p/2.jpg" alt="Anuncio creado por Gighopp"></figure><figure><video src="v/v4.mp4" poster="v/v4.jpg" muted loop playsinline preload="none" controlslist="nodownload noplaybackrate" disablepictureinpicture></video><span class="snd">🔇</span></figure><figure><img src="p/3.jpg" alt="Anuncio creado por Gighopp"></figure><figure><video src="v/v6.mp4" poster="v/v6.jpg" muted loop playsinline preload="none" controlslist="nodownload noplaybackrate" disablepictureinpicture></video><span class="snd">🔇</span></figure><figure><video src="v/v7.mp4" poster="v/v7.jpg" muted loop playsinline preload="none" controlslist="nodownload noplaybackrate" disablepictureinpicture></video><span class="snd">🔇</span></figure></div>
+    <p class="gallery-note">Piezas reales hechas por nuestro equipo para clientes de Gighopp. Toca un video para escucharlo.</p>
     <p>Empieza hoy con el plan Starter y deja que tu publicidad trabaje mientras tú atiendes a tus clientes.</p>
     <a class="btn pending" href="#" aria-disabled="true">Enlace de pago en preparación</a>
   </div>
 </section>
 
 <footer><div class="wrap"><img src="b/logo.png" alt="Gighopp"><span>Agencia de Publicidad</span></div></footer>
+<script>
+(function(){
+  var vids=[].slice.call(document.querySelectorAll('.gallery video'));
+  vids.forEach(function(v){
+    v.addEventListener('contextmenu',function(e){e.preventDefault()});
+    v.addEventListener('click',function(){
+      var on=v.muted;
+      vids.forEach(function(o){o.muted=true;o.nextElementSibling.textContent='🔇'});
+      v.muted=!on; v.nextElementSibling.textContent=v.muted?'🔇':'🔊';
+      if(v.paused) v.play().catch(function(){});
+    });
+  });
+  if(!('IntersectionObserver' in window)) return;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){v.play().catch(function(){})}else{v.pause()}})},{threshold:.35});
+  vids.forEach(function(v){io.observe(v)});
+})();
+</script>
 </body>
 </html>
