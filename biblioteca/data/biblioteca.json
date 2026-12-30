@@ -21676,6 +21676,71 @@
    "plantilla": "[Algo] cae [estado], aplastado por el peso de [lo abstracto].",
    "origen": "luis",
    "agregado": "2026-12-30"
+  },
+  {
+   "autor": "Juan Rulfo",
+   "obra": "Pedro Páramo",
+   "anio": 1955,
+   "usos": [
+    "relato",
+    "reel",
+    "anuncio"
+   ],
+   "origen": "luis",
+   "agregado": "2026-12-30",
+   "id": "rulfo-retazos-de-cielo",
+   "tipo": "frase",
+   "texto": "Debajo de sus brazos había retazos de cielo.",
+   "cat": [
+    "Belleza",
+    "Nostalgia",
+    "Inspiración"
+   ],
+   "tags": [
+    "cielo",
+    "luz",
+    "brazos",
+    "abrazo",
+    "imagen poética",
+    "altura",
+    "libertad",
+    "retazo",
+    "metáfora"
+   ],
+   "figura": "Metáfora (el cielo hecho tela: retazos)",
+   "nota": "Rulfo trata el cielo como si fuera tela: \"retazos\" son pedazos sobrantes de un corte. Así el cielo se vuelve algo que se puede tocar y que cabe debajo de unos brazos. La imagen pone a la persona tan alta o tan ligera que el cielo le queda por debajo. Va en pareja con \"Y debajo de sus pies, regueros de luz\": misma estructura, de arriba abajo. Plantilla: \"Debajo de ___ había ___ de ___\" (algo inmenso hecho material pequeño). Ej. relato: \"Debajo de sus párpados había retazos de mar.\""
+  },
+  {
+   "autor": "Juan Rulfo",
+   "obra": "Pedro Páramo",
+   "anio": 1955,
+   "usos": [
+    "relato",
+    "reel",
+    "anuncio"
+   ],
+   "origen": "luis",
+   "agregado": "2026-12-30",
+   "id": "rulfo-regueros-de-luz",
+   "tipo": "frase",
+   "texto": "Y debajo de sus pies, regueros de luz.",
+   "cat": [
+    "Belleza",
+    "Esperanza",
+    "Inspiración"
+   ],
+   "tags": [
+    "luz",
+    "pies",
+    "camino",
+    "esperanza",
+    "huella",
+    "imagen poética",
+    "reguero",
+    "metáfora"
+   ],
+   "figura": "Metáfora (la luz como líquido derramado) + paralelismo",
+   "nota": "La luz se derrama como agua: un \"reguero\" es lo que queda cuando algo se riega en el suelo. Por donde pisa la persona, queda luz. Completa a \"Debajo de sus brazos había retazos de cielo\": las dos frases repiten \"debajo de sus…\" (paralelismo) y bajan del cielo al suelo, así que la figura queda rodeada de luz de pies a cabeza. Sirve para mensajes de esperanza o para describir a alguien que deja huella. Plantilla: \"Y debajo de sus ___, ___ de luz.\" Ej. reel: \"Por donde caminaba mi abuela, quedaban regueros de luz.\""
   }
  ]
 }
