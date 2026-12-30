@@ -21642,6 +21642,40 @@
    ],
    "origen": "luis",
    "agregado": "2026-12-22"
+  },
+  {
+   "id": "rulfo-peso-del-sueno",
+   "tipo": "frase",
+   "texto": "El cuerpo cae adormecido, aplastado por el peso del sueño.",
+   "autor": "Juan Rulfo",
+   "obra": "Pedro Páramo",
+   "anio": 1955,
+   "cat": [
+    "Drama",
+    "Tiempo"
+   ],
+   "tags": [
+    "sueño",
+    "cansancio",
+    "dormir",
+    "noche",
+    "agotamiento",
+    "cuerpo",
+    "peso",
+    "rendirse",
+    "descanso",
+    "metáfora"
+   ],
+   "usos": [
+    "relato",
+    "reel",
+    "anuncio"
+   ],
+   "figura": "Metáfora (el sueño como peso físico) + aliteración",
+   "nota": "Rulfo vuelve concreto algo abstracto: el sueño se vuelve un peso que aplasta. No dice \"estaba muy cansado\": muestra un cuerpo que cae vencido. La sonoridad (cuerpo, cae, adormecido, aplastado, peso) suena a un cuerpo que se desploma despacio. Sirve para escenas de agotamiento o de rendirse al descanso. Plantilla: \"___ cae ___, aplastado por el peso de ___\". Ej. relato: \"La casa cae en silencio, aplastada por el peso de la tarde.\" Ej. colchones o spa: \"Por fin el cuerpo se rinde, aplastado por el peso de una semana larga.\"",
+   "plantilla": "[Algo] cae [estado], aplastado por el peso de [lo abstracto].",
+   "origen": "luis",
+   "agregado": "2026-12-30"
   }
  ]
 }
