@@ -21741,6 +21741,39 @@
    ],
    "figura": "Metáfora (la luz como líquido derramado) + paralelismo",
    "nota": "La luz se derrama como agua: un \"reguero\" es lo que queda cuando algo se riega en el suelo. Por donde pisa la persona, queda luz. Completa a \"Debajo de sus brazos había retazos de cielo\": las dos frases repiten \"debajo de sus…\" (paralelismo) y bajan del cielo al suelo, así que la figura queda rodeada de luz de pies a cabeza. Sirve para mensajes de esperanza o para describir a alguien que deja huella. Plantilla: \"Y debajo de sus ___, ___ de luz.\" Ej. reel: \"Por donde caminaba mi abuela, quedaban regueros de luz.\""
+  },
+  {
+   "id": "rulfo-lugar-de-sus-pensamientos",
+   "tipo": "frase",
+   "texto": "Volvió al lugar donde había dejado sus pensamientos.",
+   "autor": "Juan Rulfo",
+   "obra": "Pedro Páramo",
+   "anio": 1955,
+   "cat": [
+    "Nostalgia",
+    "Tiempo"
+   ],
+   "tags": [
+    "pensamientos",
+    "regreso",
+    "volver",
+    "lugar",
+    "memoria",
+    "recuerdo",
+    "distracción",
+    "metáfora",
+    "introspección"
+   ],
+   "usos": [
+    "relato",
+    "reel",
+    "anuncio"
+   ],
+   "figura": "Metáfora (los pensamientos como objetos que se dejan en un lugar)",
+   "nota": "Rulfo trata los pensamientos como cosas que se olvidan en un sitio, igual que unas llaves. Así, \"volver a pensar en algo\" se vuelve un viaje físico: el lector ve a alguien regresando a un rincón. Sirve para escenas de recuerdo, de retomar una idea o de volver a casa. Plantilla: \"Volvió al lugar donde había dejado ___\" (algo intangible: sus miedos, su risa, sus ganas). Ej. relato: \"Volví a Maracaibo, al lugar donde había dejado mi infancia.\" Ej. reel de año nuevo: \"Este año vuelvo al lugar donde dejé mis sueños.\"",
+   "plantilla": "Volvió al lugar donde había dejado [algo intangible].",
+   "origen": "luis",
+   "agregado": "2027-01-01"
   }
  ]
 }
